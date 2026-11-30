@@ -1004,6 +1004,54 @@
   },
   "aldia": [
     {
+      "id": "2026-11-30-precios-lacteos-ue-finales-noviembre",
+      "recibido": "2026-11-30",
+      "fecha": {
+        "es": "27 nov 2026",
+        "en": "27 Nov 2026",
+        "fr": "27 nov. 2026",
+        "pt": "27 nov. 2026"
+      },
+      "fuente": "IndexBox",
+      "url": "https://www.indexbox.io/es/blog/eu-dairy-commodity-prices-mixed-in-late-november-2026/",
+      "titulo": {
+        "es": "Precios lácteos de la UE a finales de noviembre: la leche desnatada en polvo, a 359 €/100 kg",
+        "en": "EU dairy prices in late November: skimmed milk powder at €359/100 kg",
+        "fr": "Prix laitiers de l’UE fin novembre : la poudre de lait écrémé à 359 €/100 kg",
+        "pt": "Preços lácteos da UE no final de novembro: o leite em pó desnatado a 359 €/100 kg"
+      },
+      "texto": {
+        "es": "Según el Observatorio del Mercado de la Leche de la Comisión Europea (precios al 22 nov), la mantequilla cotiza a 408 €/100 kg, la leche desnatada en polvo a 359 (−25 % interanual) y la entera a 388. En quesos, Gouda 400, Edam 387 y Cheddar 321 €/100 kg.",
+        "en": "According to the European Commission’s Milk Market Observatory (prices to 22 Nov), butter stands at €408/100 kg, skimmed milk powder at €359 (−25% year on year) and whole milk powder at €388. Among cheeses, Gouda is at €400, Edam €387 and Cheddar €321/100 kg.",
+        "fr": "Selon l’Observatoire du marché du lait de la Commission européenne (prix au 22 nov.), le beurre cote 408 €/100 kg, la poudre de lait écrémé 359 (−25 % sur un an) et la poudre grasse 388. Côté fromages, Gouda 400, Edam 387 et Cheddar 321 €/100 kg.",
+        "pt": "Segundo o Observatório do Mercado do Leite da Comissão Europeia (preços até 22 nov.), a manteiga cota a 408 €/100 kg, o leite em pó desnatado a 359 (−25 % em termos homólogos) e o leite em pó gordo a 388. Nos queijos, Gouda 400, Edam 387 e Cheddar 321 €/100 kg."
+      }
+    },
+    {
+      "id": "2026-11-30-precio-leche-productor-europa-fedeleche",
+      "recibido": "2026-11-30",
+      "fecha": {
+        "es": "27 nov 2026",
+        "en": "27 Nov 2026",
+        "fr": "27 nov. 2026",
+        "pt": "27 nov. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/el-precio-de-la-leche-cae-hasta-26-en-europa/",
+      "titulo": {
+        "es": "El precio de la leche al ganadero cae hasta un 26 % en Europa mientras sube en Sudamérica",
+        "en": "Farm-gate milk prices fall by up to 26% in Europe while rising in South America",
+        "fr": "Le prix du lait payé aux éleveurs recule jusqu’à 26 % en Europe et progresse en Amérique du Sud",
+        "pt": "O preço do leite ao produtor cai até 26 % na Europa e sobe na América do Sul"
+      },
+      "texto": {
+        "es": "El informe de Fedeleche con datos de CLAL sitúa la media ponderada de la UE en 45,12 €/100 kg en octubre, por debajo de 2025. Las mayores caídas interanuales, en Chequia (−26,2 %) y Hungría (−25,8 %); en cambio, Brasil sube un 20,5 % y Argentina un 12,9 %.",
+        "en": "Fedeleche’s report, based on CLAL data, puts the EU weighted average at €45.12/100 kg in October, below 2025. The steepest year-on-year falls are in Czechia (−26.2%) and Hungary (−25.8%), while Brazil is up 20.5% and Argentina 12.9%.",
+        "fr": "Le rapport de Fedeleche, fondé sur les données CLAL, situe la moyenne pondérée de l’UE à 45,12 €/100 kg en octobre, sous le niveau de 2025. Les plus fortes baisses sur un an concernent la Tchéquie (−26,2 %) et la Hongrie (−25,8 %), tandis que le Brésil gagne 20,5 % et l’Argentine 12,9 %.",
+        "pt": "O relatório da Fedeleche, com dados da CLAL, situa a média ponderada da UE em 45,12 €/100 kg em outubro, abaixo de 2025. As maiores quedas homólogas registam-se na Chéquia (−26,2 %) e na Hungria (−25,8 %), enquanto o Brasil sobe 20,5 % e a Argentina 12,9 %."
+      }
+    },
+    {
       "id": "2026-11-27-castilla-leon-levanta-medidas-dermatosis-nodular",
       "recibido": "2026-11-27",
       "fecha": {
