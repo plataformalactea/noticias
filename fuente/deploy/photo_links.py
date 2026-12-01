@@ -6,6 +6,11 @@ W = B + 'Web_Plataforma_Lactea/'
 F = 'fichas/Ficha_Linsoles_'
 MAP = {  # nombre de imagen (sin extensión) -> PDF
  'saco-smp': 'SMP',
+ 'saco-wmp': 'Leche_Entera_Polvo',
+ 'saco-wpc80': 'WPC80',
+ 'queso-gouda': 'Gouda',
+ 'queso-cheddar': 'Cheddar',
+ 'bidon-amf': 'Grasa_Lactea_Anhidra',
  'brick-entera': 'Leche_Entera_UHT_1L', 'brick-semidesnatada': 'Leche_Semidesnatada_UHT_1L', 'brick-desnatada': 'Leche_Desnatada_UHT_1L',
  'queso-oveja-entero': 'Queso_Oveja_Anejo_3kg', 'queso-oveja-linsoles': 'Queso_Oveja_Anejo_3kg', 'queso-oveja-marca-blanca': 'Queso_Oveja_Anejo_3kg',
  'queso-semicurado-entero': 'Queso_Semicurado_Mezcla', 'queso-semicurado-linsoles': 'Queso_Semicurado_Mezcla', 'queso-semicurado-marca-blanca': 'Queso_Semicurado_Mezcla',
