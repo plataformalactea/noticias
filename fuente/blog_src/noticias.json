@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-01-frieslandcampina-arla-precio-leche-diciembre",
+      "recibido": "2026-12-01",
+      "fecha": {
+        "es": "30 nov 2026",
+        "en": "30 Nov 2026",
+        "fr": "30 nov. 2026",
+        "pt": "30 nov. 2026"
+      },
+      "fuente": "AMUSE",
+      "url": "https://amuse-media.com/en/produce/milk-price-december-2026-frieslandcampina-arla",
+      "titulo": {
+        "es": "Precio de la leche en diciembre: FrieslandCampina sube a 47,46 € y Arla repite",
+        "en": "December milk price: FrieslandCampina rises to €47.46 while Arla holds",
+        "fr": "Prix du lait de décembre : FrieslandCampina monte à 47,46 € et Arla reste stable",
+        "pt": "Preço do leite em dezembro: FrieslandCampina sobe para 47,46 € e Arla mantém"
+      },
+      "texto": {
+        "es": "El precio garantizado de FrieslandCampina para diciembre sube 0,46 € hasta 47,46 €/100 kg, una subida menor que las de 1,50 € de meses anteriores porque la leche desnatada en polvo ha dejado de subir. Arla mantiene la convencional en 45,42 €/100 kg.",
+        "en": "FrieslandCampina’s guaranteed price for December rises by €0.46 to €47.46/100 kg, a smaller increase than the €1.50 rises of previous months as skimmed milk powder prices have stopped climbing. Arla holds conventional milk at €45.42/100 kg.",
+        "fr": "Le prix garanti de FrieslandCampina pour décembre progresse de 0,46 € à 47,46 €/100 kg, une hausse plus modeste que celles de 1,50 € des mois précédents, la poudre de lait écrémé ayant cessé de monter. Arla maintient le lait conventionnel à 45,42 €/100 kg.",
+        "pt": "O preço garantido da FrieslandCampina para dezembro sobe 0,46 € para 47,46 €/100 kg, uma subida menor do que as de 1,50 € dos meses anteriores, porque o leite em pó desnatado deixou de subir. A Arla mantém o convencional em 45,42 €/100 kg."
+      }
+    },
+    {
       "id": "2026-11-30-precios-lacteos-ue-finales-noviembre",
       "recibido": "2026-11-30",
       "fecha": {
