@@ -61,18 +61,6 @@ body = f'''<section style="background: #0E2A4F; color: #FFFFFF">
 </div>
 </section>
 
-<section>
-<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 88px">
-<div style="background: #2B4F9C; color: #FFFFFF; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center">
-<div style="flex: 0 0 auto; font-family: Archivo, sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: #E8B84A">3 %</div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<span style="{K}; color: #CBD8EE">Compromiso social</span>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.2">En 2026 destinamos el 3 % de los beneficios de la empresa a las personas sin hogar.</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #E6EDF8">Colaboramos donando alimentos y dinero en efectivo.</p>
-</div>
-</div>
-</div>
-</section>
 
 '''
 page = head + body + foot
