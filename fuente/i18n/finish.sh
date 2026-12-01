@@ -11,3 +11,4 @@ cp catalogos/Catalogo_*_EN.pdf catalogos/Catalogo_*_FR.pdf catalogos/Catalogo_*_
 for L in en fr pt; do for n in industrial retail; do for f in catalogos/cat-$n-*-$L.jpg; do i=$(basename $f .jpg | sed "s/cat-$n-//; s/-$L//"); cp $f Web_Plataforma_Lactea/img/catalogo-$n-$i-$L.jpg; done; done; done
 python3 deploy/optimize.py
 python3 i18n/make_spa_i18n.py
+python3 deploy/estilo_a.py
