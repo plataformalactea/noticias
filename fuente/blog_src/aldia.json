@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-02-precio-medio-leche-octubre-0484",
+  "recibido": "2026-12-02",
+  "fecha": {
+   "es": "1 dic 2026",
+   "en": "1 Dec 2026",
+   "fr": "1 déc. 2026",
+   "pt": "1 dez. 2026"
+  },
+  "fuente": "Vaca Pinta",
+  "url": "https://vacapinta.com/es/mercados/el-precio-medio-de-la-leche-en-espana-alcanza-los.html",
+  "titulo": {
+   "es": "La leche en origen sube a 0,484 €/l en octubre, tercer mes seguido al alza",
+   "en": "Farm-gate milk rises to €0.484/l in October, a third monthly increase",
+   "fr": "Le lait payé au producteur monte à 0,484 €/l en octobre, troisième hausse d’affilée",
+   "pt": "O leite à produção sobe para 0,484 €/l em outubro, terceiro mês consecutivo de subida"
+  },
+  "texto": {
+   "es": "Según el informe de entregas del Ministerio, el precio medio en España pasó de 0,474 a 0,484 €/l; Galicia cobró 0,462 €/l. Las entregas sumaron 612.356 t, un 1,4 % más que en octubre de 2025.",
+   "en": "According to the Ministry’s deliveries report, the average price in Spain went from €0.474 to €0.484/l; Galicia was paid €0.462/l. Deliveries totalled 612,356 t, 1.4% more than in October 2025.",
+   "fr": "Selon le rapport de livraisons du ministère, le prix moyen en Espagne est passé de 0,474 à 0,484 €/l ; la Galice a perçu 0,462 €/l. Les livraisons ont atteint 612 356 t, soit 1,4 % de plus qu’en octobre 2025.",
+   "pt": "Segundo o relatório de entregas do Ministério, o preço médio em Espanha passou de 0,474 para 0,484 €/l; a Galiza recebeu 0,462 €/l. As entregas somaram 612.356 t, mais 1,4 % do que em outubro de 2025."
+  }
+ },
+ {
+  "id": "2026-12-02-gdt-1-diciembre-cae-3-6",
+  "recibido": "2026-12-02",
+  "fecha": {
+   "es": "1 dic 2026",
+   "en": "1 Dec 2026",
+   "fr": "1 déc. 2026",
+   "pt": "1 dez. 2026"
+  },
+  "fuente": "Vaca Pinta",
+  "url": "https://vacapinta.com/es/noticias/fonterra-registra-una-caida-del-valor-de-los-produ.html",
+  "titulo": {
+   "es": "Subasta GDT: el índice cae un 3,6 % arrastrado por la mantequilla y la leche entera en polvo",
+   "en": "GDT auction: index falls 3.6%, dragged down by butter and whole milk powder",
+   "fr": "Enchère GDT : l’indice recule de 3,6 %, entraîné par le beurre et la poudre de lait entier",
+   "pt": "Leilão GDT: o índice cai 3,6 %, arrastado pela manteiga e pelo leite em pó gordo"
+  },
+  "texto": {
+   "es": "En la subasta del 1 de diciembre el precio medio quedó en 4.020 USD/t. La mantequilla bajó un 6,1 % (3.946 USD/t) y la leche entera en polvo un 5,2 % (3.855 USD/t); el cheddar subió un 4,1 %.",
+   "en": "At the 1 December auction the average price was USD 4,020/t. Butter fell 6.1% (USD 3,946/t) and whole milk powder 5.2% (USD 3,855/t); cheddar rose 4.1%.",
+   "fr": "Lors de l’enchère du 1er décembre, le prix moyen s’est établi à 4 020 USD/t. Le beurre a perdu 6,1 % (3 946 USD/t) et la poudre de lait entier 5,2 % (3 855 USD/t) ; le cheddar a gagné 4,1 %.",
+   "pt": "No leilão de 1 de dezembro o preço médio ficou em 4.020 USD/t. A manteiga desceu 6,1 % (3.946 USD/t) e o leite em pó gordo 5,2 % (3.855 USD/t); o cheddar subiu 4,1 %."
+  }
+ },
+ {
   "id": "2026-12-01-frieslandcampina-arla-precio-leche-diciembre",
   "recibido": "2026-12-01",
   "fecha": {
