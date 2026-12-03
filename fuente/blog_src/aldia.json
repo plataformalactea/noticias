@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-03-reino-unido-precios-leche-diciembre",
+  "recibido": "2026-12-03",
+  "fecha": {
+   "es": "2 dic 2026",
+   "en": "2 Dec 2026",
+   "fr": "2 déc. 2026",
+   "pt": "2 dez. 2026"
+  },
+  "fuente": "Farmers Guide",
+  "url": "https://farmersguide.co.uk/livestock/dairy-beef/uk-milk-farmgate-prices-stabilise-in-december",
+  "titulo": {
+   "es": "Reino Unido: el precio de la leche al ganadero se estabiliza en diciembre; Freshways recorta 7 peniques",
+   "en": "UK: farmgate milk prices steady in December; Freshways cuts 7p",
+   "fr": "Royaume-Uni : le prix du lait payé aux éleveurs se stabilise en décembre ; Freshways baisse de 7 pence",
+   "pt": "Reino Unido: o preço do leite ao produtor estabiliza em dezembro; Freshways corta 7 pence"
+  },
+  "texto": {
+   "es": "Según AHDB, Arla mantiene 40,41 p/l (convencional) y 58,25 p/l (ecológica), Müller sigue en 37,5 p/l y First Milk en 39 p/l. Freshways baja 7 p/l desde el 1 de diciembre, hasta 31,00 p/l, y subirá 1 p/l el 1 de enero.",
+   "en": "According to AHDB, Arla holds 40.41ppl (conventional) and 58.25ppl (organic), Müller stays at 37.5ppl and First Milk at 39ppl. Freshways cuts 7ppl from 1 December to 31.00ppl and will add 1ppl on 1 January.",
+   "fr": "Selon l’AHDB, Arla maintient 40,41 p/l (conventionnel) et 58,25 p/l (bio), Müller reste à 37,5 p/l et First Milk à 39 p/l. Freshways baisse de 7 p/l au 1er décembre, à 31,00 p/l, et augmentera de 1 p/l le 1er janvier.",
+   "pt": "Segundo a AHDB, a Arla mantém 40,41 p/l (convencional) e 58,25 p/l (biológico), a Müller continua nos 37,5 p/l e a First Milk nos 39 p/l. A Freshways desce 7 p/l a partir de 1 de dezembro, para 31,00 p/l, e subirá 1 p/l a 1 de janeiro."
+  }
+ },
+ {
+  "id": "2026-12-03-mantequilla-ue-polonia-futuros",
+  "recibido": "2026-12-03",
+  "fecha": {
+   "es": "1 dic 2026",
+   "en": "1 Dec 2026",
+   "fr": "1 déc. 2026",
+   "pt": "1 dez. 2026"
+  },
+  "fuente": "CMB News",
+  "url": "https://commodity-board.com/butter-futures-flatten-while-spot-eu-prices-edge-higher-2",
+  "titulo": {
+   "es": "Mantequilla en la UE: Polonia se mantiene en 3,96 €/kg y los futuros EEX se aplanan",
+   "en": "EU butter: Poland steady at €3.96/kg as EEX futures flatten",
+   "fr": "Beurre dans l’UE : la Pologne stable à 3,96 €/kg, les contrats à terme EEX s’aplatissent",
+   "pt": "Manteiga na UE: Polónia estável nos 3,96 €/kg e os futuros EEX achatam"
+  },
+  "texto": {
+   "es": "La mantequilla 82 % en Polonia (FCA) cotizaba a 3,96 €/kg el 30 de noviembre, sin cambios en la semana, tras recuperarse desde 3,64 €/kg a principios de mes. En EEX, la mantequilla va de 3.784 €/t (dic 2026) a 4.625 €/t (dic 2027).",
+   "en": "82% butter in Poland (FCA) stood at €3.96/kg on 30 November, unchanged on the week, after recovering from €3.64/kg early in the month. On EEX, butter ranges from €3,784/t (Dec 2026) to €4,625/t (Dec 2027).",
+   "fr": "Le beurre 82 % en Pologne (FCA) cotait 3,96 €/kg le 30 novembre, stable sur la semaine, après une remontée depuis 3,64 €/kg en début de mois. Sur l’EEX, le beurre va de 3 784 €/t (déc. 2026) à 4 625 €/t (déc. 2027).",
+   "pt": "A manteiga 82 % na Polónia (FCA) cotava a 3,96 €/kg a 30 de novembro, sem alterações na semana, depois de recuperar desde 3,64 €/kg no início do mês. Na EEX, a manteiga vai de 3.784 €/t (dez. 2026) a 4.625 €/t (dez. 2027)."
+  }
+ },
+ {
+  "id": "2026-12-03-danone-cierra-ochsenfurt",
+  "recibido": "2026-12-03",
+  "fecha": {
+   "es": "2 dic 2026",
+   "en": "2 Dec 2026",
+   "fr": "2 déc. 2026",
+   "pt": "2 dez. 2026"
+  },
+  "fuente": "Verbraucherschutzforum",
+  "url": "https://verbraucherschutzforum.berlin/2026-12-02/danone-und-unternehmensgruppe-theo-mueller-schliessen-traditionsreiche-molkereistandorte-rund-430-arbeitsplaetze-betroffen-451493/",
+  "titulo": {
+   "es": "Alemania: Danone cierra su planta láctea de Ochsenfurt tras 54 años",
+   "en": "Germany: Danone closes its Ochsenfurt dairy plant after 54 years",
+   "fr": "Allemagne : Danone ferme son usine laitière d’Ochsenfurt après 54 ans",
+   "pt": "Alemanha: a Danone fecha a sua fábrica de lacticínios de Ochsenfurt ao fim de 54 anos"
+  },
+  "texto": {
+   "es": "La planta bávara, que producía desde 1972 y tenía unos 230 empleados, cerró el 30 de noviembre por costes altos y baja utilización; su producción pasa a otras fábricas europeas. Danone mantiene en Alemania la planta de Fulda, con casi 600 trabajadores.",
+   "en": "The Bavarian plant, producing since 1972 with about 230 staff, closed on 30 November due to high costs and low utilisation; its output moves to other European sites. Danone keeps its Fulda plant in Germany, with almost 600 workers.",
+   "fr": "L’usine bavaroise, en activité depuis 1972 avec environ 230 salariés, a fermé le 30 novembre en raison de coûts élevés et d’une faible utilisation ; sa production part vers d’autres sites européens. Danone conserve en Allemagne l’usine de Fulda, qui compte près de 600 salariés.",
+   "pt": "A fábrica da Baviera, a produzir desde 1972 e com cerca de 230 trabalhadores, fechou a 30 de novembro devido a custos elevados e baixa utilização; a produção passa para outras fábricas europeias. A Danone mantém na Alemanha a fábrica de Fulda, com quase 600 trabalhadores."
+  }
+ },
+ {
   "id": "2026-12-02-precio-medio-leche-octubre-0484",
   "recibido": "2026-12-02",
   "fecha": {
