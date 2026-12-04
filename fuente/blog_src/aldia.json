@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-04-coag-contratos-lacteos-vencimiento",
+  "recibido": "2026-12-04",
+  "fecha": {
+   "es": "3 dic 2026",
+   "en": "3 Dec 2026",
+   "fr": "3 déc. 2026",
+   "pt": "3 dez. 2026"
+  },
+  "fuente": "Agronews Castilla y León",
+  "url": "https://www.agronewscastillayleon.com/coag-contratos-lacteos-precio-leche-costes-2026",
+  "titulo": {
+   "es": "COAG: el 47,4 % de los contratos lácteos vence mientras la ración sube un 15,9 %",
+   "en": "COAG: 47.4% of dairy contracts expire as feed ration costs rise 15.9%",
+   "fr": "COAG : 47,4 % des contrats laitiers arrivent à échéance alors que la ration augmente de 15,9 %",
+   "pt": "COAG: 47,4 % dos contratos lácteos vencem enquanto a ração sobe 15,9 %"
+  },
+  "texto": {
+   "es": "Con datos del Ministerio, 4.073 contratos y 145 acuerdos cooperativos vencen ahora. El precio en origen pasó de 0,535 €/l (oct 2025) a 0,470 €/l (sep 2026) y la ración completa, de 271,61 a 314,84 €/t. Galicia cobra 0,455 €/l.",
+   "en": "Using Ministry data, 4,073 contracts and 145 cooperative agreements are now expiring. The farm-gate price fell from €0.535/l (Oct 2025) to €0.470/l (Sep 2026) and the complete ration rose from €271.61 to €314.84/t. Galicia gets €0.455/l.",
+   "fr": "Selon les données du ministère, 4 073 contrats et 145 accords coopératifs arrivent à échéance. Le prix payé au producteur est passé de 0,535 €/l (oct. 2025) à 0,470 €/l (sept. 2026) et la ration complète de 271,61 à 314,84 €/t. La Galice est à 0,455 €/l.",
+   "pt": "Com dados do Ministério, vencem agora 4.073 contratos e 145 acordos cooperativos. O preço à produção passou de 0,535 €/l (out. 2025) para 0,470 €/l (set. 2026) e a ração completa de 271,61 para 314,84 €/t. A Galiza recebe 0,455 €/l."
+  }
+ },
+ {
+  "id": "2026-12-04-dca-referencia-mpc85",
+  "recibido": "2026-12-04",
+  "fecha": {
+   "es": "3 dic 2026",
+   "en": "3 Dec 2026",
+   "fr": "3 déc. 2026",
+   "pt": "3 dez. 2026"
+  },
+  "fuente": "DCA Market Intelligence",
+  "url": "https://www.globenewswire.com/news-release/2026/12/03/3414466/0/en/dairy-proteins-go-mainstream-dca-market-intelligence-launches-new-milk-protein-benchmark.html",
+  "titulo": {
+   "es": "Proteínas lácteas: DCA fija la primera referencia europea del MPC85 en 14.565 €/t",
+   "en": "Dairy proteins: DCA sets first European MPC85 benchmark at €14,565/t",
+   "fr": "Protéines laitières : DCA fixe la première référence européenne du MPC85 à 14 565 €/t",
+   "pt": "Proteínas lácteas: a DCA fixa a primeira referência europeia do MPC85 em 14.565 €/t"
+  },
+  "texto": {
+   "es": "El concentrado de proteína láctea al 85 % debuta en 14.565 €/t, tras una indicación previa de 14.760 € el 25 de noviembre. Las referencias del WPC80 y el WPI90 están en 14.850 y 24.800 €/t.",
+   "en": "85% milk protein concentrate debuts at €14,565/t, after a preliminary indication of €14,760 on 25 November. WPC80 and WPI90 benchmarks stand at €14,850 and €24,800/t.",
+   "fr": "Le concentré de protéines laitières à 85 % démarre à 14 565 €/t, après une indication préliminaire de 14 760 € le 25 novembre. Les références WPC80 et WPI90 sont à 14 850 et 24 800 €/t.",
+   "pt": "O concentrado de proteína láctea a 85 % estreia-se nos 14.565 €/t, após uma indicação prévia de 14.760 € a 25 de novembro. As referências do WPC80 e do WPI90 estão nos 14.850 e 24.800 €/t."
+  }
+ },
+ {
+  "id": "2026-12-04-interprofesionales-importaciones-equivalentes",
+  "recibido": "2026-12-04",
+  "fecha": {
+   "es": "3 dic 2026",
+   "en": "3 Dec 2026",
+   "fr": "3 déc. 2026",
+   "pt": "3 dez. 2026"
+  },
+  "fuente": "eComercio Agrario",
+  "url": "https://ecomercioagrario.com/seis-interprofesionales-ganaderas-reclaman-condiciones-equivalentes-para-las-importaciones",
+  "titulo": {
+   "es": "INLAC y otras cinco interprofesionales piden que las importaciones cumplan las mismas exigencias",
+   "en": "INLAC and five other interbranch bodies call for imports to meet equivalent standards",
+   "fr": "L’INLAC et cinq autres interprofessions demandent que les importations respectent des exigences équivalentes",
+   "pt": "A INLAC e outras cinco interprofissionais pedem que as importações cumpram exigências equivalentes"
+  },
+  "texto": {
+   "es": "En una mesa redonda de ASFACYL en Villamayor (Salamanca) el 1 de diciembre, INLAC, INTERPORC, PROVACUNO, INTEROVIC, AVIANZA e INPROVO reclamaron menos trámites, más diálogo con Bruselas y condiciones equivalentes a la producción europea.",
+   "en": "At an ASFACYL round table in Villamayor (Salamanca) on 1 December, INLAC, INTERPORC, PROVACUNO, INTEROVIC, AVIANZA and INPROVO called for less red tape, more dialogue with Brussels and conditions equivalent to EU production.",
+   "fr": "Lors d’une table ronde de l’ASFACYL à Villamayor (Salamanque) le 1er décembre, INLAC, INTERPORC, PROVACUNO, INTEROVIC, AVIANZA et INPROVO ont demandé moins de formalités, plus de dialogue avec Bruxelles et des conditions équivalentes à la production européenne.",
+   "pt": "Numa mesa-redonda da ASFACYL em Villamayor (Salamanca) a 1 de dezembro, INLAC, INTERPORC, PROVACUNO, INTEROVIC, AVIANZA e INPROVO pediram menos burocracia, mais diálogo com Bruxelas e condições equivalentes às da produção europeia."
+  }
+ },
+ {
   "id": "2026-12-03-reino-unido-precios-leche-diciembre",
   "recibido": "2026-12-03",
   "fecha": {
