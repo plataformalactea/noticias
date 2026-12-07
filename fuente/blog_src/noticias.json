@@ -1004,6 +1004,102 @@
   },
   "aldia": [
     {
+      "id": "2026-12-07-galicia-contratos-leche-15-centimos",
+      "recibido": "2026-12-07",
+      "fecha": {
+        "es": "5 dic 2026",
+        "en": "5 Dec 2026",
+        "fr": "5 déc. 2026",
+        "pt": "5 dez. 2026"
+      },
+      "fuente": "COPE Galicia",
+      "url": "https://www.cope.es/emisoras/galicia/lugo-provincia/lugo/noticias/ganaderos-gallegos-firman-nuevos-contratos-leche-subida-minima-20261205_3488437.html",
+      "titulo": {
+        "es": "Galicia: la mayoría de ganaderos firma contratos hasta marzo con una subida de 1,5 céntimos",
+        "en": "Galicia: most dairy farmers sign contracts to March with a 1.5-cent rise",
+        "fr": "Galice : la plupart des éleveurs signent des contrats jusqu’en mars avec une hausse de 1,5 centime",
+        "pt": "Galiza: a maioria dos produtores assina contratos até março com uma subida de 1,5 cêntimos"
+      },
+      "texto": {
+        "es": "Los ganaderos de leche gallegos han renovado en su mayoría los contratos hasta marzo con un alza de solo 1,5 céntimos por litro. Agromuralla la considera insuficiente frente a los costes y denuncia que muchos firmaron por miedo a perder comprador.",
+        "en": "Most Galician dairy farmers have renewed their contracts until March with a rise of just 1.5 cents per litre. Agromuralla calls it insufficient given costs and says many signed for fear of losing their buyer.",
+        "fr": "La plupart des éleveurs laitiers galiciens ont renouvelé leurs contrats jusqu’en mars avec une hausse de seulement 1,5 centime par litre. Agromuralla la juge insuffisante face aux coûts et affirme que beaucoup ont signé par crainte de perdre leur acheteur.",
+        "pt": "A maioria dos produtores de leite galegos renovou os contratos até março com uma subida de apenas 1,5 cêntimos por litro. A Agromuralla considera-a insuficiente face aos custos e afirma que muitos assinaram com medo de perder o comprador."
+      }
+    },
+    {
+      "id": "2026-12-07-fenil-ocho-medidas-sector-lacteo",
+      "recibido": "2026-12-07",
+      "fecha": {
+        "es": "4 dic 2026",
+        "en": "4 Dec 2026",
+        "fr": "4 déc. 2026",
+        "pt": "4 dez. 2026"
+      },
+      "fuente": "Mundo Lácteo",
+      "url": "https://mundolacteo.es/noticias/fenil-propone-ocho-medidas-para-reforzar-la-competitividad-y-el-futuro-del-sector-lacteo",
+      "titulo": {
+        "es": "FeNIL plantea ocho medidas ante un déficit lácteo interno del 30 al 35 %",
+        "en": "FeNIL sets out eight measures as Spain’s internal dairy deficit reaches 30–35%",
+        "fr": "La FeNIL propose huit mesures face à un déficit laitier intérieur de 30 à 35 %",
+        "pt": "A FeNIL propõe oito medidas perante um défice lácteo interno de 30 a 35 %"
+      },
+      "texto": {
+        "es": "Ante la comisión gallega sobre precios, la industria (16.000 M€, 30.600 empleos) recuerda que España necesita 12.900 M de litros y produce unos 8.500 M. Pide relevo generacional, menos trabas al crecimiento de granjas y apoyo a la exportación.",
+        "en": "Before the Galician committee on prices, the industry (€16,000M, 30,600 jobs) notes Spain needs 12,900M litres but produces about 8,500M. It calls for generational renewal, fewer limits on farm growth and export support.",
+        "fr": "Devant la commission galicienne sur les prix, l’industrie (16 000 M€, 30 600 emplois) rappelle que l’Espagne a besoin de 12 900 M de litres et en produit environ 8 500 M. Elle demande le renouvellement des générations, moins de freins à la croissance des fermes et un soutien à l’export.",
+        "pt": "Perante a comissão galega sobre preços, a indústria (16.000 M€, 30.600 empregos) lembra que Espanha precisa de 12.900 M de litros e produz cerca de 8.500 M. Pede renovação geracional, menos entraves ao crescimento das explorações e apoio à exportação."
+      }
+    },
+    {
+      "id": "2026-12-07-carbunco-granja-lechera-anora",
+      "recibido": "2026-12-07",
+      "fecha": {
+        "es": "3 dic 2026",
+        "en": "3 Dec 2026",
+        "fr": "3 déc. 2026",
+        "pt": "3 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/espana-confirma-foco-carbunco-granja-lechera/",
+      "titulo": {
+        "es": "Córdoba: foco de carbunco en una granja de vacuno de leche de Añora con siete animales muertos",
+        "en": "Córdoba: anthrax outbreak on an Añora dairy farm kills seven animals",
+        "fr": "Cordoue : foyer de charbon dans un élevage laitier d’Añora, sept animaux morts",
+        "pt": "Córdova: foco de carbúnculo numa exploração leiteira de Añora com sete animais mortos"
+      },
+      "texto": {
+        "es": "Confirmado carbunco bacteriano en una explotación de 185 cabezas. La granja queda inmovilizada hasta 20 días después de vacunar a todos los animales sensibles, sin casos en los últimos 15 días; no consta extensión a otras granjas.",
+        "en": "Anthrax has been confirmed on a farm with 185 head. It is immobilised until 20 days after all susceptible animals are vaccinated, with no cases in the last 15 days; no spread to other farms has been reported.",
+        "fr": "Charbon bactéridien confirmé dans un élevage de 185 têtes. Il est immobilisé jusqu’à 20 jours après la vaccination de tous les animaux sensibles, sans cas sur les 15 derniers jours ; aucune extension à d’autres élevages n’est signalée.",
+        "pt": "Confirmado carbúnculo bacteridiano numa exploração de 185 cabeças. Fica imobilizada até 20 dias após a vacinação de todos os animais sensíveis, sem casos nos últimos 15 dias; não há registo de propagação a outras explorações."
+      }
+    },
+    {
+      "id": "2026-12-07-fao-indice-lacteos-noviembre",
+      "recibido": "2026-12-07",
+      "fecha": {
+        "es": "6 dic 2026",
+        "en": "6 Dec 2026",
+        "fr": "6 déc. 2026",
+        "pt": "6 dez. 2026"
+      },
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-alimentos-fao-noviembre-2026/",
+      "titulo": {
+        "es": "FAO: el índice de lácteos sube un 1,4 % en noviembre impulsado por la leche en polvo",
+        "en": "FAO: dairy index rises 1.4% in November, driven by milk powders",
+        "fr": "FAO : l’indice des produits laitiers progresse de 1,4 % en novembre, porté par la poudre de lait",
+        "pt": "FAO: índice de lacticínios sobe 1,4 % em novembro, impulsionado pelo leite em pó"
+      },
+      "texto": {
+        "es": "La leche desnatada en polvo gana un 5,4 % y la entera un 5,3 % en el mes, mientras mantequilla y queso siguen bajando. En un año el índice lácteo cae un 12,1 %, el mayor descenso de los cinco grupos de la FAO.",
+        "en": "Skimmed milk powder gained 5.4% and whole milk powder 5.3% on the month, while butter and cheese kept falling. Year on year the dairy index is down 12.1%, the steepest fall of FAO’s five groups.",
+        "fr": "La poudre de lait écrémé gagne 5,4 % et la poudre grasse 5,3 % sur le mois, tandis que beurre et fromage continuent de baisser. Sur un an, l’indice laitier recule de 12,1 %, la plus forte baisse des cinq groupes de la FAO.",
+        "pt": "O leite em pó desnatado ganha 5,4 % e o gordo 5,3 % no mês, enquanto a manteiga e o queijo continuam a descer. Num ano o índice de lacticínios cai 12,1 %, a maior descida dos cinco grupos da FAO."
+      }
+    },
+    {
       "id": "2026-12-04-coag-contratos-lacteos-vencimiento",
       "recibido": "2026-12-04",
       "fecha": {
@@ -1265,78 +1361,6 @@
         "en": "Fedeleche’s report, based on CLAL data, puts the EU weighted average at €45.12/100 kg in October, below 2025. The steepest year-on-year falls are in Czechia (−26.2%) and Hungary (−25.8%), while Brazil is up 20.5% and Argentina 12.9%.",
         "fr": "Le rapport de Fedeleche, fondé sur les données CLAL, situe la moyenne pondérée de l’UE à 45,12 €/100 kg en octobre, sous le niveau de 2025. Les plus fortes baisses sur un an concernent la Tchéquie (−26,2 %) et la Hongrie (−25,8 %), tandis que le Brésil gagne 20,5 % et l’Argentine 12,9 %.",
         "pt": "O relatório da Fedeleche, com dados da CLAL, situa a média ponderada da UE em 45,12 €/100 kg em outubro, abaixo de 2025. As maiores quedas homólogas registam-se na Chéquia (−26,2 %) e na Hungria (−25,8 %), enquanto o Brasil sobe 20,5 % e a Argentina 12,9 %."
-      }
-    },
-    {
-      "id": "2026-11-27-castilla-leon-levanta-medidas-dermatosis-nodular",
-      "recibido": "2026-11-27",
-      "fecha": {
-        "es": "27 nov 2026",
-        "en": "27 Nov 2026",
-        "fr": "27 nov. 2026",
-        "pt": "27 nov. 2026"
-      },
-      "fuente": "Interempresas",
-      "url": "https://www.interempresas.net/vacuno-leche/671099-Castilla-Leon-levanta-desde-1-diciembre-medidas-frente-dermatosis-nodular-contagiosa.html",
-      "titulo": {
-        "es": "Castilla y León retira el 1 de diciembre las medidas frente a la dermatosis nodular contagiosa",
-        "en": "Castilla y León lifts lumpy skin disease measures from 1 December",
-        "fr": "La Castille-et-León lève au 1er décembre les mesures contre la dermatose nodulaire contagieuse",
-        "pt": "Castela e Leão levanta a 1 de dezembro as medidas contra a dermatose nodular contagiosa"
-      },
-      "texto": {
-        "es": "La Junta suprime la mayoría de las medidas cautelares para el vacuno, aprobadas en enero y prorrogadas hasta el 30 de noviembre. Se mantiene obligatoria la desinfección de los vehículos de transporte de ganado en los movimientos dentro de la comunidad.",
-        "en": "The regional government is removing most of the precautionary measures for cattle, approved in January and extended to 30 November. Disinfection of livestock transport vehicles remains mandatory for movements within the region.",
-        "fr": "La Junta supprime la plupart des mesures conservatoires pour les bovins, adoptées en janvier et prolongées jusqu’au 30 novembre. La désinfection des véhicules de transport de bétail reste obligatoire pour les mouvements dans la région.",
-        "pt": "A Junta suprime a maioria das medidas cautelares para os bovinos, aprovadas em janeiro e prorrogadas até 30 de novembro. Mantém-se obrigatória a desinfeção dos veículos de transporte de gado nas deslocações dentro da comunidade."
-      }
-    },
-    {
-      "id": "2026-11-26-cantabria-ayudas-control-lechero",
-      "recibido": "2026-11-27",
-      "fecha": {
-        "es": "26 nov 2026",
-        "en": "26 Nov 2026",
-        "fr": "26 nov. 2026",
-        "pt": "26 nov. 2026"
-      },
-      "fuente": "Interempresas",
-      "url": "https://www.interempresas.net/vacuno-leche/670995-Cantabria-convoca-810000-euros-en-ayudas-para-las-entidades-de-control-lechero.html",
-      "titulo": {
-        "es": "Cantabria convoca 810.000 € en ayudas para las entidades de control lechero",
-        "en": "Cantabria opens €810,000 in aid for milk recording bodies",
-        "fr": "La Cantabrie ouvre 810 000 € d’aides pour les organismes de contrôle laitier",
-        "pt": "Cantábria abre 810.000 € em apoios para as entidades de contraste leiteiro"
-      },
-      "texto": {
-        "es": "La convocatoria para 2027, en concurrencia competitiva y cofinanciada por el Estado, destina 765.000 € a gastos corrientes y 45.000 € a inversiones, para el control lechero de vacuno, ovino y caprino.",
-        "en": "The 2027 call, competitive and co-financed by the State, allocates €765,000 to running costs and €45,000 to investment for milk recording in cattle, sheep and goats.",
-        "fr": "L’appel 2027, sur concurrence et cofinancé par l’État, consacre 765 000 € aux dépenses courantes et 45 000 € aux investissements, pour le contrôle laitier bovin, ovin et caprin.",
-        "pt": "O concurso para 2027, em regime de concorrência e cofinanciado pelo Estado, destina 765.000 € a despesas correntes e 45.000 € a investimentos, para o contraste leiteiro de bovinos, ovinos e caprinos."
-      }
-    },
-    {
-      "id": "2026-11-26-fenil-comision-parlamento-gallego-precios",
-      "recibido": "2026-11-27",
-      "fecha": {
-        "es": "26 nov 2026",
-        "en": "26 Nov 2026",
-        "fr": "26 nov. 2026",
-        "pt": "26 nov. 2026"
-      },
-      "fuente": "PR Noticias",
-      "url": "https://prnoticias.com/2026/11/26/fenil-valora-positivamente-el-dialogo-abierto-en-el-parlamento-gallego-para-abordar-la-complejidad-del-proceso-de-formacion-de-precios-de-la-leche/",
-      "titulo": {
-        "es": "FeNIL pide transparencia y contratos libremente pactados ante la comisión gallega sobre el precio de la leche",
-        "en": "FeNIL calls for transparency and freely agreed contracts at the Galician milk price committee",
-        "fr": "La FeNIL demande transparence et contrats librement négociés devant la commission galicienne sur le prix du lait",
-        "pt": "A FeNIL pede transparência e contratos livremente acordados perante a comissão galega sobre o preço do leite"
-      },
-      "texto": {
-        "es": "La patronal láctea valora la comisión del Parlamento de Galicia y recuerda que España produce unos 8.500 millones de litros, con un déficit interno del 30-35 % y un saldo comercial lácteo negativo de 1.500 millones de euros.",
-        "en": "The dairy processors’ federation welcomes the Galician Parliament committee and notes that Spain produces about 8,500 million litres, with a domestic shortfall of 30-35% and a dairy trade deficit of €1,500 million.",
-        "fr": "La fédération des industriels laitiers salue la commission du Parlement de Galice et rappelle que l’Espagne produit environ 8 500 millions de litres, avec un déficit intérieur de 30-35 % et un solde commercial laitier négatif de 1 500 millions d’euros.",
-        "pt": "A federação da indústria láctea saúda a comissão do Parlamento da Galiza e lembra que Espanha produz cerca de 8.500 milhões de litros, com um défice interno de 30-35 % e um saldo comercial lácteo negativo de 1.500 milhões de euros."
       }
     }
   ]

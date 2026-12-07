@@ -1,5 +1,101 @@
 [
  {
+  "id": "2026-12-07-galicia-contratos-leche-15-centimos",
+  "recibido": "2026-12-07",
+  "fecha": {
+   "es": "5 dic 2026",
+   "en": "5 Dec 2026",
+   "fr": "5 déc. 2026",
+   "pt": "5 dez. 2026"
+  },
+  "fuente": "COPE Galicia",
+  "url": "https://www.cope.es/emisoras/galicia/lugo-provincia/lugo/noticias/ganaderos-gallegos-firman-nuevos-contratos-leche-subida-minima-20261205_3488437.html",
+  "titulo": {
+   "es": "Galicia: la mayoría de ganaderos firma contratos hasta marzo con una subida de 1,5 céntimos",
+   "en": "Galicia: most dairy farmers sign contracts to March with a 1.5-cent rise",
+   "fr": "Galice : la plupart des éleveurs signent des contrats jusqu’en mars avec une hausse de 1,5 centime",
+   "pt": "Galiza: a maioria dos produtores assina contratos até março com uma subida de 1,5 cêntimos"
+  },
+  "texto": {
+   "es": "Los ganaderos de leche gallegos han renovado en su mayoría los contratos hasta marzo con un alza de solo 1,5 céntimos por litro. Agromuralla la considera insuficiente frente a los costes y denuncia que muchos firmaron por miedo a perder comprador.",
+   "en": "Most Galician dairy farmers have renewed their contracts until March with a rise of just 1.5 cents per litre. Agromuralla calls it insufficient given costs and says many signed for fear of losing their buyer.",
+   "fr": "La plupart des éleveurs laitiers galiciens ont renouvelé leurs contrats jusqu’en mars avec une hausse de seulement 1,5 centime par litre. Agromuralla la juge insuffisante face aux coûts et affirme que beaucoup ont signé par crainte de perdre leur acheteur.",
+   "pt": "A maioria dos produtores de leite galegos renovou os contratos até março com uma subida de apenas 1,5 cêntimos por litro. A Agromuralla considera-a insuficiente face aos custos e afirma que muitos assinaram com medo de perder o comprador."
+  }
+ },
+ {
+  "id": "2026-12-07-fenil-ocho-medidas-sector-lacteo",
+  "recibido": "2026-12-07",
+  "fecha": {
+   "es": "4 dic 2026",
+   "en": "4 Dec 2026",
+   "fr": "4 déc. 2026",
+   "pt": "4 dez. 2026"
+  },
+  "fuente": "Mundo Lácteo",
+  "url": "https://mundolacteo.es/noticias/fenil-propone-ocho-medidas-para-reforzar-la-competitividad-y-el-futuro-del-sector-lacteo",
+  "titulo": {
+   "es": "FeNIL plantea ocho medidas ante un déficit lácteo interno del 30 al 35 %",
+   "en": "FeNIL sets out eight measures as Spain’s internal dairy deficit reaches 30–35%",
+   "fr": "La FeNIL propose huit mesures face à un déficit laitier intérieur de 30 à 35 %",
+   "pt": "A FeNIL propõe oito medidas perante um défice lácteo interno de 30 a 35 %"
+  },
+  "texto": {
+   "es": "Ante la comisión gallega sobre precios, la industria (16.000 M€, 30.600 empleos) recuerda que España necesita 12.900 M de litros y produce unos 8.500 M. Pide relevo generacional, menos trabas al crecimiento de granjas y apoyo a la exportación.",
+   "en": "Before the Galician committee on prices, the industry (€16,000M, 30,600 jobs) notes Spain needs 12,900M litres but produces about 8,500M. It calls for generational renewal, fewer limits on farm growth and export support.",
+   "fr": "Devant la commission galicienne sur les prix, l’industrie (16 000 M€, 30 600 emplois) rappelle que l’Espagne a besoin de 12 900 M de litres et en produit environ 8 500 M. Elle demande le renouvellement des générations, moins de freins à la croissance des fermes et un soutien à l’export.",
+   "pt": "Perante a comissão galega sobre preços, a indústria (16.000 M€, 30.600 empregos) lembra que Espanha precisa de 12.900 M de litros e produz cerca de 8.500 M. Pede renovação geracional, menos entraves ao crescimento das explorações e apoio à exportação."
+  }
+ },
+ {
+  "id": "2026-12-07-carbunco-granja-lechera-anora",
+  "recibido": "2026-12-07",
+  "fecha": {
+   "es": "3 dic 2026",
+   "en": "3 Dec 2026",
+   "fr": "3 déc. 2026",
+   "pt": "3 dez. 2026"
+  },
+  "fuente": "eDairy News",
+  "url": "https://es.edairynews.com/espana-confirma-foco-carbunco-granja-lechera/",
+  "titulo": {
+   "es": "Córdoba: foco de carbunco en una granja de vacuno de leche de Añora con siete animales muertos",
+   "en": "Córdoba: anthrax outbreak on an Añora dairy farm kills seven animals",
+   "fr": "Cordoue : foyer de charbon dans un élevage laitier d’Añora, sept animaux morts",
+   "pt": "Córdova: foco de carbúnculo numa exploração leiteira de Añora com sete animais mortos"
+  },
+  "texto": {
+   "es": "Confirmado carbunco bacteriano en una explotación de 185 cabezas. La granja queda inmovilizada hasta 20 días después de vacunar a todos los animales sensibles, sin casos en los últimos 15 días; no consta extensión a otras granjas.",
+   "en": "Anthrax has been confirmed on a farm with 185 head. It is immobilised until 20 days after all susceptible animals are vaccinated, with no cases in the last 15 days; no spread to other farms has been reported.",
+   "fr": "Charbon bactéridien confirmé dans un élevage de 185 têtes. Il est immobilisé jusqu’à 20 jours après la vaccination de tous les animaux sensibles, sans cas sur les 15 derniers jours ; aucune extension à d’autres élevages n’est signalée.",
+   "pt": "Confirmado carbúnculo bacteridiano numa exploração de 185 cabeças. Fica imobilizada até 20 dias após a vacinação de todos os animais sensíveis, sem casos nos últimos 15 dias; não há registo de propagação a outras explorações."
+  }
+ },
+ {
+  "id": "2026-12-07-fao-indice-lacteos-noviembre",
+  "recibido": "2026-12-07",
+  "fecha": {
+   "es": "6 dic 2026",
+   "en": "6 Dec 2026",
+   "fr": "6 déc. 2026",
+   "pt": "6 dez. 2026"
+  },
+  "fuente": "Agronews Castilla y León",
+  "url": "https://www.agronewscastillayleon.com/precios-alimentos-fao-noviembre-2026/",
+  "titulo": {
+   "es": "FAO: el índice de lácteos sube un 1,4 % en noviembre impulsado por la leche en polvo",
+   "en": "FAO: dairy index rises 1.4% in November, driven by milk powders",
+   "fr": "FAO : l’indice des produits laitiers progresse de 1,4 % en novembre, porté par la poudre de lait",
+   "pt": "FAO: índice de lacticínios sobe 1,4 % em novembro, impulsionado pelo leite em pó"
+  },
+  "texto": {
+   "es": "La leche desnatada en polvo gana un 5,4 % y la entera un 5,3 % en el mes, mientras mantequilla y queso siguen bajando. En un año el índice lácteo cae un 12,1 %, el mayor descenso de los cinco grupos de la FAO.",
+   "en": "Skimmed milk powder gained 5.4% and whole milk powder 5.3% on the month, while butter and cheese kept falling. Year on year the dairy index is down 12.1%, the steepest fall of FAO’s five groups.",
+   "fr": "La poudre de lait écrémé gagne 5,4 % et la poudre grasse 5,3 % sur le mois, tandis que beurre et fromage continuent de baisser. Sur un an, l’indice laitier recule de 12,1 %, la plus forte baisse des cinq groupes de la FAO.",
+   "pt": "O leite em pó desnatado ganha 5,4 % e o gordo 5,3 % no mês, enquanto a manteiga e o queijo continuam a descer. Num ano o índice de lacticínios cai 12,1 %, a maior descida dos cinco grupos da FAO."
+  }
+ },
+ {
   "id": "2026-12-04-coag-contratos-lacteos-vencimiento",
   "recibido": "2026-12-04",
   "fecha": {
