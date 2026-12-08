@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-08-galicia-precio-leche-octubre",
+  "recibido": "2026-12-08",
+  "fecha": {
+   "es": "8 dic 2026",
+   "en": "8 Dec 2026",
+   "fr": "8 déc. 2026",
+   "pt": "8 dez. 2026"
+  },
+  "fuente": "Galiciaé",
+  "url": "https://www.galiciae.com/economia/paradoja-ganaderos-gallegos-vuelven-ser-peor-pagados-espana-pese-producir-mas-leche-que-nadie/20261208050000110949.html",
+  "titulo": {
+   "es": "Galicia: la leche en origen sube a 46,2 céntimos en octubre, aún 2,2 por debajo de la media española",
+   "en": "Galicia: farm-gate milk rises to 46.2 cents in October, still 2.2 below the Spanish average",
+   "fr": "Galice : le lait à la ferme monte à 46,2 centimes en octobre, encore 2,2 sous la moyenne espagnole",
+   "pt": "Galiza: o leite na origem sobe para 46,2 cêntimos em outubro, ainda 2,2 abaixo da média espanhola"
+  },
+  "texto": {
+   "es": "Según el informe de entregas del Ministerio, Galicia pagó 46,2 cts/l en octubre (45,5 en septiembre), frente a 48,4 de media nacional, 49,2 en Asturias y 50,1 en Castilla y León. Aporta el 42 % de la leche y tiene 4.696 ganaderos, 29 menos.",
+   "en": "According to the Ministry deliveries report, Galicia paid 46.2 cents/l in October (45.5 in September), against a national average of 48.4, 49.2 in Asturias and 50.1 in Castile and León. It supplies 42% of the milk and has 4,696 farmers, 29 fewer.",
+   "fr": "Selon le rapport de livraisons du ministère, la Galice a payé 46,2 cts/l en octobre (45,5 en septembre), contre 48,4 en moyenne nationale, 49,2 dans les Asturies et 50,1 en Castille-et-León. Elle fournit 42 % du lait et compte 4 696 éleveurs, 29 de moins.",
+   "pt": "Segundo o relatório de entregas do Ministério, a Galiza pagou 46,2 cênt./l em outubro (45,5 em setembro), face a 48,4 de média nacional, 49,2 nas Astúrias e 50,1 em Castela e Leão. Fornece 42 % do leite e tem 4.696 produtores, menos 29."
+  }
+ },
+ {
   "id": "2026-12-07-galicia-contratos-leche-15-centimos",
   "recibido": "2026-12-07",
   "fecha": {

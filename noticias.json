@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-08-galicia-precio-leche-octubre",
+      "recibido": "2026-12-08",
+      "fecha": {
+        "es": "8 dic 2026",
+        "en": "8 Dec 2026",
+        "fr": "8 déc. 2026",
+        "pt": "8 dez. 2026"
+      },
+      "fuente": "Galiciaé",
+      "url": "https://www.galiciae.com/economia/paradoja-ganaderos-gallegos-vuelven-ser-peor-pagados-espana-pese-producir-mas-leche-que-nadie/20261208050000110949.html",
+      "titulo": {
+        "es": "Galicia: la leche en origen sube a 46,2 céntimos en octubre, aún 2,2 por debajo de la media española",
+        "en": "Galicia: farm-gate milk rises to 46.2 cents in October, still 2.2 below the Spanish average",
+        "fr": "Galice : le lait à la ferme monte à 46,2 centimes en octobre, encore 2,2 sous la moyenne espagnole",
+        "pt": "Galiza: o leite na origem sobe para 46,2 cêntimos em outubro, ainda 2,2 abaixo da média espanhola"
+      },
+      "texto": {
+        "es": "Según el informe de entregas del Ministerio, Galicia pagó 46,2 cts/l en octubre (45,5 en septiembre), frente a 48,4 de media nacional, 49,2 en Asturias y 50,1 en Castilla y León. Aporta el 42 % de la leche y tiene 4.696 ganaderos, 29 menos.",
+        "en": "According to the Ministry deliveries report, Galicia paid 46.2 cents/l in October (45.5 in September), against a national average of 48.4, 49.2 in Asturias and 50.1 in Castile and León. It supplies 42% of the milk and has 4,696 farmers, 29 fewer.",
+        "fr": "Selon le rapport de livraisons du ministère, la Galice a payé 46,2 cts/l en octobre (45,5 en septembre), contre 48,4 en moyenne nationale, 49,2 dans les Asturies et 50,1 en Castille-et-León. Elle fournit 42 % du lait et compte 4 696 éleveurs, 29 de moins.",
+        "pt": "Segundo o relatório de entregas do Ministério, a Galiza pagou 46,2 cênt./l em outubro (45,5 em setembro), face a 48,4 de média nacional, 49,2 nas Astúrias e 50,1 em Castela e Leão. Fornece 42 % do leite e tem 4.696 produtores, menos 29."
+      }
+    },
+    {
       "id": "2026-12-07-galicia-contratos-leche-15-centimos",
       "recibido": "2026-12-07",
       "fecha": {
@@ -1313,54 +1337,6 @@
         "en": "FrieslandCampina’s guaranteed price for December rises by €0.46 to €47.46/100 kg, a smaller increase than the €1.50 rises of previous months as skimmed milk powder prices have stopped climbing. Arla holds conventional milk at €45.42/100 kg.",
         "fr": "Le prix garanti de FrieslandCampina pour décembre progresse de 0,46 € à 47,46 €/100 kg, une hausse plus modeste que celles de 1,50 € des mois précédents, la poudre de lait écrémé ayant cessé de monter. Arla maintient le lait conventionnel à 45,42 €/100 kg.",
         "pt": "O preço garantido da FrieslandCampina para dezembro sobe 0,46 € para 47,46 €/100 kg, uma subida menor do que as de 1,50 € dos meses anteriores, porque o leite em pó desnatado deixou de subir. A Arla mantém o convencional em 45,42 €/100 kg."
-      }
-    },
-    {
-      "id": "2026-11-30-precios-lacteos-ue-finales-noviembre",
-      "recibido": "2026-11-30",
-      "fecha": {
-        "es": "27 nov 2026",
-        "en": "27 Nov 2026",
-        "fr": "27 nov. 2026",
-        "pt": "27 nov. 2026"
-      },
-      "fuente": "IndexBox",
-      "url": "https://www.indexbox.io/es/blog/eu-dairy-commodity-prices-mixed-in-late-november-2026/",
-      "titulo": {
-        "es": "Precios lácteos de la UE a finales de noviembre: la leche desnatada en polvo, a 359 €/100 kg",
-        "en": "EU dairy prices in late November: skimmed milk powder at €359/100 kg",
-        "fr": "Prix laitiers de l’UE fin novembre : la poudre de lait écrémé à 359 €/100 kg",
-        "pt": "Preços lácteos da UE no final de novembro: o leite em pó desnatado a 359 €/100 kg"
-      },
-      "texto": {
-        "es": "Según el Observatorio del Mercado de la Leche de la Comisión Europea (precios al 22 nov), la mantequilla cotiza a 408 €/100 kg, la leche desnatada en polvo a 359 (−25 % interanual) y la entera a 388. En quesos, Gouda 400, Edam 387 y Cheddar 321 €/100 kg.",
-        "en": "According to the European Commission’s Milk Market Observatory (prices to 22 Nov), butter stands at €408/100 kg, skimmed milk powder at €359 (−25% year on year) and whole milk powder at €388. Among cheeses, Gouda is at €400, Edam €387 and Cheddar €321/100 kg.",
-        "fr": "Selon l’Observatoire du marché du lait de la Commission européenne (prix au 22 nov.), le beurre cote 408 €/100 kg, la poudre de lait écrémé 359 (−25 % sur un an) et la poudre grasse 388. Côté fromages, Gouda 400, Edam 387 et Cheddar 321 €/100 kg.",
-        "pt": "Segundo o Observatório do Mercado do Leite da Comissão Europeia (preços até 22 nov.), a manteiga cota a 408 €/100 kg, o leite em pó desnatado a 359 (−25 % em termos homólogos) e o leite em pó gordo a 388. Nos queijos, Gouda 400, Edam 387 e Cheddar 321 €/100 kg."
-      }
-    },
-    {
-      "id": "2026-11-30-precio-leche-productor-europa-fedeleche",
-      "recibido": "2026-11-30",
-      "fecha": {
-        "es": "27 nov 2026",
-        "en": "27 Nov 2026",
-        "fr": "27 nov. 2026",
-        "pt": "27 nov. 2026"
-      },
-      "fuente": "eDairy News",
-      "url": "https://es.edairynews.com/el-precio-de-la-leche-cae-hasta-26-en-europa/",
-      "titulo": {
-        "es": "El precio de la leche al ganadero cae hasta un 26 % en Europa mientras sube en Sudamérica",
-        "en": "Farm-gate milk prices fall by up to 26% in Europe while rising in South America",
-        "fr": "Le prix du lait payé aux éleveurs recule jusqu’à 26 % en Europe et progresse en Amérique du Sud",
-        "pt": "O preço do leite ao produtor cai até 26 % na Europa e sobe na América do Sul"
-      },
-      "texto": {
-        "es": "El informe de Fedeleche con datos de CLAL sitúa la media ponderada de la UE en 45,12 €/100 kg en octubre, por debajo de 2025. Las mayores caídas interanuales, en Chequia (−26,2 %) y Hungría (−25,8 %); en cambio, Brasil sube un 20,5 % y Argentina un 12,9 %.",
-        "en": "Fedeleche’s report, based on CLAL data, puts the EU weighted average at €45.12/100 kg in October, below 2025. The steepest year-on-year falls are in Czechia (−26.2%) and Hungary (−25.8%), while Brazil is up 20.5% and Argentina 12.9%.",
-        "fr": "Le rapport de Fedeleche, fondé sur les données CLAL, situe la moyenne pondérée de l’UE à 45,12 €/100 kg en octobre, sous le niveau de 2025. Les plus fortes baisses sur un an concernent la Tchéquie (−26,2 %) et la Hongrie (−25,8 %), tandis que le Brésil gagne 20,5 % et l’Argentine 12,9 %.",
-        "pt": "O relatório da Fedeleche, com dados da CLAL, situa a média ponderada da UE em 45,12 €/100 kg em outubro, abaixo de 2025. As maiores quedas homólogas registam-se na Chéquia (−26,2 %) e na Hungria (−25,8 %), enquanto o Brasil sobe 20,5 % e a Argentina 12,9 %."
       }
     }
   ]
