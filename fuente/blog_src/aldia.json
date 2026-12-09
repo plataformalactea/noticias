@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-09-perspectivas-ue-2035-lacteos",
+  "recibido": "2026-12-09",
+  "fecha": {
+   "es": "8 dic 2026",
+   "en": "8 Dec 2026",
+   "fr": "8 déc. 2026",
+   "pt": "8 dez. 2026"
+  },
+  "fuente": "El Progreso",
+  "url": "https://www.elprogreso.es/economia/terra-mar/ue-preve-mas-demanda-proteina-lactea-pescados-aves-envejecer-poblacion/202612082013412019385.html",
+  "titulo": {
+   "es": "Perspectivas de la UE hasta 2035: el envejecimiento de la población reforzará la demanda de lácteos",
+   "en": "EU outlook to 2035: an ageing population will strengthen demand for dairy",
+   "fr": "Perspectives de l’UE à l’horizon 2035 : le vieillissement de la population renforcera la demande de produits laitiers",
+   "pt": "Perspetivas da UE até 2035: o envelhecimento da população reforçará a procura de lacticínios"
+  },
+  "texto": {
+   "es": "El informe de Perspectivas Agrícolas de la Comisión Europea, presentado en los EU Agri-Food Days, prevé una preferencia creciente por los lácteos, el pescado y las aves, una producción agraria en aumento constante y alta autosuficiencia de la UE ante una competencia mundial más intensa.",
+   "en": "The European Commission’s Agricultural Outlook, presented at the EU Agri-Food Days, foresees a growing preference for dairy, fish and poultry, steadily rising farm output and high EU self-sufficiency amid tougher global competition.",
+   "fr": "Le rapport de perspectives agricoles de la Commission européenne, présenté lors des EU Agri-Food Days, prévoit une préférence croissante pour les produits laitiers, le poisson et la volaille, une production agricole en hausse constante et une forte autosuffisance de l’UE face à une concurrence mondiale accrue.",
+   "pt": "O relatório de Perspetivas Agrícolas da Comissão Europeia, apresentado nos EU Agri-Food Days, prevê uma preferência crescente por lacticínios, peixe e aves, uma produção agrícola em aumento constante e elevada autossuficiência da UE perante uma concorrência mundial mais intensa."
+  }
+ },
+ {
   "id": "2026-12-08-galicia-precio-leche-octubre",
   "recibido": "2026-12-08",
   "fecha": {

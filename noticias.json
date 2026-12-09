@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-09-perspectivas-ue-2035-lacteos",
+      "recibido": "2026-12-09",
+      "fecha": {
+        "es": "8 dic 2026",
+        "en": "8 Dec 2026",
+        "fr": "8 déc. 2026",
+        "pt": "8 dez. 2026"
+      },
+      "fuente": "El Progreso",
+      "url": "https://www.elprogreso.es/economia/terra-mar/ue-preve-mas-demanda-proteina-lactea-pescados-aves-envejecer-poblacion/202612082013412019385.html",
+      "titulo": {
+        "es": "Perspectivas de la UE hasta 2035: el envejecimiento de la población reforzará la demanda de lácteos",
+        "en": "EU outlook to 2035: an ageing population will strengthen demand for dairy",
+        "fr": "Perspectives de l’UE à l’horizon 2035 : le vieillissement de la population renforcera la demande de produits laitiers",
+        "pt": "Perspetivas da UE até 2035: o envelhecimento da população reforçará a procura de lacticínios"
+      },
+      "texto": {
+        "es": "El informe de Perspectivas Agrícolas de la Comisión Europea, presentado en los EU Agri-Food Days, prevé una preferencia creciente por los lácteos, el pescado y las aves, una producción agraria en aumento constante y alta autosuficiencia de la UE ante una competencia mundial más intensa.",
+        "en": "The European Commission’s Agricultural Outlook, presented at the EU Agri-Food Days, foresees a growing preference for dairy, fish and poultry, steadily rising farm output and high EU self-sufficiency amid tougher global competition.",
+        "fr": "Le rapport de perspectives agricoles de la Commission européenne, présenté lors des EU Agri-Food Days, prévoit une préférence croissante pour les produits laitiers, le poisson et la volaille, une production agricole en hausse constante et une forte autosuffisance de l’UE face à une concurrence mondiale accrue.",
+        "pt": "O relatório de Perspetivas Agrícolas da Comissão Europeia, apresentado nos EU Agri-Food Days, prevê uma preferência crescente por lacticínios, peixe e aves, uma produção agrícola em aumento constante e elevada autossuficiência da UE perante uma concorrência mundial mais intensa."
+      }
+    },
+    {
       "id": "2026-12-08-galicia-precio-leche-octubre",
       "recibido": "2026-12-08",
       "fecha": {
@@ -1313,30 +1337,6 @@
         "en": "At the 1 December auction the average price was USD 4,020/t. Butter fell 6.1% (USD 3,946/t) and whole milk powder 5.2% (USD 3,855/t); cheddar rose 4.1%.",
         "fr": "Lors de l’enchère du 1er décembre, le prix moyen s’est établi à 4 020 USD/t. Le beurre a perdu 6,1 % (3 946 USD/t) et la poudre de lait entier 5,2 % (3 855 USD/t) ; le cheddar a gagné 4,1 %.",
         "pt": "No leilão de 1 de dezembro o preço médio ficou em 4.020 USD/t. A manteiga desceu 6,1 % (3.946 USD/t) e o leite em pó gordo 5,2 % (3.855 USD/t); o cheddar subiu 4,1 %."
-      }
-    },
-    {
-      "id": "2026-12-01-frieslandcampina-arla-precio-leche-diciembre",
-      "recibido": "2026-12-01",
-      "fecha": {
-        "es": "30 nov 2026",
-        "en": "30 Nov 2026",
-        "fr": "30 nov. 2026",
-        "pt": "30 nov. 2026"
-      },
-      "fuente": "AMUSE",
-      "url": "https://amuse-media.com/en/produce/milk-price-december-2026-frieslandcampina-arla",
-      "titulo": {
-        "es": "Precio de la leche en diciembre: FrieslandCampina sube a 47,46 € y Arla repite",
-        "en": "December milk price: FrieslandCampina rises to €47.46 while Arla holds",
-        "fr": "Prix du lait de décembre : FrieslandCampina monte à 47,46 € et Arla reste stable",
-        "pt": "Preço do leite em dezembro: FrieslandCampina sobe para 47,46 € e Arla mantém"
-      },
-      "texto": {
-        "es": "El precio garantizado de FrieslandCampina para diciembre sube 0,46 € hasta 47,46 €/100 kg, una subida menor que las de 1,50 € de meses anteriores porque la leche desnatada en polvo ha dejado de subir. Arla mantiene la convencional en 45,42 €/100 kg.",
-        "en": "FrieslandCampina’s guaranteed price for December rises by €0.46 to €47.46/100 kg, a smaller increase than the €1.50 rises of previous months as skimmed milk powder prices have stopped climbing. Arla holds conventional milk at €45.42/100 kg.",
-        "fr": "Le prix garanti de FrieslandCampina pour décembre progresse de 0,46 € à 47,46 €/100 kg, une hausse plus modeste que celles de 1,50 € des mois précédents, la poudre de lait écrémé ayant cessé de monter. Arla maintient le lait conventionnel à 45,42 €/100 kg.",
-        "pt": "O preço garantido da FrieslandCampina para dezembro sobe 0,46 € para 47,46 €/100 kg, uma subida menor do que as de 1,50 € dos meses anteriores, porque o leite em pó desnatado deixou de subir. A Arla mantém o convencional em 45,42 €/100 kg."
       }
     }
   ]
