@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-10-lonja-leon-leche-oveja-sube",
+  "recibido": "2026-12-10",
+  "fecha": {
+   "es": "9 dic 2026",
+   "en": "9 Dec 2026",
+   "fr": "9 déc. 2026",
+   "pt": "9 dez. 2026"
+  },
+  "fuente": "Agronews Castilla y León",
+  "url": "https://www.agronewscastillayleon.com/lonja-leon-precios-9-diciembre-2026",
+  "titulo": {
+   "es": "Lonja de León: la leche de oveja sube un 2,63 % y la de vaca repite a 0,475 €/l",
+   "en": "León exchange: sheep’s milk up 2.63% while cow’s milk holds at €0.475/l",
+   "fr": "Bourse de León : le lait de brebis gagne 2,63 % et le lait de vache reste à 0,475 €/l",
+   "pt": "Bolsa de León: o leite de ovelha sobe 2,63 % e o de vaca mantém-se a 0,475 €/l"
+  },
+  "texto": {
+   "es": "En la sesión del 9 de diciembre, la leche de oveja (entregas de octubre) pasa de 0,11419 a 0,11719 € por punto de extracto quesero; la de cabra se mantiene en 0,12621 €. El extracto quesero medio de noviembre fue de 13,17 en oveja y 9,16 en cabra.",
+   "en": "At the 9 December session, sheep’s milk (October deliveries) rose from €0.11419 to €0.11719 per point of cheese-making solids; goat’s milk held at €0.12621. Average November cheese-making solids were 13.17 for sheep and 9.16 for goats.",
+   "fr": "Lors de la séance du 9 décembre, le lait de brebis (livraisons d’octobre) passe de 0,11419 à 0,11719 € par point d’extrait fromager ; le lait de chèvre reste à 0,12621 €. L’extrait fromager moyen de novembre était de 13,17 pour la brebis et de 9,16 pour la chèvre.",
+   "pt": "Na sessão de 9 de dezembro, o leite de ovelha (entregas de outubro) passa de 0,11419 para 0,11719 € por ponto de extrato queijeiro; o de cabra mantém-se em 0,12621 €. O extrato queijeiro médio de novembro foi de 13,17 na ovelha e de 9,16 na cabra."
+  }
+ },
+ {
   "id": "2026-12-09-perspectivas-ue-2035-lacteos",
   "recibido": "2026-12-09",
   "fecha": {

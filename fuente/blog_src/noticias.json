@@ -187,12 +187,12 @@
     }
   ],
   "cotizaciones": {
-    "semana": 49,
+    "semana": 50,
     "actualizado": {
-      "es": "2 dic 2026",
-      "en": "2 Dec 2026",
-      "fr": "2 déc. 2026",
-      "pt": "2 dez. 2026"
+      "es": "10 dic 2026",
+      "en": "10 Dec 2026",
+      "fr": "10 déc. 2026",
+      "pt": "10 dez. 2026"
     },
     "filas": [
       {
@@ -254,10 +254,10 @@
       }
     ],
     "nota": {
-      "es": "Fuentes: FEGA / Ministerio de Agricultura (informe de entregas de octubre, publicado por Vaca Pinta el 1 dic) y Lonja de León (26 nov). Leche spot Francia: valor estimado de la mantequilla y la leche en polvo que se obtienen de 1.000 litros, antes de costes de transformación. Precios orientativos, no constituyen oferta.",
-      "en": "Sources: FEGA / Ministry of Agriculture (October deliveries report, published by Vaca Pinta on 1 Dec) and León exchange (26 Nov). Spot milk France: estimated value of the butter and milk powder obtained from 1,000 litres, before processing costs. Indicative prices, not an offer.",
-      "fr": "Sources : FEGA / ministère de l’Agriculture (rapport de livraisons d’octobre, publié par Vaca Pinta le 1er déc.) et Bourse de León (26 nov.). Lait spot France : valeur estimée du beurre et de la poudre de lait obtenus à partir de 1 000 litres, avant coûts de transformation. Prix indicatifs, ne constituent pas une offre.",
-      "pt": "Fontes: FEGA / Ministério da Agricultura (relatório de entregas de outubro, publicado pela Vaca Pinta a 1 dez.) e Bolsa de León (26 nov.). Leite spot França: valor estimado da manteiga e do leite em pó obtidos a partir de 1.000 litros, antes dos custos de transformação. Preços indicativos, não constituem proposta."
+      "es": "Fuentes: FEGA / Ministerio de Agricultura (informe de entregas de octubre, publicado por Vaca Pinta el 1 dic) y Lonja de León (sesión del 9 dic, publicada por Agronews Castilla y León). Leche spot Francia: valor estimado de la mantequilla y la leche en polvo que se obtienen de 1.000 litros, antes de costes de transformación. Precios orientativos, no constituyen oferta.",
+      "en": "Sources: FEGA / Ministry of Agriculture (October deliveries report, published by Vaca Pinta on 1 Dec) and León exchange (9 Dec session, published by Agronews Castilla y León). Spot milk France: estimated value of the butter and milk powder obtained from 1,000 litres, before processing costs. Indicative prices, not an offer.",
+      "fr": "Sources : FEGA / ministère de l’Agriculture (rapport de livraisons d’octobre, publié par Vaca Pinta le 1er déc.) et Bourse de León (séance du 9 déc., publiée par Agronews Castilla y León). Lait spot France : valeur estimée du beurre et de la poudre de lait obtenus à partir de 1 000 litres, avant coûts de transformation. Prix indicatifs, ne constituent pas une offre.",
+      "pt": "Fontes: FEGA / Ministério da Agricultura (relatório de entregas de outubro, publicado pela Vaca Pinta a 1 dez.) e Bolsa de León (sessão de 9 dez., publicada pela Agronews Castilla y León). Leite spot França: valor estimado da manteiga e do leite em pó obtidos a partir de 1.000 litros, antes dos custos de transformação. Preços indicativos, não constituem proposta."
     }
   },
   "temporada": {
@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-10-lonja-leon-leche-oveja-sube",
+      "recibido": "2026-12-10",
+      "fecha": {
+        "es": "9 dic 2026",
+        "en": "9 Dec 2026",
+        "fr": "9 déc. 2026",
+        "pt": "9 dez. 2026"
+      },
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/lonja-leon-precios-9-diciembre-2026",
+      "titulo": {
+        "es": "Lonja de León: la leche de oveja sube un 2,63 % y la de vaca repite a 0,475 €/l",
+        "en": "León exchange: sheep’s milk up 2.63% while cow’s milk holds at €0.475/l",
+        "fr": "Bourse de León : le lait de brebis gagne 2,63 % et le lait de vache reste à 0,475 €/l",
+        "pt": "Bolsa de León: o leite de ovelha sobe 2,63 % e o de vaca mantém-se a 0,475 €/l"
+      },
+      "texto": {
+        "es": "En la sesión del 9 de diciembre, la leche de oveja (entregas de octubre) pasa de 0,11419 a 0,11719 € por punto de extracto quesero; la de cabra se mantiene en 0,12621 €. El extracto quesero medio de noviembre fue de 13,17 en oveja y 9,16 en cabra.",
+        "en": "At the 9 December session, sheep’s milk (October deliveries) rose from €0.11419 to €0.11719 per point of cheese-making solids; goat’s milk held at €0.12621. Average November cheese-making solids were 13.17 for sheep and 9.16 for goats.",
+        "fr": "Lors de la séance du 9 décembre, le lait de brebis (livraisons d’octobre) passe de 0,11419 à 0,11719 € par point d’extrait fromager ; le lait de chèvre reste à 0,12621 €. L’extrait fromager moyen de novembre était de 13,17 pour la brebis et de 9,16 pour la chèvre.",
+        "pt": "Na sessão de 9 de dezembro, o leite de ovelha (entregas de outubro) passa de 0,11419 para 0,11719 € por ponto de extrato queijeiro; o de cabra mantém-se em 0,12621 €. O extrato queijeiro médio de novembro foi de 13,17 na ovelha e de 9,16 na cabra."
+      }
+    },
+    {
       "id": "2026-12-09-perspectivas-ue-2035-lacteos",
       "recibido": "2026-12-09",
       "fecha": {
@@ -1289,54 +1313,6 @@
         "en": "The Bavarian plant, producing since 1972 with about 230 staff, closed on 30 November due to high costs and low utilisation; its output moves to other European sites. Danone keeps its Fulda plant in Germany, with almost 600 workers.",
         "fr": "L’usine bavaroise, en activité depuis 1972 avec environ 230 salariés, a fermé le 30 novembre en raison de coûts élevés et d’une faible utilisation ; sa production part vers d’autres sites européens. Danone conserve en Allemagne l’usine de Fulda, qui compte près de 600 salariés.",
         "pt": "A fábrica da Baviera, a produzir desde 1972 e com cerca de 230 trabalhadores, fechou a 30 de novembro devido a custos elevados e baixa utilização; a produção passa para outras fábricas europeias. A Danone mantém na Alemanha a fábrica de Fulda, com quase 600 trabalhadores."
-      }
-    },
-    {
-      "id": "2026-12-02-precio-medio-leche-octubre-0484",
-      "recibido": "2026-12-02",
-      "fecha": {
-        "es": "1 dic 2026",
-        "en": "1 Dec 2026",
-        "fr": "1 déc. 2026",
-        "pt": "1 dez. 2026"
-      },
-      "fuente": "Vaca Pinta",
-      "url": "https://vacapinta.com/es/mercados/el-precio-medio-de-la-leche-en-espana-alcanza-los.html",
-      "titulo": {
-        "es": "La leche en origen sube a 0,484 €/l en octubre, tercer mes seguido al alza",
-        "en": "Farm-gate milk rises to €0.484/l in October, a third monthly increase",
-        "fr": "Le lait payé au producteur monte à 0,484 €/l en octobre, troisième hausse d’affilée",
-        "pt": "O leite à produção sobe para 0,484 €/l em outubro, terceiro mês consecutivo de subida"
-      },
-      "texto": {
-        "es": "Según el informe de entregas del Ministerio, el precio medio en España pasó de 0,474 a 0,484 €/l; Galicia cobró 0,462 €/l. Las entregas sumaron 612.356 t, un 1,4 % más que en octubre de 2025.",
-        "en": "According to the Ministry’s deliveries report, the average price in Spain went from €0.474 to €0.484/l; Galicia was paid €0.462/l. Deliveries totalled 612,356 t, 1.4% more than in October 2025.",
-        "fr": "Selon le rapport de livraisons du ministère, le prix moyen en Espagne est passé de 0,474 à 0,484 €/l ; la Galice a perçu 0,462 €/l. Les livraisons ont atteint 612 356 t, soit 1,4 % de plus qu’en octobre 2025.",
-        "pt": "Segundo o relatório de entregas do Ministério, o preço médio em Espanha passou de 0,474 para 0,484 €/l; a Galiza recebeu 0,462 €/l. As entregas somaram 612.356 t, mais 1,4 % do que em outubro de 2025."
-      }
-    },
-    {
-      "id": "2026-12-02-gdt-1-diciembre-cae-3-6",
-      "recibido": "2026-12-02",
-      "fecha": {
-        "es": "1 dic 2026",
-        "en": "1 Dec 2026",
-        "fr": "1 déc. 2026",
-        "pt": "1 dez. 2026"
-      },
-      "fuente": "Vaca Pinta",
-      "url": "https://vacapinta.com/es/noticias/fonterra-registra-una-caida-del-valor-de-los-produ.html",
-      "titulo": {
-        "es": "Subasta GDT: el índice cae un 3,6 % arrastrado por la mantequilla y la leche entera en polvo",
-        "en": "GDT auction: index falls 3.6%, dragged down by butter and whole milk powder",
-        "fr": "Enchère GDT : l’indice recule de 3,6 %, entraîné par le beurre et la poudre de lait entier",
-        "pt": "Leilão GDT: o índice cai 3,6 %, arrastado pela manteiga e pelo leite em pó gordo"
-      },
-      "texto": {
-        "es": "En la subasta del 1 de diciembre el precio medio quedó en 4.020 USD/t. La mantequilla bajó un 6,1 % (3.946 USD/t) y la leche entera en polvo un 5,2 % (3.855 USD/t); el cheddar subió un 4,1 %.",
-        "en": "At the 1 December auction the average price was USD 4,020/t. Butter fell 6.1% (USD 3,946/t) and whole milk powder 5.2% (USD 3,855/t); cheddar rose 4.1%.",
-        "fr": "Lors de l’enchère du 1er décembre, le prix moyen s’est établi à 4 020 USD/t. Le beurre a perdu 6,1 % (3 946 USD/t) et la poudre de lait entier 5,2 % (3 855 USD/t) ; le cheddar a gagné 4,1 %.",
-        "pt": "No leilão de 1 de dezembro o preço médio ficou em 4.020 USD/t. A manteiga desceu 6,1 % (3.946 USD/t) e o leite em pó gordo 5,2 % (3.855 USD/t); o cheddar subiu 4,1 %."
       }
     }
   ]
