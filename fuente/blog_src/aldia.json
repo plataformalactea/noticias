@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-11-baleares-provilac-dos-millones",
+  "recibido": "2026-12-11",
+  "fecha": {
+   "es": "10 dic 2026",
+   "en": "10 Dec 2026",
+   "fr": "10 déc. 2026",
+   "pt": "10 dez. 2026"
+  },
+  "fuente": "El Debate",
+  "url": "https://www.eldebate.com/espana/baleares/20261210/dos-millones-sostener-sector-lacteo-balear-cobra-leche-menos-media-nacional_490218.html",
+  "titulo": {
+   "es": "Baleares destina unos 2 millones de euros al vacuno de leche con el plan Provilac 2026",
+   "en": "Balearic Islands allocate about €2 million to dairy farming under the 2026 Provilac plan",
+   "fr": "Les Baléares consacrent environ 2 millions d’euros à l’élevage laitier avec le plan Provilac 2026",
+   "pt": "As Baleares destinam cerca de 2 milhões de euros ao leite de vaca com o plano Provilac 2026"
+  },
+  "texto": {
+   "es": "Menorca recibe 1,6 millones y el resto de islas 395.000 €. De enero a junio el ganadero balear cobró 0,469 €/l, 4,2 céntimos menos que la media española (Menorca, 0,460 €/l). Las solicitudes se pueden presentar hasta el 26 de febrero de 2027.",
+   "en": "Menorca receives €1.6 million and the other islands €395,000. From January to June Balearic farmers were paid €0.469/l, 4.2 cents below the Spanish average (Menorca, €0.460/l). Applications are open until 26 February 2027.",
+   "fr": "Minorque reçoit 1,6 million et les autres îles 395 000 €. De janvier à juin, les éleveurs baléares ont été payés 0,469 €/l, 4,2 centimes de moins que la moyenne espagnole (Minorque : 0,460 €/l). Les demandes sont ouvertes jusqu’au 26 février 2027.",
+   "pt": "Menorca recebe 1,6 milhões e as restantes ilhas 395.000 €. De janeiro a junho, o produtor das Baleares recebeu 0,469 €/l, 4,2 cêntimos abaixo da média espanhola (Menorca: 0,460 €/l). As candidaturas estão abertas até 26 de fevereiro de 2027."
+  }
+ },
+ {
+  "id": "2026-12-11-ue-precio-leche-noviembre-4630",
+  "recibido": "2026-12-11",
+  "fecha": {
+   "es": "9 dic 2026",
+   "en": "9 Dec 2026",
+   "fr": "9 déc. 2026",
+   "pt": "9 dez. 2026"
+  },
+  "fuente": "UkrAgroConsult",
+  "url": "https://ukragroconsult.com/en/news/eu-milk-prices-rise-slightly-in-november-amid-slowing-production-growth/",
+  "titulo": {
+   "es": "UE: la leche al ganadero sube un 0,52 % en noviembre, hasta 46,30 céntimos/kg",
+   "en": "EU: farm-gate milk up 0.52% in November to 46.30 cents/kg",
+   "fr": "UE : le lait payé aux éleveurs progresse de 0,52 % en novembre, à 46,30 centimes/kg",
+   "pt": "UE: o leite ao produtor sobe 0,52 % em novembro, para 46,30 cêntimos/kg"
+  },
+  "texto": {
+   "es": "Según datos provisionales de la Comisión Europea, el precio medio queda un 7,53 % por debajo de hace un año. En el mes destacan Bélgica (+6,24 %, a 47) y Países Bajos (+3,3 %, a 47); en tasa anual caen Alemania (−7,99 %), Francia (−7,35 %) e Italia (−15,17 %).",
+   "en": "According to provisional European Commission data, the average price is 7.53% below a year earlier. Month on month, Belgium (+6.24%, to 47) and the Netherlands (+3.3%, to 47) stand out; year on year, Germany (−7.99%), France (−7.35%) and Italy (−15.17%) are down.",
+   "fr": "Selon les données provisoires de la Commission européenne, le prix moyen est inférieur de 7,53 % à celui d’il y a un an. Sur le mois, la Belgique (+6,24 %, à 47) et les Pays-Bas (+3,3 %, à 47) se distinguent ; sur un an, l’Allemagne (−7,99 %), la France (−7,35 %) et l’Italie (−15,17 %) reculent.",
+   "pt": "Segundo dados provisórios da Comissão Europeia, o preço médio fica 7,53 % abaixo do de há um ano. No mês destacam-se a Bélgica (+6,24 %, para 47) e os Países Baixos (+3,3 %, para 47); em termos homólogos caem a Alemanha (−7,99 %), a França (−7,35 %) e a Itália (−15,17 %)."
+  }
+ },
+ {
+  "id": "2026-12-11-ue-precios-lacteos-diciembre-indexbox",
+  "recibido": "2026-12-11",
+  "fecha": {
+   "es": "10 dic 2026",
+   "en": "10 Dec 2026",
+   "fr": "10 déc. 2026",
+   "pt": "10 dez. 2026"
+  },
+  "fuente": "IndexBox",
+  "url": "https://www.indexbox.io/es/blog/eu-dairy-commodity-prices-mixed-year-on-year-as-of-december-2026/",
+  "titulo": {
+   "es": "Precios lácteos de la UE a principios de diciembre: mantequilla a 384 €/100 kg y desnatada en polvo a 366 €",
+   "en": "EU dairy prices in early December: butter at €384/100 kg and skimmed milk powder at €366",
+   "fr": "Prix laitiers de l’UE début décembre : beurre à 384 €/100 kg et poudre de lait écrémé à 366 €",
+   "pt": "Preços lácteos da UE no início de dezembro: manteiga a 384 €/100 kg e leite em pó desnatado a 366 €"
+  },
+  "texto": {
+   "es": "Referencias del Observatorio Europeo de la leche hasta el 6 de diciembre: leche desnatada en polvo 366 €/100 kg (−18 % interanual), mantequilla 384 € (+78 %), entera en polvo 390 €, suero 184 €, cheddar 341 € (−18 %) y gouda 402 € (−7 %).",
+   "en": "EU Milk Market Observatory reference prices up to 6 December: skimmed milk powder €366/100 kg (−18% year on year), butter €384 (+78%), whole milk powder €390, whey powder €184, cheddar €341 (−18%) and gouda €402 (−7%).",
+   "fr": "Prix de référence de l’Observatoire européen du lait jusqu’au 6 décembre : poudre de lait écrémé 366 €/100 kg (−18 % sur un an), beurre 384 € (+78 %), poudre de lait entier 390 €, lactosérum 184 €, cheddar 341 € (−18 %) et gouda 402 € (−7 %).",
+   "pt": "Preços de referência do Observatório Europeu do Leite até 6 de dezembro: leite em pó desnatado 366 €/100 kg (−18 % em termos homólogos), manteiga 384 € (+78 %), leite em pó gordo 390 €, soro 184 €, cheddar 341 € (−18 %) e gouda 402 € (−7 %)."
+  }
+ },
+ {
   "id": "2026-12-10-lonja-leon-leche-oveja-sube",
   "recibido": "2026-12-10",
   "fecha": {
