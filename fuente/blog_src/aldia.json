@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-14-ovino-caprino-octubre-precios-leche",
+  "recibido": "2026-12-14",
+  "fecha": {
+   "es": "12 dic 2026",
+   "en": "12 Dec 2026",
+   "fr": "12 déc. 2026",
+   "pt": "12 dez. 2026"
+  },
+  "fuente": "AgroCLM",
+  "url": "https://www.agroclm.com/2026/12/12/el-precio-de-la-leche-de-vaca-remonta-en-otono/",
+  "titulo": {
+   "es": "Octubre: la leche de oveja se paga a 1,533 €/l (+8,88 %) y la de cabra a 1,182 €/l (+5,54 %)",
+   "en": "October: sheep’s milk paid at €1.533/l (+8.88%) and goat’s milk at €1.182/l (+5.54%)",
+   "fr": "Octobre : le lait de brebis payé 1,533 €/l (+8,88 %) et le lait de chèvre 1,182 €/l (+5,54 %)",
+   "pt": "Outubro: leite de ovelha pago a 1,533 €/l (+8,88 %) e de cabra a 1,182 €/l (+5,54 %)"
+  },
+  "texto": {
+   "es": "Según INFOLAC (Ministerio), las entregas de oveja bajan un 1,14 % (29,68 millones de litros) y las de cabra suben un 0,99 % (26,71 millones). La oveja cotiza a 11,99 €/hectogrado; hay 2.055 ganaderos de ovino (−6,42 %) y 3.269 de caprino (−4,55 %).",
+   "en": "According to INFOLAC (Ministry), sheep’s milk deliveries fell 1.14% (29.68 million litres) and goat’s milk rose 0.99% (26.71 million). Sheep’s milk stands at €11.99/hectodegree; there are 2,055 sheep farmers (−6.42%) and 3,269 goat farmers (−4.55%).",
+   "fr": "Selon INFOLAC (ministère), les livraisons de lait de brebis reculent de 1,14 % (29,68 millions de litres) et celles de chèvre progressent de 0,99 % (26,71 millions). Le brebis vaut 11,99 €/hectodegré ; 2 055 éleveurs ovins (−6,42 %) et 3 269 caprins (−4,55 %).",
+   "pt": "Segundo o INFOLAC (Ministério), as entregas de leite de ovelha descem 1,14 % (29,68 milhões de litros) e as de cabra sobem 0,99 % (26,71 milhões). A ovelha cota a 11,99 €/hectograu; há 2.055 produtores de ovinos (−6,42 %) e 3.269 de caprinos (−4,55 %)."
+  }
+ },
+ {
+  "id": "2026-12-14-galicia-mercadona-precio-leche-productores",
+  "recibido": "2026-12-14",
+  "fecha": {
+   "es": "11 dic 2026",
+   "en": "11 Dec 2026",
+   "fr": "11 déc. 2026",
+   "pt": "11 dez. 2026"
+  },
+  "fuente": "eDairy News",
+  "url": "https://es.edairynews.com/galicia-mercadona-rebajas-leche-productores/",
+  "titulo": {
+   "es": "Galicia pide a Mercadona que la guerra de precios en la leche no recaiga en los ganaderos",
+   "en": "Galicia asks Mercadona not to let the milk price war fall on farmers",
+   "fr": "La Galice demande à Mercadona que la guerre des prix du lait ne retombe pas sur les éleveurs",
+   "pt": "Galiza pede à Mercadona que a guerra de preços do leite não recaia sobre os produtores"
+  },
+  "texto": {
+   "es": "La conselleira de Medio Rural, María José Gómez, trasladó la petición a directivos de Mercadona en Santiago. Agromuralla recuerda que muchos ganaderos han aceptado subidas de solo 1,5 céntimos por litro hasta marzo de 2027.",
+   "en": "Galicia’s Rural Affairs minister, María José Gómez, raised the request with Mercadona managers in Santiago. Agromuralla notes that many farmers have accepted rises of only 1.5 cents per litre until March 2027.",
+   "fr": "La conseillère au Milieu rural, María José Gómez, a transmis la demande à des dirigeants de Mercadona à Saint-Jacques. Agromuralla rappelle que de nombreux éleveurs ont accepté des hausses de seulement 1,5 centime par litre jusqu’en mars 2027.",
+   "pt": "A conselheira do Meio Rural, María José Gómez, transmitiu o pedido a dirigentes da Mercadona em Santiago. A Agromuralla lembra que muitos produtores aceitaram subidas de apenas 1,5 cêntimos por litro até março de 2027."
+  }
+ },
+ {
   "id": "2026-12-11-baleares-provilac-dos-millones",
   "recibido": "2026-12-11",
   "fecha": {
