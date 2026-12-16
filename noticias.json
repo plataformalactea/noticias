@@ -1004,6 +1004,126 @@
   },
   "aldia": [
     {
+      "id": "2026-12-16-gdt-ultima-subasta-2026",
+      "recibido": "2026-12-16",
+      "fecha": {
+        "es": "15 dic 2026",
+        "en": "15 Dec 2026",
+        "fr": "15 déc. 2026",
+        "pt": "15 dez. 2026"
+      },
+      "fuente": "Vaca Pinta",
+      "url": "https://vacapinta.com/es/mercados/fonterra-cierra-2026-valor-medio-lacteos-3902-.html",
+      "titulo": {
+        "es": "Última subasta GDT del año: el índice baja un 3 % y la desnatada en polvo cede un 4,3 %",
+        "en": "Final GDT auction of the year: index down 3% and skimmed milk powder down 4.3%",
+        "fr": "Dernière enchère GDT de l’année : l’indice perd 3 % et la poudre écrémée 4,3 %",
+        "pt": "Último leilão GDT do ano: o índice desce 3 % e o leite em pó magro recua 4,3 %"
+      },
+      "texto": {
+        "es": "El precio medio queda en 3.902 $/t. La desnatada en polvo cierra a 3.981 $/t, la entera a 3.743 $/t (−3,3 %), la mantequilla a 3.843 $/t (−2,6 %) y el cheddar a 3.920 $/t (−1,1 %); la mozzarella sube un 0,1 %, hasta 4.083 $/t. Es la segunda bajada seguida.",
+        "en": "The average price stands at $3,902/t. Skimmed milk powder closes at $3,981/t, whole milk powder at $3,743/t (−3.3%), butter at $3,843/t (−2.6%) and cheddar at $3,920/t (−1.1%); mozzarella edges up 0.1% to $4,083/t. It is the second fall in a row.",
+        "fr": "Le prix moyen s’établit à 3 902 $/t. La poudre écrémée termine à 3 981 $/t, la poudre entière à 3 743 $/t (−3,3 %), le beurre à 3 843 $/t (−2,6 %) et le cheddar à 3 920 $/t (−1,1 %) ; la mozzarella gagne 0,1 %, à 4 083 $/t. C’est la deuxième baisse de suite.",
+        "pt": "O preço médio fica em 3.902 $/t. O leite em pó magro fecha a 3.981 $/t, o gordo a 3.743 $/t (−3,3 %), a manteiga a 3.843 $/t (−2,6 %) e o cheddar a 3.920 $/t (−1,1 %); a mozzarella sobe 0,1 %, para 4.083 $/t. É a segunda descida seguida."
+      }
+    },
+    {
+      "id": "2026-12-16-lakeland-tirlan-fusion-irlanda",
+      "recibido": "2026-12-16",
+      "fecha": {
+        "es": "15 dic 2026",
+        "en": "15 Dec 2026",
+        "fr": "15 déc. 2026",
+        "pt": "15 dez. 2026"
+      },
+      "fuente": "Agriland",
+      "url": "https://www.agriland.ie/farming-news/lakeland-dairies-and-tirlan-enter-discussions-on-potential-merger/",
+      "titulo": {
+        "es": "Irlanda: Lakeland Dairies y Tirlán negocian una fusión con unos 4.400 millones de euros de ingresos",
+        "en": "Ireland: Lakeland Dairies and Tirlán in merger talks, with combined revenue of about €4.4 billion",
+        "fr": "Irlande : Lakeland Dairies et Tirlán discutent d’une fusion pesant environ 4,4 milliards d’euros",
+        "pt": "Irlanda: Lakeland Dairies e Tirlán negoceiam fusão com cerca de 4.400 milhões de euros de receitas"
+      },
+      "texto": {
+        "es": "La cooperativa resultante reuniría 5.350 millones de litros de leche y unos 7.500 ganaderos y agricultores. El análisis se prolongará hasta el primer semestre de 2027; después harían falta el voto de los socios y las autorizaciones regulatorias.",
+        "en": "The resulting co-operative would bring together 5.35 billion litres of milk and around 7,500 farmer suppliers. The assessment will run into the first half of 2027; a members’ vote and regulatory approvals would then be needed.",
+        "fr": "La coopérative issue du rapprochement réunirait 5,35 milliards de litres de lait et environ 7 500 agriculteurs. L’analyse se poursuivra jusqu’au premier semestre 2027 ; il faudrait ensuite le vote des adhérents et les autorisations réglementaires.",
+        "pt": "A cooperativa resultante reuniria 5.350 milhões de litros de leite e cerca de 7.500 agricultores. A análise prolonga-se até ao primeiro semestre de 2027; depois seriam necessários o voto dos sócios e as autorizações regulamentares."
+      }
+    },
+    {
+      "id": "2026-12-16-ue-produccion-leche-enero-septiembre",
+      "recibido": "2026-12-16",
+      "fecha": {
+        "es": "15 dic 2026",
+        "en": "15 Dec 2026",
+        "fr": "15 déc. 2026",
+        "pt": "15 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/europa-produce-mas-leche-record/",
+      "titulo": {
+        "es": "La UE recoge un 2,6 % más de leche hasta septiembre y apunta a un récord anual",
+        "en": "EU milk deliveries up 2.6% to September, heading for a record year",
+        "fr": "UE : la collecte laitière progresse de 2,6 % à fin septembre et vise un record annuel",
+        "pt": "UE: recolha de leite sobe 2,6 % até setembro e aponta para um recorde anual"
+      },
+      "texto": {
+        "es": "Entre enero y septiembre se entregaron 115,1 millones de toneladas. Crecen Alemania (+4,8 %), Bélgica (+5,1 %), Italia (+3,6 %) y España (+1,8 %); cae Irlanda (−2,7 %). La UE fabricó más desnatada en polvo (+7,9 %), mantequilla (+7,6 %) y queso (+3,5 %).",
+        "en": "Deliveries reached 115.1 million tonnes between January and September. Germany (+4.8%), Belgium (+5.1%), Italy (+3.6%) and Spain (+1.8%) grew; Ireland fell (−2.7%). The EU made more skimmed milk powder (+7.9%), butter (+7.6%) and cheese (+3.5%).",
+        "fr": "De janvier à septembre, 115,1 millions de tonnes ont été livrées. Hausse en Allemagne (+4,8 %), en Belgique (+5,1 %), en Italie (+3,6 %) et en Espagne (+1,8 %) ; baisse en Irlande (−2,7 %). L’UE a produit plus de poudre écrémée (+7,9 %), de beurre (+7,6 %) et de fromage (+3,5 %).",
+        "pt": "Entre janeiro e setembro foram entregues 115,1 milhões de toneladas. Crescem a Alemanha (+4,8 %), a Bélgica (+5,1 %), a Itália (+3,6 %) e Espanha (+1,8 %); cai a Irlanda (−2,7 %). A UE produziu mais leite em pó magro (+7,9 %), manteiga (+7,6 %) e queijo (+3,5 %)."
+      }
+    },
+    {
+      "id": "2026-12-16-corural-fruga-lactogal-clun",
+      "recibido": "2026-12-16",
+      "fecha": {
+        "es": "14 dic 2026",
+        "en": "14 Dec 2026",
+        "fr": "14 déc. 2026",
+        "pt": "14 dez. 2026"
+      },
+      "fuente": "Campo Galego",
+      "url": "https://www.campogalego.es/la-fruga-critica-que-la-operacion-corural-supone-perder-el-mayor-grupo-cooperativo-lacteo-gallego-promovido-por-la-xunta/",
+      "titulo": {
+        "es": "Galicia: Fruga critica que Lactogal controle el 70 % de CoRural y Clun solo el 30 %",
+        "en": "Galicia: farm union Fruga objects to Lactogal holding 70% of CoRural and Clun only 30%",
+        "fr": "Galice : le syndicat Fruga critique le contrôle de CoRural par Lactogal (70 %), face à Clun (30 %)",
+        "pt": "Galiza: Fruga critica que a Lactogal controle 70 % da CoRural e a Clun apenas 30 %"
+      },
+      "texto": {
+        "es": "La organización agraria sostiene que la cooperativa gallega quedará en minoría en la sociedad que comercializará su leche y pide explicaciones a la Xunta. Clun nació en 2017 de la unión de Feiraco, Os Irmandiños y Melisanto.",
+        "en": "The farmers’ organisation argues that the Galician co-operative will be a minority partner in the company marketing its milk, and wants an explanation from the regional government. Clun was formed in 2017 by Feiraco, Os Irmandiños and Melisanto.",
+        "fr": "L’organisation agricole estime que la coopérative galicienne sera minoritaire dans la société qui commercialisera son lait et demande des explications au gouvernement régional. Clun est née en 2017 de l’union de Feiraco, Os Irmandiños et Melisanto.",
+        "pt": "A organização agrária sustenta que a cooperativa galega ficará em minoria na sociedade que comercializará o seu leite e pede explicações à Xunta. A Clun nasceu em 2017 da união da Feiraco, Os Irmandiños e Melisanto."
+      }
+    },
+    {
+      "id": "2026-12-16-pt-lactea-plataforma-tecnologica",
+      "recibido": "2026-12-16",
+      "fecha": {
+        "es": "14 dic 2026",
+        "en": "14 Dec 2026",
+        "fr": "14 déc. 2026",
+        "pt": "14 dez. 2026"
+      },
+      "fuente": "Vaca Pinta",
+      "url": "https://vacapinta.com/es/noticias/nace-pt-lactea-la-plataforma-tecnologica-espanola.html",
+      "titulo": {
+        "es": "Nace PT Láctea, plataforma tecnológica del sector lácteo español con 63 entidades",
+        "en": "PT Láctea launched: a technology platform for Spain’s dairy sector with 63 organisations",
+        "fr": "Naissance de PT Láctea, plateforme technologique de la filière laitière espagnole, avec 63 entités",
+        "pt": "Nasce a PT Láctea, plataforma tecnológica do setor lácteo espanhol com 63 entidades"
+      },
+      "texto": {
+        "es": "Reúne a 37 empresas y cooperativas, 11 centros tecnológicos y de investigación, 5 universidades y campus y otras entidades de 12 comunidades autónomas y Portugal. La gestiona Clusaga, arranca en enero de 2027 y preparará una agenda de I+D+i láctea para 2028-2034.",
+        "en": "It brings together 37 companies and co-operatives, 11 technology and research centres, 5 universities and campuses and other bodies from 12 Spanish regions and Portugal. Run by Clusaga, it starts in January 2027 and will draft a dairy R&D agenda for 2028–2034.",
+        "fr": "Elle réunit 37 entreprises et coopératives, 11 centres technologiques et de recherche, 5 universités et campus et d’autres entités de 12 régions espagnoles et du Portugal. Gérée par Clusaga, elle démarre en janvier 2027 et préparera un programme de R&D laitière 2028-2034.",
+        "pt": "Reúne 37 empresas e cooperativas, 11 centros tecnológicos e de investigação, 5 universidades e campus e outras entidades de 12 comunidades autónomas e de Portugal. Gerida pela Clusaga, arranca em janeiro de 2027 e preparará uma agenda de I&D láctea para 2028-2034."
+      }
+    },
+    {
       "id": "2026-12-15-fenil-javier-valle-director-general",
       "recibido": "2026-12-15",
       "fecha": {
@@ -1289,30 +1409,6 @@
         "en": "The European Commission’s Agricultural Outlook, presented at the EU Agri-Food Days, foresees a growing preference for dairy, fish and poultry, steadily rising farm output and high EU self-sufficiency amid tougher global competition.",
         "fr": "Le rapport de perspectives agricoles de la Commission européenne, présenté lors des EU Agri-Food Days, prévoit une préférence croissante pour les produits laitiers, le poisson et la volaille, une production agricole en hausse constante et une forte autosuffisance de l’UE face à une concurrence mondiale accrue.",
         "pt": "O relatório de Perspetivas Agrícolas da Comissão Europeia, apresentado nos EU Agri-Food Days, prevê uma preferência crescente por lacticínios, peixe e aves, uma produção agrícola em aumento constante e elevada autossuficiência da UE perante uma concorrência mundial mais intensa."
-      }
-    },
-    {
-      "id": "2026-12-08-galicia-precio-leche-octubre",
-      "recibido": "2026-12-08",
-      "fecha": {
-        "es": "8 dic 2026",
-        "en": "8 Dec 2026",
-        "fr": "8 déc. 2026",
-        "pt": "8 dez. 2026"
-      },
-      "fuente": "Galiciaé",
-      "url": "https://www.galiciae.com/economia/paradoja-ganaderos-gallegos-vuelven-ser-peor-pagados-espana-pese-producir-mas-leche-que-nadie/20261208050000110949.html",
-      "titulo": {
-        "es": "Galicia: la leche en origen sube a 46,2 céntimos en octubre, aún 2,2 por debajo de la media española",
-        "en": "Galicia: farm-gate milk rises to 46.2 cents in October, still 2.2 below the Spanish average",
-        "fr": "Galice : le lait à la ferme monte à 46,2 centimes en octobre, encore 2,2 sous la moyenne espagnole",
-        "pt": "Galiza: o leite na origem sobe para 46,2 cêntimos em outubro, ainda 2,2 abaixo da média espanhola"
-      },
-      "texto": {
-        "es": "Según el informe de entregas del Ministerio, Galicia pagó 46,2 cts/l en octubre (45,5 en septiembre), frente a 48,4 de media nacional, 49,2 en Asturias y 50,1 en Castilla y León. Aporta el 42 % de la leche y tiene 4.696 ganaderos, 29 menos.",
-        "en": "According to the Ministry deliveries report, Galicia paid 46.2 cents/l in October (45.5 in September), against a national average of 48.4, 49.2 in Asturias and 50.1 in Castile and León. It supplies 42% of the milk and has 4,696 farmers, 29 fewer.",
-        "fr": "Selon le rapport de livraisons du ministère, la Galice a payé 46,2 cts/l en octobre (45,5 en septembre), contre 48,4 en moyenne nationale, 49,2 dans les Asturies et 50,1 en Castille-et-León. Elle fournit 42 % du lait et compte 4 696 éleveurs, 29 de moins.",
-        "pt": "Segundo o relatório de entregas do Ministério, a Galiza pagou 46,2 cênt./l em outubro (45,5 em setembro), face a 48,4 de média nacional, 49,2 nas Astúrias e 50,1 em Castela e Leão. Fornece 42 % do leite e tem 4.696 produtores, menos 29."
       }
     }
   ]
