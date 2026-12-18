@@ -1004,6 +1004,102 @@
   },
   "aldia": [
     {
+      "id": "2026-12-18-cnmc-autoriza-corural",
+      "recibido": "2026-12-18",
+      "fecha": {
+        "es": "16 dic 2026",
+        "en": "16 Dec 2026",
+        "fr": "16 déc. 2026",
+        "pt": "16 dez. 2026"
+      },
+      "fuente": "Galiciapress",
+      "url": "https://www.galiciapress.es/articulo/empresas/2026-12-16/6134269-cnmc-autoriza-union-clun-leche-celta",
+      "titulo": {
+        "es": "La CNMC autoriza CoRural, la unión de Clun y Leche Celta, con 600 millones de euros de negocio",
+        "en": "Spain’s competition authority clears CoRural, the Clun–Leche Celta tie-up with €600 million in turnover",
+        "fr": "Espagne : la CNMC autorise CoRural, l’union de Clun et Leche Celta, avec 600 millions d’euros d’activité",
+        "pt": "Espanha: a CNMC autoriza a CoRural, união da Clun e da Leche Celta, com 600 milhões de euros de negócio"
+      },
+      "texto": {
+        "es": "El nuevo grupo lácteo gallego, con sede en Santiago, suma 1.400 productores de leche, 800 trabajadores y ocho plantas, con marcas como Celta, Feiraco y Clesa. No han trascendido las condiciones fijadas por Competencia.",
+        "en": "The new Galician dairy group, based in Santiago, brings together 1,400 milk producers, 800 employees and eight plants, with brands such as Celta, Feiraco and Clesa. The conditions set by the competition authority have not been disclosed.",
+        "fr": "Le nouveau groupe laitier galicien, basé à Saint-Jacques-de-Compostelle, réunit 1 400 producteurs de lait, 800 salariés et huit usines, avec des marques comme Celta, Feiraco et Clesa. Les conditions fixées par l’autorité de la concurrence n’ont pas été dévoilées.",
+        "pt": "O novo grupo lácteo galego, com sede em Santiago, reúne 1.400 produtores de leite, 800 trabalhadores e oito fábricas, com marcas como Celta, Feiraco e Clesa. Não são conhecidas as condições impostas pela autoridade da concorrência."
+      }
+    },
+    {
+      "id": "2026-12-18-ifcn-granjas-espana-2035",
+      "recibido": "2026-12-18",
+      "fecha": {
+        "es": "17 dic 2026",
+        "en": "17 Dec 2026",
+        "fr": "17 déc. 2026",
+        "pt": "17 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/espana-perder-3-000-granjas-lecheras-2035/",
+      "titulo": {
+        "es": "España bajaría de 6.000 granjas de vacuno de leche en 2035, según un informe del IFCN para InLac",
+        "en": "Spain could fall below 6,000 dairy cattle farms by 2035, according to an IFCN report for InLac",
+        "fr": "L’Espagne passerait sous les 6 000 élevages bovins laitiers en 2035, selon un rapport de l’IFCN pour InLac",
+        "pt": "Espanha ficaria abaixo das 6.000 explorações de bovinos de leite em 2035, segundo um relatório do IFCN para a InLac"
+      },
+      "texto": {
+        "es": "En 2025 había unas 9.000, de modo que desaparecería más de un tercio, aunque la producción se mantendría prácticamente estable. En octubre de 2026 entregaron leche 8.365 ganaderos, 489 menos que un año antes.",
+        "en": "There were around 9,000 in 2025, so more than a third would disappear, although production would remain practically stable. In October 2026, 8,365 farmers delivered milk, 489 fewer than a year earlier.",
+        "fr": "On en comptait environ 9 000 en 2025 : plus d’un tiers disparaîtrait donc, même si la production resterait pratiquement stable. En octobre 2026, 8 365 éleveurs ont livré du lait, soit 489 de moins qu’un an plus tôt.",
+        "pt": "Em 2025 havia cerca de 9.000, pelo que desapareceria mais de um terço, embora a produção se mantivesse praticamente estável. Em outubro de 2026 entregaram leite 8.365 produtores, menos 489 do que um ano antes."
+      }
+    },
+    {
+      "id": "2026-12-18-precios-ue-13-diciembre",
+      "recibido": "2026-12-18",
+      "fecha": {
+        "es": "17 dic 2026",
+        "en": "17 Dec 2026",
+        "fr": "17 déc. 2026",
+        "pt": "17 dez. 2026"
+      },
+      "fuente": "IndexBox",
+      "url": "https://www.indexbox.io/blog/eu-dairy-prices-diverge-butter-and-milk-powders-rise-cheese-benchmarks-fall/",
+      "titulo": {
+        "es": "Precios lácteos de la UE al 13 de diciembre: mantequilla a 389 €/100 kg y desnatada en polvo a 362 €",
+        "en": "EU dairy prices at 13 December: butter at €389/100 kg and skimmed milk powder at €362",
+        "fr": "Prix laitiers de l’UE au 13 décembre : beurre à 389 €/100 kg et poudre écrémée à 362 €",
+        "pt": "Preços lácteos da UE a 13 de dezembro: manteiga a 389 €/100 kg e leite em pó magro a 362 €"
+      },
+      "texto": {
+        "es": "Según los datos semanales de la Comisión Europea, la leche entera en polvo cotiza a 393 €/100 kg. En quesos, el emmental está a 543 €, el gouda a 410 €, el edam a 383 € y el cheddar a 343 €.",
+        "en": "According to the European Commission’s weekly data, whole milk powder stands at €393/100 kg. Among cheeses, Emmental is at €543, Gouda at €410, Edam at €383 and Cheddar at €343.",
+        "fr": "Selon les données hebdomadaires de la Commission européenne, la poudre de lait entier s’établit à 393 €/100 kg. Côté fromages, l’emmental est à 543 €, le gouda à 410 €, l’edam à 383 € et le cheddar à 343 €.",
+        "pt": "Segundo os dados semanais da Comissão Europeia, o leite em pó gordo está a 393 €/100 kg. Nos queijos, o emmental está a 543 €, o gouda a 410 €, o edam a 383 € e o cheddar a 343 €."
+      }
+    },
+    {
+      "id": "2026-12-18-tirlan-precio-minimo-invierno",
+      "recibido": "2026-12-18",
+      "fecha": {
+        "es": "16 dic 2026",
+        "en": "16 Dec 2026",
+        "fr": "16 déc. 2026",
+        "pt": "16 dez. 2026"
+      },
+      "fuente": "Agriland",
+      "url": "https://www.agriland.ie/farming-news/tirlan-increases-floor-milk-price-for-january-and-february/",
+      "titulo": {
+        "es": "Irlanda: Tirlán sube el precio mínimo de la leche a 40,83 céntimos/l para enero y febrero",
+        "en": "Ireland: Tirlán raises its floor milk price to 40.83 cents/l for January and February",
+        "fr": "Irlande : Tirlán relève son prix plancher du lait à 40,83 centimes/l pour janvier et février",
+        "pt": "Irlanda: a Tirlán sobe o preço mínimo do leite para 40,83 cêntimos/l em janeiro e fevereiro"
+      },
+      "texto": {
+        "es": "Son 0,75 céntimos más, IVA incluido. La cooperativa abonará además en enero un ajuste de 0,75 céntimos por litro por la leche entregada entre septiembre y diciembre de 2026, y pagos estacionales de 5 céntimos en diciembre y febrero y de 9 en enero.",
+        "en": "That is 0.75 cents more, VAT included. In January the co-op will also pay a 0.75 cents/l adjustment on milk supplied from September to December 2026, plus seasonal payments of 5 cents in December and February and 9 cents in January.",
+        "fr": "Soit 0,75 centime de plus, TVA incluse. La coopérative versera aussi en janvier un ajustement de 0,75 centime par litre sur le lait livré de septembre à décembre 2026, ainsi que des primes saisonnières de 5 centimes en décembre et février et de 9 en janvier.",
+        "pt": "São mais 0,75 cêntimos, IVA incluído. A cooperativa pagará ainda em janeiro um ajuste de 0,75 cêntimos por litro pelo leite entregue entre setembro e dezembro de 2026, e pagamentos sazonais de 5 cêntimos em dezembro e fevereiro e de 9 em janeiro."
+      }
+    },
+    {
       "id": "2026-12-17-inlac-presidente-jose-ramon-gonzalez",
       "recibido": "2026-12-17",
       "fecha": {
@@ -1457,30 +1553,6 @@
         "en": "EU Milk Market Observatory reference prices up to 6 December: skimmed milk powder €366/100 kg (−18% year on year), butter €384 (+78%), whole milk powder €390, whey powder €184, cheddar €341 (−18%) and gouda €402 (−7%).",
         "fr": "Prix de référence de l’Observatoire européen du lait jusqu’au 6 décembre : poudre de lait écrémé 366 €/100 kg (−18 % sur un an), beurre 384 € (+78 %), poudre de lait entier 390 €, lactosérum 184 €, cheddar 341 € (−18 %) et gouda 402 € (−7 %).",
         "pt": "Preços de referência do Observatório Europeu do Leite até 6 de dezembro: leite em pó desnatado 366 €/100 kg (−18 % em termos homólogos), manteiga 384 € (+78 %), leite em pó gordo 390 €, soro 184 €, cheddar 341 € (−18 %) e gouda 402 € (−7 %)."
-      }
-    },
-    {
-      "id": "2026-12-10-lonja-leon-leche-oveja-sube",
-      "recibido": "2026-12-10",
-      "fecha": {
-        "es": "9 dic 2026",
-        "en": "9 Dec 2026",
-        "fr": "9 déc. 2026",
-        "pt": "9 dez. 2026"
-      },
-      "fuente": "Agronews Castilla y León",
-      "url": "https://www.agronewscastillayleon.com/lonja-leon-precios-9-diciembre-2026",
-      "titulo": {
-        "es": "Lonja de León: la leche de oveja sube un 2,63 % y la de vaca repite a 0,475 €/l",
-        "en": "León exchange: sheep’s milk up 2.63% while cow’s milk holds at €0.475/l",
-        "fr": "Bourse de León : le lait de brebis gagne 2,63 % et le lait de vache reste à 0,475 €/l",
-        "pt": "Bolsa de León: o leite de ovelha sobe 2,63 % e o de vaca mantém-se a 0,475 €/l"
-      },
-      "texto": {
-        "es": "En la sesión del 9 de diciembre, la leche de oveja (entregas de octubre) pasa de 0,11419 a 0,11719 € por punto de extracto quesero; la de cabra se mantiene en 0,12621 €. El extracto quesero medio de noviembre fue de 13,17 en oveja y 9,16 en cabra.",
-        "en": "At the 9 December session, sheep’s milk (October deliveries) rose from €0.11419 to €0.11719 per point of cheese-making solids; goat’s milk held at €0.12621. Average November cheese-making solids were 13.17 for sheep and 9.16 for goats.",
-        "fr": "Lors de la séance du 9 décembre, le lait de brebis (livraisons d’octobre) passe de 0,11419 à 0,11719 € par point d’extrait fromager ; le lait de chèvre reste à 0,12621 €. L’extrait fromager moyen de novembre était de 13,17 pour la brebis et de 9,16 pour la chèvre.",
-        "pt": "Na sessão de 9 de dezembro, o leite de ovelha (entregas de outubro) passa de 0,11419 para 0,11719 € por ponto de extrato queijeiro; o de cabra mantém-se em 0,12621 €. O extrato queijeiro médio de novembro foi de 13,17 na ovelha e de 9,16 na cabra."
       }
     }
   ]
