@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-21-union-de-uniones-lactogal-pascual",
+  "recibido": "2026-12-21",
+  "fecha": {
+   "es": "18 dic 2026",
+   "en": "18 Dec 2026",
+   "fr": "18 déc. 2026",
+   "pt": "18 dez. 2026"
+  },
+  "fuente": "Agroinformación",
+  "url": "https://agroinformacion.com/advierten-a-competencia-de-la-tendencia-de-concentracion-de-la-industria-lactea-ante-una-eventual-fusion-de-lactogal-y-pascual/",
+  "titulo": {
+   "es": "Unión de Uniones alerta a la CNMC: una fusión de Lactogal y Pascual concentraría el 15 % de la leche española",
+   "en": "Unión de Uniones warns Spain’s competition authority: a Lactogal–Pascual merger would concentrate 15% of Spanish milk",
+   "fr": "Unión de Uniones alerte la CNMC : une fusion Lactogal–Pascual concentrerait 15 % du lait espagnol",
+   "pt": "Unión de Uniones alerta a CNMC: uma fusão da Lactogal com a Pascual concentraria 15 % do leite espanhol"
+  },
+  "texto": {
+   "es": "La organización agraria recuerda que Lactogal procesa unos 1.200 millones de litros al año en la península y, con datos del INE, que solo 25 de las 1.651 industrias lácteas superan los 250 empleados y reúnen el 72 % de la facturación. Pide definir la posición de dominio en la Ley de la Cadena.",
+   "en": "The farm organisation notes that Lactogal processes around 1.2 billion litres a year in Iberia and, citing INE data, that only 25 of the 1,651 dairy processors employ more than 250 people, accounting for 72% of turnover. It wants dominant position defined in the Food Chain Law.",
+   "fr": "L’organisation agricole rappelle que Lactogal transforme environ 1,2 milliard de litres par an dans la péninsule et, selon l’INE, que seules 25 des 1 651 laiteries comptent plus de 250 salariés et réalisent 72 % du chiffre d’affaires. Elle demande de définir la position dominante dans la loi sur la chaîne alimentaire.",
+   "pt": "A organização agrícola lembra que a Lactogal transforma cerca de 1.200 milhões de litros por ano na península e, com dados do INE, que só 25 das 1.651 indústrias lácteas têm mais de 250 trabalhadores e concentram 72 % da faturação. Pede que a Lei da Cadeia defina a posição dominante."
+  }
+ },
+ {
+  "id": "2026-12-21-xunta-precios-contratos-insuficientes",
+  "recibido": "2026-12-21",
+  "fecha": {
+   "es": "19 dic 2026",
+   "en": "19 Dec 2026",
+   "fr": "19 déc. 2026",
+   "pt": "19 dez. 2026"
+  },
+  "fuente": "Agroinformación",
+  "url": "https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/",
+  "titulo": {
+   "es": "Galicia: la Xunta ve «insuficientes» las subidas de precio de la leche en los últimos contratos",
+   "en": "Galicia: regional government calls milk price rises in the latest contracts “insufficient”",
+   "fr": "Galice : la Xunta juge « insuffisantes » les hausses du prix du lait dans les derniers contrats",
+   "pt": "Galiza: a Xunta considera «insuficientes» as subidas do preço do leite nos últimos contratos"
+  },
+  "texto": {
+   "es": "En el pleno del Observatorio do Sector Lácteo (18 dic), la Consellería do Medio Rural anunció más controles de las relaciones comerciales y una nueva clasificación de las granjas por producción, que pasa de seis a nueve tramos y sustituye a la vigente desde 2009.",
+   "en": "At the plenary of the Galician Dairy Sector Observatory (18 Dec), the regional farm ministry announced tighter checks on commercial relations and a new classification of farms by output, moving from six to nine bands and replacing the one in force since 2009.",
+   "fr": "Lors de la plénière de l’Observatoire du secteur laitier de Galice (18 déc.), le ministère régional de l’Agriculture a annoncé davantage de contrôles des relations commerciales et une nouvelle classification des élevages par production, qui passe de six à neuf tranches et remplace celle en vigueur depuis 2009.",
+   "pt": "No plenário do Observatório do Setor Lácteo da Galiza (18 dez.), a Consellería do Medio Rural anunciou mais controlos das relações comerciais e uma nova classificação das explorações por produção, que passa de seis para nove escalões e substitui a vigente desde 2009."
+  }
+ },
+ {
   "id": "2026-12-18-cnmc-autoriza-corural",
   "recibido": "2026-12-18",
   "fecha": {
