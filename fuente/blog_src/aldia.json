@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-22-eurostat-leche-ue-baja-14-2026",
+  "recibido": "2026-12-22",
+  "fecha": {
+   "es": "20 dic 2026",
+   "en": "20 Dec 2026",
+   "fr": "20 déc. 2026",
+   "pt": "20 dez. 2026"
+  },
+  "fuente": "eDairy News",
+  "url": "https://en.edairynews.com/eu-milk-prices-drop-14-in-2026-as-input-costs-rise-5/",
+  "titulo": {
+   "es": "Eurostat: la leche al productor cae un 14 % en la UE en 2026 mientras los insumos suben un 5 %",
+   "en": "Eurostat: EU farm-gate milk prices fall 14% in 2026 while input costs rise 5%",
+   "fr": "Eurostat : le prix du lait à la production recule de 14 % dans l’UE en 2026, les intrants augmentent de 5 %",
+   "pt": "Eurostat: o leite ao produtor cai 14 % na UE em 2026 enquanto os fatores de produção sobem 5 %"
+  },
+  "texto": {
+   "es": "Según la estimación preliminar de Eurostat, el precio de la leche bajó en 23 Estados miembros; solo subió en Chipre, Malta, Grecia y Rumanía. Las mayores caídas, en Hungría (−30 %) y Alemania (−23 %). La energía encareció un 17 % y los fertilizantes un 12 %.",
+   "en": "According to Eurostat’s preliminary estimate, milk prices fell in 23 member states and rose only in Cyprus, Malta, Greece and Romania. The steepest drops were in Hungary (−30%) and Germany (−23%). Energy costs rose 17% and fertilisers 12%.",
+   "fr": "Selon l’estimation préliminaire d’Eurostat, le prix du lait a baissé dans 23 États membres et n’a augmenté qu’à Chypre, Malte, en Grèce et en Roumanie. Les plus fortes baisses concernent la Hongrie (−30 %) et l’Allemagne (−23 %). L’énergie a augmenté de 17 % et les engrais de 12 %.",
+   "pt": "Segundo a estimativa preliminar do Eurostat, o preço do leite desceu em 23 Estados-Membros e só subiu em Chipre, Malta, Grécia e Roménia. As maiores quedas registaram-se na Hungria (−30 %) e na Alemanha (−23 %). A energia encareceu 17 % e os fertilizantes 12 %."
+  }
+ },
+ {
   "id": "2026-12-21-union-de-uniones-lactogal-pascual",
   "recibido": "2026-12-21",
   "fecha": {

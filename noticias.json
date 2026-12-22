@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-22-eurostat-leche-ue-baja-14-2026",
+      "recibido": "2026-12-22",
+      "fecha": {
+        "es": "20 dic 2026",
+        "en": "20 Dec 2026",
+        "fr": "20 déc. 2026",
+        "pt": "20 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://en.edairynews.com/eu-milk-prices-drop-14-in-2026-as-input-costs-rise-5/",
+      "titulo": {
+        "es": "Eurostat: la leche al productor cae un 14 % en la UE en 2026 mientras los insumos suben un 5 %",
+        "en": "Eurostat: EU farm-gate milk prices fall 14% in 2026 while input costs rise 5%",
+        "fr": "Eurostat : le prix du lait à la production recule de 14 % dans l’UE en 2026, les intrants augmentent de 5 %",
+        "pt": "Eurostat: o leite ao produtor cai 14 % na UE em 2026 enquanto os fatores de produção sobem 5 %"
+      },
+      "texto": {
+        "es": "Según la estimación preliminar de Eurostat, el precio de la leche bajó en 23 Estados miembros; solo subió en Chipre, Malta, Grecia y Rumanía. Las mayores caídas, en Hungría (−30 %) y Alemania (−23 %). La energía encareció un 17 % y los fertilizantes un 12 %.",
+        "en": "According to Eurostat’s preliminary estimate, milk prices fell in 23 member states and rose only in Cyprus, Malta, Greece and Romania. The steepest drops were in Hungary (−30%) and Germany (−23%). Energy costs rose 17% and fertilisers 12%.",
+        "fr": "Selon l’estimation préliminaire d’Eurostat, le prix du lait a baissé dans 23 États membres et n’a augmenté qu’à Chypre, Malte, en Grèce et en Roumanie. Les plus fortes baisses concernent la Hongrie (−30 %) et l’Allemagne (−23 %). L’énergie a augmenté de 17 % et les engrais de 12 %.",
+        "pt": "Segundo a estimativa preliminar do Eurostat, o preço do leite desceu em 23 Estados-Membros e só subiu em Chipre, Malta, Grécia e Roménia. As maiores quedas registaram-se na Hungria (−30 %) e na Alemanha (−23 %). A energia encareceu 17 % e os fertilizantes 12 %."
+      }
+    },
+    {
       "id": "2026-12-21-union-de-uniones-lactogal-pascual",
       "recibido": "2026-12-21",
       "fecha": {
@@ -1481,54 +1505,6 @@
         "en": "According to Eurostat, the 2025 leaders were Southern (Ireland) with 6.4 million tonnes, Brittany (5.6) and Lombardy (5.5). The EU produced 158.5 million tonnes of cow’s milk, up 1.6% on 2024 and 7.5% on 2015.",
         "fr": "Selon Eurostat, les premières régions en 2025 étaient Southern (Irlande) avec 6,4 millions de tonnes, la Bretagne (5,6) et la Lombardie (5,5). L’UE a produit 158,5 millions de tonnes de lait de vache, soit 1,6 % de plus qu’en 2024 et 7,5 % de plus qu’en 2015.",
         "pt": "Segundo o Eurostat, em 2025 lideraram Southern (Irlanda), com 6,4 milhões de toneladas, Bretanha (5,6) e Lombardia (5,5). A UE produziu 158,5 milhões de toneladas de leite de vaca, mais 1,6 % do que em 2024 e mais 7,5 % do que em 2015."
-      }
-    },
-    {
-      "id": "2026-12-14-ovino-caprino-octubre-precios-leche",
-      "recibido": "2026-12-14",
-      "fecha": {
-        "es": "12 dic 2026",
-        "en": "12 Dec 2026",
-        "fr": "12 déc. 2026",
-        "pt": "12 dez. 2026"
-      },
-      "fuente": "AgroCLM",
-      "url": "https://www.agroclm.com/2026/12/12/el-precio-de-la-leche-de-vaca-remonta-en-otono/",
-      "titulo": {
-        "es": "Octubre: la leche de oveja se paga a 1,533 €/l (+8,88 %) y la de cabra a 1,182 €/l (+5,54 %)",
-        "en": "October: sheep’s milk paid at €1.533/l (+8.88%) and goat’s milk at €1.182/l (+5.54%)",
-        "fr": "Octobre : le lait de brebis payé 1,533 €/l (+8,88 %) et le lait de chèvre 1,182 €/l (+5,54 %)",
-        "pt": "Outubro: leite de ovelha pago a 1,533 €/l (+8,88 %) e de cabra a 1,182 €/l (+5,54 %)"
-      },
-      "texto": {
-        "es": "Según INFOLAC (Ministerio), las entregas de oveja bajan un 1,14 % (29,68 millones de litros) y las de cabra suben un 0,99 % (26,71 millones). La oveja cotiza a 11,99 €/hectogrado; hay 2.055 ganaderos de ovino (−6,42 %) y 3.269 de caprino (−4,55 %).",
-        "en": "According to INFOLAC (Ministry), sheep’s milk deliveries fell 1.14% (29.68 million litres) and goat’s milk rose 0.99% (26.71 million). Sheep’s milk stands at €11.99/hectodegree; there are 2,055 sheep farmers (−6.42%) and 3,269 goat farmers (−4.55%).",
-        "fr": "Selon INFOLAC (ministère), les livraisons de lait de brebis reculent de 1,14 % (29,68 millions de litres) et celles de chèvre progressent de 0,99 % (26,71 millions). Le brebis vaut 11,99 €/hectodegré ; 2 055 éleveurs ovins (−6,42 %) et 3 269 caprins (−4,55 %).",
-        "pt": "Segundo o INFOLAC (Ministério), as entregas de leite de ovelha descem 1,14 % (29,68 milhões de litros) e as de cabra sobem 0,99 % (26,71 milhões). A ovelha cota a 11,99 €/hectograu; há 2.055 produtores de ovinos (−6,42 %) e 3.269 de caprinos (−4,55 %)."
-      }
-    },
-    {
-      "id": "2026-12-14-galicia-mercadona-precio-leche-productores",
-      "recibido": "2026-12-14",
-      "fecha": {
-        "es": "11 dic 2026",
-        "en": "11 Dec 2026",
-        "fr": "11 déc. 2026",
-        "pt": "11 dez. 2026"
-      },
-      "fuente": "eDairy News",
-      "url": "https://es.edairynews.com/galicia-mercadona-rebajas-leche-productores/",
-      "titulo": {
-        "es": "Galicia pide a Mercadona que la guerra de precios en la leche no recaiga en los ganaderos",
-        "en": "Galicia asks Mercadona not to let the milk price war fall on farmers",
-        "fr": "La Galice demande à Mercadona que la guerre des prix du lait ne retombe pas sur les éleveurs",
-        "pt": "Galiza pede à Mercadona que a guerra de preços do leite não recaia sobre os produtores"
-      },
-      "texto": {
-        "es": "La conselleira de Medio Rural, María José Gómez, trasladó la petición a directivos de Mercadona en Santiago. Agromuralla recuerda que muchos ganaderos han aceptado subidas de solo 1,5 céntimos por litro hasta marzo de 2027.",
-        "en": "Galicia’s Rural Affairs minister, María José Gómez, raised the request with Mercadona managers in Santiago. Agromuralla notes that many farmers have accepted rises of only 1.5 cents per litre until March 2027.",
-        "fr": "La conseillère au Milieu rural, María José Gómez, a transmis la demande à des dirigeants de Mercadona à Saint-Jacques. Agromuralla rappelle que de nombreux éleveurs ont accepté des hausses de seulement 1,5 centime par litre jusqu’en mars 2027.",
-        "pt": "A conselheira do Meio Rural, María José Gómez, transmitiu o pedido a dirigentes da Mercadona em Santiago. A Agromuralla lembra que muitos produtores aceitaram subidas de apenas 1,5 cêntimos por litro até março de 2027."
       }
     }
   ]
