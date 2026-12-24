@@ -187,12 +187,12 @@
     }
   ],
   "cotizaciones": {
-    "semana": 50,
+    "semana": 52,
     "actualizado": {
-      "es": "10 dic 2026",
-      "en": "10 Dec 2026",
-      "fr": "10 déc. 2026",
-      "pt": "10 dez. 2026"
+      "es": "24 dic 2026",
+      "en": "24 Dec 2026",
+      "fr": "24 déc. 2026",
+      "pt": "24 dez. 2026"
     },
     "filas": [
       {
@@ -254,10 +254,10 @@
       }
     ],
     "nota": {
-      "es": "Fuentes: FEGA / Ministerio de Agricultura (informe de entregas de octubre, publicado por Vaca Pinta el 1 dic) y Lonja de León (sesión del 9 dic, publicada por Agronews Castilla y León). Leche spot Francia: valor estimado de la mantequilla y la leche en polvo que se obtienen de 1.000 litros, antes de costes de transformación. Precios orientativos, no constituyen oferta.",
-      "en": "Sources: FEGA / Ministry of Agriculture (October deliveries report, published by Vaca Pinta on 1 Dec) and León exchange (9 Dec session, published by Agronews Castilla y León). Spot milk France: estimated value of the butter and milk powder obtained from 1,000 litres, before processing costs. Indicative prices, not an offer.",
-      "fr": "Sources : FEGA / ministère de l’Agriculture (rapport de livraisons d’octobre, publié par Vaca Pinta le 1er déc.) et Bourse de León (séance du 9 déc., publiée par Agronews Castilla y León). Lait spot France : valeur estimée du beurre et de la poudre de lait obtenus à partir de 1 000 litres, avant coûts de transformation. Prix indicatifs, ne constituent pas une offre.",
-      "pt": "Fontes: FEGA / Ministério da Agricultura (relatório de entregas de outubro, publicado pela Vaca Pinta a 1 dez.) e Bolsa de León (sessão de 9 dez., publicada pela Agronews Castilla y León). Leite spot França: valor estimado da manteiga e do leite em pó obtidos a partir de 1.000 litros, antes dos custos de transformação. Preços indicativos, não constituem proposta."
+      "es": "Fuentes: FEGA / Ministerio de Agricultura (informe de entregas de octubre, publicado por Vaca Pinta el 1 dic) y Lonja de León (sesión del 23 dic, publicada por Agronews Castilla y León). Leche spot Francia: valor estimado de la mantequilla y la leche en polvo que se obtienen de 1.000 litros, antes de costes de transformación. Precios orientativos, no constituyen oferta.",
+      "en": "Sources: FEGA / Ministry of Agriculture (October deliveries report, published by Vaca Pinta on 1 Dec) and León exchange (23 Dec session, published by Agronews Castilla y León). Spot milk France: estimated value of the butter and milk powder obtained from 1,000 litres, before processing costs. Indicative prices, not an offer.",
+      "fr": "Sources : FEGA / ministère de l’Agriculture (rapport de livraisons d’octobre, publié par Vaca Pinta le 1er déc.) et Bourse de León (séance du 23 déc., publiée par Agronews Castilla y León). Lait spot France : valeur estimée du beurre et de la poudre de lait obtenus à partir de 1 000 litres, avant coûts de transformation. Prix indicatifs, ne constituent pas une offre.",
+      "pt": "Fontes: FEGA / Ministério da Agricultura (relatório de entregas de outubro, publicado pela Vaca Pinta a 1 dez.) e Bolsa de León (sessão de 23 dez., publicada pela Agronews Castilla y León). Leite spot França: valor estimado da manteiga e do leite em pó obtidos a partir de 1.000 litros, antes dos custos de transformação. Preços indicativos, não constituem proposta."
     }
   },
   "temporada": {
@@ -1004,6 +1004,78 @@
   },
   "aldia": [
     {
+      "id": "2026-12-24-espana-deficit-comercio-lacteo-959-millones",
+      "recibido": "2026-12-24",
+      "fecha": {
+        "es": "23 dic 2026",
+        "en": "23 Dec 2026",
+        "fr": "23 déc. 2026",
+        "pt": "23 dez. 2026"
+      },
+      "fuente": "ASAJA León",
+      "url": "https://www.asajacyl.com/leon/asaja-leon-informa/las-seis-noticias-agrarias-de-la-semana-23-12-2026",
+      "titulo": {
+        "es": "España: el comercio exterior lácteo deja un déficit de 959 millones de euros hasta septiembre",
+        "en": "Spain: dairy foreign trade shows a €959 million deficit up to September",
+        "fr": "Espagne : le commerce extérieur laitier affiche un déficit de 959 millions d’euros jusqu’en septembre",
+        "pt": "Espanha: o comércio externo de lácteos regista um défice de 959 milhões de euros até setembro"
+      },
+      "texto": {
+        "es": "Entre enero y septiembre España exportó 478.038 toneladas de lácteos por 1.356 millones de euros e importó 891.029 toneladas por 2.315 millones, según recoge ASAJA León.",
+        "en": "Between January and September Spain exported 478,038 tonnes of dairy products worth €1,356 million and imported 891,029 tonnes worth €2,315 million, according to ASAJA León.",
+        "fr": "De janvier à septembre, l’Espagne a exporté 478 038 tonnes de produits laitiers pour 1 356 millions d’euros et en a importé 891 029 tonnes pour 2 315 millions, selon ASAJA León.",
+        "pt": "Entre janeiro e setembro, a Espanha exportou 478.038 toneladas de lácteos no valor de 1.356 milhões de euros e importou 891.029 toneladas no valor de 2.315 milhões, segundo a ASAJA León."
+      }
+    },
+    {
+      "id": "2026-12-24-espana-menos-leche-liquida-mas-proteina-alimarket",
+      "recibido": "2026-12-24",
+      "fecha": {
+        "es": "23 dic 2026",
+        "en": "23 Dec 2026",
+        "fr": "23 déc. 2026",
+        "pt": "23 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/espana-menos-leche-liquida-mas-proteina-y-concentracion-industrial/",
+      "titulo": {
+        "es": "Informe Alimarket: cae la leche líquida, crecen los productos proteicos y se concentra la industria",
+        "en": "Alimarket report: liquid milk falls, high-protein products grow and the industry consolidates",
+        "fr": "Rapport Alimarket : le lait liquide recule, les produits protéinés progressent et l’industrie se concentre",
+        "pt": "Relatório Alimarket: o leite líquido cai, os produtos proteicos crescem e a indústria concentra-se"
+      },
+      "texto": {
+        "es": "Según FeNIL, España tuvo en 2025 un déficit de abastecimiento lácteo del 35 %, el mayor de la UE, con un saldo comercial negativo cercano a 1.500 millones de euros. El IFCN prevé para InLac que la producción de leche crezca un 0,3 % en 2027.",
+        "en": "According to FeNIL, Spain had a 35% dairy supply deficit in 2025, the highest in the EU, with a trade deficit of close to €1,500 million. IFCN forecasts for InLac that milk production will grow 0.3% in 2027.",
+        "fr": "Selon la FeNIL, l’Espagne a affiché en 2025 un déficit d’approvisionnement laitier de 35 %, le plus élevé de l’UE, avec un solde commercial négatif proche de 1 500 millions d’euros. L’IFCN prévoit pour InLac une hausse de 0,3 % de la production de lait en 2027.",
+        "pt": "Segundo a FeNIL, a Espanha teve em 2025 um défice de abastecimento de lácteos de 35 %, o maior da UE, com um saldo comercial negativo próximo de 1.500 milhões de euros. O IFCN prevê para a InLac que a produção de leite cresça 0,3 % em 2027."
+      }
+    },
+    {
+      "id": "2026-12-24-ue-precios-lacteos-20-diciembre-mantequilla-382",
+      "recibido": "2026-12-24",
+      "fecha": {
+        "es": "23 dic 2026",
+        "en": "23 Dec 2026",
+        "fr": "23 déc. 2026",
+        "pt": "23 dez. 2026"
+      },
+      "fuente": "IndexBox",
+      "url": "https://www.indexbox.io/es/blog/eu-dairy-prices-show-diverging-annual-trends-in-december-2026/",
+      "titulo": {
+        "es": "Precios lácteos de la UE al 20 de diciembre: mantequilla a 382 €/100 kg y desnatada en polvo a 365 €",
+        "en": "EU dairy prices as of 20 December: butter at €382/100 kg and skimmed milk powder at €365",
+        "fr": "Prix laitiers de l’UE au 20 décembre : beurre à 382 €/100 kg et poudre de lait écrémé à 365 €",
+        "pt": "Preços lácteos da UE a 20 de dezembro: manteiga a 382 €/100 kg e leite em pó desnatado a 365 €"
+      },
+      "texto": {
+        "es": "Con datos del Observatorio de la Comisión, la mantequilla sigue un 82 % por encima de hace un año y la entera en polvo (392 €) un 48 %, mientras la desnatada cae un 15 %, el cheddar (340 €) un 18 % y el gouda (405 €) un 3 %.",
+        "en": "Based on Commission Observatory data, butter remains 82% above a year ago and whole milk powder (€392) 48%, while skimmed powder is down 15%, cheddar (€340) 18% and gouda (€405) 3%.",
+        "fr": "Selon l’Observatoire de la Commission, le beurre reste 82 % au-dessus de son niveau d’il y a un an et la poudre grasse (392 €) 48 %, tandis que la poudre écrémée recule de 15 %, le cheddar (340 €) de 18 % et le gouda (405 €) de 3 %.",
+        "pt": "Com dados do Observatório da Comissão, a manteiga continua 82 % acima de há um ano e o leite em pó gordo (392 €) 48 %, enquanto o desnatado cai 15 %, o cheddar (340 €) 18 % e o gouda (405 €) 3 %."
+      }
+    },
+    {
       "id": "2026-12-23-ue-entregas-leche-octubre-caen",
       "recibido": "2026-12-23",
       "fecha": {
@@ -1313,126 +1385,6 @@
         "en": "The regional government expects to open the call late this year or early in 2027, to offset the difficulty of collecting milk in hard-to-reach rural areas. The dedicated sheep and goat plan, intended for 2027, will be designed with farming organisations and co-operatives.",
         "fr": "Le gouvernement régional prévoit de publier l’appel à la fin de l’année ou début 2027, afin de compenser les difficultés de collecte dans les zones rurales d’accès difficile. Le plan ovin-caprin, prévu pour 2027, sera élaboré avec les organisations agricoles et les coopératives.",
         "pt": "O governo regional prevê publicar o aviso no final deste ano ou no início de 2027, para compensar as dificuldades de recolha em zonas rurais de difícil acesso. O plano específico para ovinos e caprinos, previsto para 2027, será desenhado com organizações agrícolas e cooperativas."
-      }
-    },
-    {
-      "id": "2026-12-16-gdt-ultima-subasta-2026",
-      "recibido": "2026-12-16",
-      "fecha": {
-        "es": "15 dic 2026",
-        "en": "15 Dec 2026",
-        "fr": "15 déc. 2026",
-        "pt": "15 dez. 2026"
-      },
-      "fuente": "Vaca Pinta",
-      "url": "https://vacapinta.com/es/mercados/fonterra-cierra-2026-valor-medio-lacteos-3902-.html",
-      "titulo": {
-        "es": "Última subasta GDT del año: el índice baja un 3 % y la desnatada en polvo cede un 4,3 %",
-        "en": "Final GDT auction of the year: index down 3% and skimmed milk powder down 4.3%",
-        "fr": "Dernière enchère GDT de l’année : l’indice perd 3 % et la poudre écrémée 4,3 %",
-        "pt": "Último leilão GDT do ano: o índice desce 3 % e o leite em pó magro recua 4,3 %"
-      },
-      "texto": {
-        "es": "El precio medio queda en 3.902 $/t. La desnatada en polvo cierra a 3.981 $/t, la entera a 3.743 $/t (−3,3 %), la mantequilla a 3.843 $/t (−2,6 %) y el cheddar a 3.920 $/t (−1,1 %); la mozzarella sube un 0,1 %, hasta 4.083 $/t. Es la segunda bajada seguida.",
-        "en": "The average price stands at $3,902/t. Skimmed milk powder closes at $3,981/t, whole milk powder at $3,743/t (−3.3%), butter at $3,843/t (−2.6%) and cheddar at $3,920/t (−1.1%); mozzarella edges up 0.1% to $4,083/t. It is the second fall in a row.",
-        "fr": "Le prix moyen s’établit à 3 902 $/t. La poudre écrémée termine à 3 981 $/t, la poudre entière à 3 743 $/t (−3,3 %), le beurre à 3 843 $/t (−2,6 %) et le cheddar à 3 920 $/t (−1,1 %) ; la mozzarella gagne 0,1 %, à 4 083 $/t. C’est la deuxième baisse de suite.",
-        "pt": "O preço médio fica em 3.902 $/t. O leite em pó magro fecha a 3.981 $/t, o gordo a 3.743 $/t (−3,3 %), a manteiga a 3.843 $/t (−2,6 %) e o cheddar a 3.920 $/t (−1,1 %); a mozzarella sobe 0,1 %, para 4.083 $/t. É a segunda descida seguida."
-      }
-    },
-    {
-      "id": "2026-12-16-lakeland-tirlan-fusion-irlanda",
-      "recibido": "2026-12-16",
-      "fecha": {
-        "es": "15 dic 2026",
-        "en": "15 Dec 2026",
-        "fr": "15 déc. 2026",
-        "pt": "15 dez. 2026"
-      },
-      "fuente": "Agriland",
-      "url": "https://www.agriland.ie/farming-news/lakeland-dairies-and-tirlan-enter-discussions-on-potential-merger/",
-      "titulo": {
-        "es": "Irlanda: Lakeland Dairies y Tirlán negocian una fusión con unos 4.400 millones de euros de ingresos",
-        "en": "Ireland: Lakeland Dairies and Tirlán in merger talks, with combined revenue of about €4.4 billion",
-        "fr": "Irlande : Lakeland Dairies et Tirlán discutent d’une fusion pesant environ 4,4 milliards d’euros",
-        "pt": "Irlanda: Lakeland Dairies e Tirlán negoceiam fusão com cerca de 4.400 milhões de euros de receitas"
-      },
-      "texto": {
-        "es": "La cooperativa resultante reuniría 5.350 millones de litros de leche y unos 7.500 ganaderos y agricultores. El análisis se prolongará hasta el primer semestre de 2027; después harían falta el voto de los socios y las autorizaciones regulatorias.",
-        "en": "The resulting co-operative would bring together 5.35 billion litres of milk and around 7,500 farmer suppliers. The assessment will run into the first half of 2027; a members’ vote and regulatory approvals would then be needed.",
-        "fr": "La coopérative issue du rapprochement réunirait 5,35 milliards de litres de lait et environ 7 500 agriculteurs. L’analyse se poursuivra jusqu’au premier semestre 2027 ; il faudrait ensuite le vote des adhérents et les autorisations réglementaires.",
-        "pt": "A cooperativa resultante reuniria 5.350 milhões de litros de leite e cerca de 7.500 agricultores. A análise prolonga-se até ao primeiro semestre de 2027; depois seriam necessários o voto dos sócios e as autorizações regulamentares."
-      }
-    },
-    {
-      "id": "2026-12-16-ue-produccion-leche-enero-septiembre",
-      "recibido": "2026-12-16",
-      "fecha": {
-        "es": "15 dic 2026",
-        "en": "15 Dec 2026",
-        "fr": "15 déc. 2026",
-        "pt": "15 dez. 2026"
-      },
-      "fuente": "eDairy News",
-      "url": "https://es.edairynews.com/europa-produce-mas-leche-record/",
-      "titulo": {
-        "es": "La UE recoge un 2,6 % más de leche hasta septiembre y apunta a un récord anual",
-        "en": "EU milk deliveries up 2.6% to September, heading for a record year",
-        "fr": "UE : la collecte laitière progresse de 2,6 % à fin septembre et vise un record annuel",
-        "pt": "UE: recolha de leite sobe 2,6 % até setembro e aponta para um recorde anual"
-      },
-      "texto": {
-        "es": "Entre enero y septiembre se entregaron 115,1 millones de toneladas. Crecen Alemania (+4,8 %), Bélgica (+5,1 %), Italia (+3,6 %) y España (+1,8 %); cae Irlanda (−2,7 %). La UE fabricó más desnatada en polvo (+7,9 %), mantequilla (+7,6 %) y queso (+3,5 %).",
-        "en": "Deliveries reached 115.1 million tonnes between January and September. Germany (+4.8%), Belgium (+5.1%), Italy (+3.6%) and Spain (+1.8%) grew; Ireland fell (−2.7%). The EU made more skimmed milk powder (+7.9%), butter (+7.6%) and cheese (+3.5%).",
-        "fr": "De janvier à septembre, 115,1 millions de tonnes ont été livrées. Hausse en Allemagne (+4,8 %), en Belgique (+5,1 %), en Italie (+3,6 %) et en Espagne (+1,8 %) ; baisse en Irlande (−2,7 %). L’UE a produit plus de poudre écrémée (+7,9 %), de beurre (+7,6 %) et de fromage (+3,5 %).",
-        "pt": "Entre janeiro e setembro foram entregues 115,1 milhões de toneladas. Crescem a Alemanha (+4,8 %), a Bélgica (+5,1 %), a Itália (+3,6 %) e Espanha (+1,8 %); cai a Irlanda (−2,7 %). A UE produziu mais leite em pó magro (+7,9 %), manteiga (+7,6 %) e queijo (+3,5 %)."
-      }
-    },
-    {
-      "id": "2026-12-16-corural-fruga-lactogal-clun",
-      "recibido": "2026-12-16",
-      "fecha": {
-        "es": "14 dic 2026",
-        "en": "14 Dec 2026",
-        "fr": "14 déc. 2026",
-        "pt": "14 dez. 2026"
-      },
-      "fuente": "Campo Galego",
-      "url": "https://www.campogalego.es/la-fruga-critica-que-la-operacion-corural-supone-perder-el-mayor-grupo-cooperativo-lacteo-gallego-promovido-por-la-xunta/",
-      "titulo": {
-        "es": "Galicia: Fruga critica que Lactogal controle el 70 % de CoRural y Clun solo el 30 %",
-        "en": "Galicia: farm union Fruga objects to Lactogal holding 70% of CoRural and Clun only 30%",
-        "fr": "Galice : le syndicat Fruga critique le contrôle de CoRural par Lactogal (70 %), face à Clun (30 %)",
-        "pt": "Galiza: Fruga critica que a Lactogal controle 70 % da CoRural e a Clun apenas 30 %"
-      },
-      "texto": {
-        "es": "La organización agraria sostiene que la cooperativa gallega quedará en minoría en la sociedad que comercializará su leche y pide explicaciones a la Xunta. Clun nació en 2017 de la unión de Feiraco, Os Irmandiños y Melisanto.",
-        "en": "The farmers’ organisation argues that the Galician co-operative will be a minority partner in the company marketing its milk, and wants an explanation from the regional government. Clun was formed in 2017 by Feiraco, Os Irmandiños and Melisanto.",
-        "fr": "L’organisation agricole estime que la coopérative galicienne sera minoritaire dans la société qui commercialisera son lait et demande des explications au gouvernement régional. Clun est née en 2017 de l’union de Feiraco, Os Irmandiños et Melisanto.",
-        "pt": "A organização agrária sustenta que a cooperativa galega ficará em minoria na sociedade que comercializará o seu leite e pede explicações à Xunta. A Clun nasceu em 2017 da união da Feiraco, Os Irmandiños e Melisanto."
-      }
-    },
-    {
-      "id": "2026-12-16-pt-lactea-plataforma-tecnologica",
-      "recibido": "2026-12-16",
-      "fecha": {
-        "es": "14 dic 2026",
-        "en": "14 Dec 2026",
-        "fr": "14 déc. 2026",
-        "pt": "14 dez. 2026"
-      },
-      "fuente": "Vaca Pinta",
-      "url": "https://vacapinta.com/es/noticias/nace-pt-lactea-la-plataforma-tecnologica-espanola.html",
-      "titulo": {
-        "es": "Nace PT Láctea, plataforma tecnológica del sector lácteo español con 63 entidades",
-        "en": "PT Láctea launched: a technology platform for Spain’s dairy sector with 63 organisations",
-        "fr": "Naissance de PT Láctea, plateforme technologique de la filière laitière espagnole, avec 63 entités",
-        "pt": "Nasce a PT Láctea, plataforma tecnológica do setor lácteo espanhol com 63 entidades"
-      },
-      "texto": {
-        "es": "Reúne a 37 empresas y cooperativas, 11 centros tecnológicos y de investigación, 5 universidades y campus y otras entidades de 12 comunidades autónomas y Portugal. La gestiona Clusaga, arranca en enero de 2027 y preparará una agenda de I+D+i láctea para 2028-2034.",
-        "en": "It brings together 37 companies and co-operatives, 11 technology and research centres, 5 universities and campuses and other bodies from 12 Spanish regions and Portugal. Run by Clusaga, it starts in January 2027 and will draft a dairy R&D agenda for 2028–2034.",
-        "fr": "Elle réunit 37 entreprises et coopératives, 11 centres technologiques et de recherche, 5 universités et campus et d’autres entités de 12 régions espagnoles et du Portugal. Gérée par Clusaga, elle démarre en janvier 2027 et préparera un programme de R&D laitière 2028-2034.",
-        "pt": "Reúne 37 empresas e cooperativas, 11 centros tecnológicos e de investigação, 5 universidades e campus e outras entidades de 12 comunidades autónomas e de Portugal. Gerida pela Clusaga, arranca em janeiro de 2027 e preparará uma agenda de I&D láctea para 2028-2034."
       }
     }
   ]
