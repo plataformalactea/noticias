@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-25-entrepinares-750-millones-inversiones",
+  "recibido": "2026-12-25",
+  "fecha": {
+   "es": "24 dic 2026",
+   "en": "24 Dec 2026",
+   "fr": "24 déc. 2026",
+   "pt": "24 dez. 2026"
+  },
+  "fuente": "eDairy News",
+  "url": "https://es.edairynews.com/entrepinares-proyecta-facturar-750-millones/",
+  "titulo": {
+   "es": "Entrepinares prevé cerrar 2026 con cerca de 750 millones de euros e invierte más de 80 millones",
+   "en": "Entrepinares expects to close 2026 with nearly €750 million and invests over €80 million",
+   "fr": "Entrepinares prévoit de clôturer 2026 à près de 750 millions d’euros et investit plus de 80 millions",
+   "pt": "A Entrepinares prevê fechar 2026 com cerca de 750 milhões de euros e investe mais de 80 milhões"
+  },
+  "texto": {
+   "es": "La quesera facturó 723 millones en 2025 (+8,7 %) y procesó 600 millones de litros de leche (+15 %). Destina más de 60 millones a su planta de Las Arenas (Valladolid) y 20 millones a una línea de queso cottage en Vilalba (Lugo) para 2027.",
+   "en": "The cheesemaker had a turnover of €723 million in 2025 (+8.7%) and processed 600 million litres of milk (+15%). It is putting over €60 million into its Las Arenas plant (Valladolid) and €20 million into a cottage cheese line in Vilalba (Lugo) for 2027.",
+   "fr": "Le fromager a réalisé 723 millions d’euros de chiffre d’affaires en 2025 (+8,7 %) et transformé 600 millions de litres de lait (+15 %). Il consacre plus de 60 millions à son usine de Las Arenas (Valladolid) et 20 millions à une ligne de cottage cheese à Vilalba (Lugo) pour 2027.",
+   "pt": "A queijeira faturou 723 milhões em 2025 (+8,7 %) e transformou 600 milhões de litros de leite (+15 %). Investe mais de 60 milhões na fábrica de Las Arenas (Valladolid) e 20 milhões numa linha de queijo cottage em Vilalba (Lugo) para 2027."
+  }
+ },
+ {
+  "id": "2026-12-25-rabobank-mercado-lacteo-2027",
+  "recibido": "2026-12-25",
+  "fecha": {
+   "es": "23 dic 2026",
+   "en": "23 Dec 2026",
+   "fr": "23 déc. 2026",
+   "pt": "23 dez. 2026"
+  },
+  "fuente": "eDairy News",
+  "url": "https://es.edairynews.com/mercado-lacteo-mundial-encara-2027",
+  "titulo": {
+   "es": "Rabobank: la producción de los siete grandes exportadores lácteos crecerá solo un 0,9 % en 2027",
+   "en": "Rabobank: milk output from the seven main dairy exporters to grow just 0.9% in 2027",
+   "fr": "Rabobank : la production des sept grands exportateurs laitiers ne progressera que de 0,9 % en 2027",
+   "pt": "Rabobank: a produção dos sete grandes exportadores de lácteos crescerá apenas 0,9 % em 2027"
+  },
+  "texto": {
+   "es": "Frente al +3,1 % de 2026, según el informe trimestral del banco. Para la UE prevé un +0,2 %, para EE. UU. cerca del 2 % y para Brasil un 1,5 %; las importaciones netas de lácteos de China subirían un 5 %.",
+   "en": "Down from +3.1% in 2026, according to the bank’s quarterly report. It expects +0.2% for the EU, close to 2% for the US and 1.5% for Brazil; China’s net dairy imports would rise by 5%.",
+   "fr": "Contre +3,1 % en 2026, selon le rapport trimestriel de la banque. Elle prévoit +0,2 % pour l’UE, près de 2 % pour les États-Unis et 1,5 % pour le Brésil ; les importations nettes de produits laitiers de la Chine augmenteraient de 5 %.",
+   "pt": "Face aos +3,1 % de 2026, segundo o relatório trimestral do banco. Para a UE prevê +0,2 %, para os EUA cerca de 2 % e para o Brasil 1,5 %; as importações líquidas de lácteos da China subiriam 5 %."
+  }
+ },
+ {
   "id": "2026-12-24-espana-deficit-comercio-lacteo-959-millones",
   "recibido": "2026-12-24",
   "fecha": {

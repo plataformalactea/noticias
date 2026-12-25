@@ -1004,6 +1004,54 @@
   },
   "aldia": [
     {
+      "id": "2026-12-25-entrepinares-750-millones-inversiones",
+      "recibido": "2026-12-25",
+      "fecha": {
+        "es": "24 dic 2026",
+        "en": "24 Dec 2026",
+        "fr": "24 déc. 2026",
+        "pt": "24 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/entrepinares-proyecta-facturar-750-millones/",
+      "titulo": {
+        "es": "Entrepinares prevé cerrar 2026 con cerca de 750 millones de euros e invierte más de 80 millones",
+        "en": "Entrepinares expects to close 2026 with nearly €750 million and invests over €80 million",
+        "fr": "Entrepinares prévoit de clôturer 2026 à près de 750 millions d’euros et investit plus de 80 millions",
+        "pt": "A Entrepinares prevê fechar 2026 com cerca de 750 milhões de euros e investe mais de 80 milhões"
+      },
+      "texto": {
+        "es": "La quesera facturó 723 millones en 2025 (+8,7 %) y procesó 600 millones de litros de leche (+15 %). Destina más de 60 millones a su planta de Las Arenas (Valladolid) y 20 millones a una línea de queso cottage en Vilalba (Lugo) para 2027.",
+        "en": "The cheesemaker had a turnover of €723 million in 2025 (+8.7%) and processed 600 million litres of milk (+15%). It is putting over €60 million into its Las Arenas plant (Valladolid) and €20 million into a cottage cheese line in Vilalba (Lugo) for 2027.",
+        "fr": "Le fromager a réalisé 723 millions d’euros de chiffre d’affaires en 2025 (+8,7 %) et transformé 600 millions de litres de lait (+15 %). Il consacre plus de 60 millions à son usine de Las Arenas (Valladolid) et 20 millions à une ligne de cottage cheese à Vilalba (Lugo) pour 2027.",
+        "pt": "A queijeira faturou 723 milhões em 2025 (+8,7 %) e transformou 600 milhões de litros de leite (+15 %). Investe mais de 60 milhões na fábrica de Las Arenas (Valladolid) e 20 milhões numa linha de queijo cottage em Vilalba (Lugo) para 2027."
+      }
+    },
+    {
+      "id": "2026-12-25-rabobank-mercado-lacteo-2027",
+      "recibido": "2026-12-25",
+      "fecha": {
+        "es": "23 dic 2026",
+        "en": "23 Dec 2026",
+        "fr": "23 déc. 2026",
+        "pt": "23 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/mercado-lacteo-mundial-encara-2027",
+      "titulo": {
+        "es": "Rabobank: la producción de los siete grandes exportadores lácteos crecerá solo un 0,9 % en 2027",
+        "en": "Rabobank: milk output from the seven main dairy exporters to grow just 0.9% in 2027",
+        "fr": "Rabobank : la production des sept grands exportateurs laitiers ne progressera que de 0,9 % en 2027",
+        "pt": "Rabobank: a produção dos sete grandes exportadores de lácteos crescerá apenas 0,9 % em 2027"
+      },
+      "texto": {
+        "es": "Frente al +3,1 % de 2026, según el informe trimestral del banco. Para la UE prevé un +0,2 %, para EE. UU. cerca del 2 % y para Brasil un 1,5 %; las importaciones netas de lácteos de China subirían un 5 %.",
+        "en": "Down from +3.1% in 2026, according to the bank’s quarterly report. It expects +0.2% for the EU, close to 2% for the US and 1.5% for Brazil; China’s net dairy imports would rise by 5%.",
+        "fr": "Contre +3,1 % en 2026, selon le rapport trimestriel de la banque. Elle prévoit +0,2 % pour l’UE, près de 2 % pour les États-Unis et 1,5 % pour le Brésil ; les importations nettes de produits laitiers de la Chine augmenteraient de 5 %.",
+        "pt": "Face aos +3,1 % de 2026, segundo o relatório trimestral do banco. Para a UE prevê +0,2 %, para os EUA cerca de 2 % e para o Brasil 1,5 %; as importações líquidas de lácteos da China subiriam 5 %."
+      }
+    },
+    {
       "id": "2026-12-24-espana-deficit-comercio-lacteo-959-millones",
       "recibido": "2026-12-24",
       "fecha": {
@@ -1289,102 +1337,6 @@
         "en": "That is 0.75 cents more, VAT included. In January the co-op will also pay a 0.75 cents/l adjustment on milk supplied from September to December 2026, plus seasonal payments of 5 cents in December and February and 9 cents in January.",
         "fr": "Soit 0,75 centime de plus, TVA incluse. La coopérative versera aussi en janvier un ajustement de 0,75 centime par litre sur le lait livré de septembre à décembre 2026, ainsi que des primes saisonnières de 5 centimes en décembre et février et de 9 en janvier.",
         "pt": "São mais 0,75 cêntimos, IVA incluído. A cooperativa pagará ainda em janeiro um ajuste de 0,75 cêntimos por litro pelo leite entregue entre setembro e dezembro de 2026, e pagamentos sazonais de 5 cêntimos em dezembro e fevereiro e de 9 em janeiro."
-      }
-    },
-    {
-      "id": "2026-12-17-inlac-presidente-jose-ramon-gonzalez",
-      "recibido": "2026-12-17",
-      "fecha": {
-        "es": "16 dic 2026",
-        "en": "16 Dec 2026",
-        "fr": "16 déc. 2026",
-        "pt": "16 dez. 2026"
-      },
-      "fuente": "Revista Aral",
-      "url": "https://www.revistaaral.com/texto-diario/mostrar/6133919/jose-ramon-gonzalez-upa-asume-presidencia-inlac-durante-proximos-anos",
-      "titulo": {
-        "es": "InLac: José Ramón González (UPA) releva a Javier Roza (FeNIL) en la presidencia",
-        "en": "InLac: José Ramón González (UPA) takes over as chair from Javier Roza (FeNIL)",
-        "fr": "InLac : José Ramón González (UPA) succède à Javier Roza (FeNIL) à la présidence",
-        "pt": "InLac: José Ramón González (UPA) sucede a Javier Roza (FeNIL) na presidência"
-      },
-      "texto": {
-        "es": "El ganadero de vacuno dirigirá la interprofesional láctea durante dos años. La asamblea, reunida en la sede de Covap en Pozoblanco, aprobó además el Plan Estratégico del Sector Lácteo 2035 y el presupuesto de 2027. Entre las prioridades, contratos más estables e indexación de precios.",
-        "en": "The cattle farmer will lead Spain’s dairy interbranch organisation for two years. The assembly, held at Covap’s headquarters in Pozoblanco, also approved the 2035 Strategic Plan for the Dairy Sector and the 2027 budget. Priorities include more stable contracts and price indexation.",
-        "fr": "L’éleveur bovin dirigera l’interprofession laitière espagnole pendant deux ans. L’assemblée, réunie au siège de Covap à Pozoblanco, a aussi approuvé le Plan stratégique du secteur laitier 2035 et le budget 2027. Parmi les priorités : des contrats plus stables et l’indexation des prix.",
-        "pt": "O produtor de bovinos vai liderar a interprofissional láctea espanhola durante dois anos. A assembleia, reunida na sede da Covap em Pozoblanco, aprovou também o Plano Estratégico do Setor Lácteo 2035 e o orçamento de 2027. Entre as prioridades, contratos mais estáveis e indexação de preços."
-      }
-    },
-    {
-      "id": "2026-12-17-zuivelnl-cotizaciones-semana-51",
-      "recibido": "2026-12-17",
-      "fecha": {
-        "es": "16 dic 2026",
-        "en": "16 Dec 2026",
-        "fr": "16 déc. 2026",
-        "pt": "16 dez. 2026"
-      },
-      "fuente": "Nieuwe Oogst",
-      "url": "https://www.nieuweoogst.nl/nieuws/2026/12/16/nationaal-stabiel-internationaal-zakken-zuivelprijzen-verder-weg",
-      "titulo": {
-        "es": "Países Bajos: las cotizaciones lácteas se mantienen y la mantequilla repite a 363 €/100 kg",
-        "en": "Netherlands: dairy quotations hold steady, with butter unchanged at €363/100 kg",
-        "fr": "Pays-Bas : les cotations laitières restent stables, le beurre inchangé à 363 €/100 kg",
-        "pt": "Países Baixos: cotações lácteas estáveis, com a manteiga a manter-se nos 363 €/100 kg"
-      },
-      "texto": {
-        "es": "En la cotización de ZuivelNL del 16 de diciembre solo sube la desnatada en polvo para pienso (+2 €, hasta 373 €/100 kg). La desnatada alimentaria sigue en 376 €, la entera en polvo en 385 € y el suero en polvo en 156 €. Hace un año la mantequilla estaba a 408 €.",
-        "en": "In ZuivelNL’s 16 December quotations only feed-grade skimmed milk powder rises (+€2, to €373/100 kg). Food-grade skimmed milk powder stays at €376, whole milk powder at €385 and whey powder at €156. A year ago butter stood at €408.",
-        "fr": "Dans la cotation ZuivelNL du 16 décembre, seule la poudre écrémée pour l’alimentation animale progresse (+2 €, à 373 €/100 kg). La poudre écrémée alimentaire reste à 376 €, la poudre entière à 385 € et le lactosérum en poudre à 156 €. Il y a un an, le beurre était à 408 €.",
-        "pt": "Na cotação da ZuivelNL de 16 de dezembro só sobe o leite em pó magro para alimentação animal (+2 €, para 373 €/100 kg). O magro alimentar mantém-se nos 376 €, o gordo nos 385 € e o soro em pó nos 156 €. Há um ano a manteiga estava a 408 €."
-      }
-    },
-    {
-      "id": "2026-12-17-alemania-mantequilla-bloque-kempten",
-      "recibido": "2026-12-17",
-      "fecha": {
-        "es": "16 dic 2026",
-        "en": "16 Dec 2026",
-        "fr": "16 déc. 2026",
-        "pt": "16 dez. 2026"
-      },
-      "fuente": "Deutsche Molkerei Zeitung",
-      "url": "https://www.deutsche-molkerei-zeitung.de/notierungen/preis-fuer-blockbutter-sinkt/",
-      "titulo": {
-        "es": "Alemania: la mantequilla en bloque baja a 3,60–3,90 €/kg y el gouda en bloque sube 5 céntimos",
-        "en": "Germany: bulk butter falls to €3.60–3.90/kg while block Gouda gains 5 cents",
-        "fr": "Allemagne : le beurre en bloc recule à 3,60–3,90 €/kg, le gouda en bloc gagne 5 centimes",
-        "pt": "Alemanha: a manteiga em bloco desce para 3,60–3,90 €/kg e o gouda em bloco sobe 5 cêntimos"
-      },
-      "texto": {
-        "es": "En la sesión de Kempten del 9 de diciembre, la mantequilla en bloque perdió 10 céntimos en el mínimo y 25 en el máximo. La entera en polvo cedió 3 céntimos (3,79–3,97 €/kg) y la desnatada alimentaria repitió (3,69–3,80 €/kg). En Hannover, gouda y edam en bloque quedan a 3,60–3,80 €/kg.",
-        "en": "At Kempten’s 9 December session, bulk butter lost 10 cents at the low end and 25 at the high end. Whole milk powder slipped 3 cents (€3.79–3.97/kg) and food-grade skimmed milk powder was unchanged (€3.69–3.80/kg). In Hanover, block Gouda and Edam stand at €3.60–3.80/kg.",
-        "fr": "Lors de la séance de Kempten du 9 décembre, le beurre en bloc a perdu 10 centimes en bas de fourchette et 25 en haut. La poudre entière cède 3 centimes (3,79–3,97 €/kg) et la poudre écrémée alimentaire est inchangée (3,69–3,80 €/kg). À Hanovre, gouda et edam en bloc sont à 3,60–3,80 €/kg.",
-        "pt": "Na sessão de Kempten de 9 de dezembro, a manteiga em bloco perdeu 10 cêntimos no mínimo e 25 no máximo. O leite em pó gordo cedeu 3 cêntimos (3,79–3,97 €/kg) e o magro alimentar manteve-se (3,69–3,80 €/kg). Em Hanôver, gouda e edam em bloco ficam a 3,60–3,80 €/kg."
-      }
-    },
-    {
-      "id": "2026-12-17-castilla-leon-recogida-leche-plan-ovino",
-      "recibido": "2026-12-17",
-      "fecha": {
-        "es": "16 dic 2026",
-        "en": "16 Dec 2026",
-        "fr": "16 déc. 2026",
-        "pt": "16 dez. 2026"
-      },
-      "fuente": "Zamora3punto0",
-      "url": "https://zamora3punto0.com/la-junta-prepara-ayudas-para-garantizar-la-recogida-de-leche-en-las-zonas-rurales-de-dificil-acceso/",
-      "titulo": {
-        "es": "Castilla y León prepara ayudas a la recogida de leche en zonas alejadas y un plan ovino-caprino de 10 millones",
-        "en": "Castilla y León plans milk collection aid for remote areas and a €10 million sheep and goat plan",
-        "fr": "Castille-et-León prépare des aides à la collecte de lait en zones isolées et un plan ovin-caprin de 10 millions d’euros",
-        "pt": "Castela e Leão prepara apoios à recolha de leite em zonas remotas e um plano ovino-caprino de 10 milhões"
-      },
-      "texto": {
-        "es": "La Junta prevé publicar la convocatoria a finales de este año o principios de 2027 para compensar las dificultades de recogida en zonas rurales de difícil acceso. El plan específico para ovino y caprino, previsto para 2027, se diseñará con organizaciones agrarias y cooperativas.",
-        "en": "The regional government expects to open the call late this year or early in 2027, to offset the difficulty of collecting milk in hard-to-reach rural areas. The dedicated sheep and goat plan, intended for 2027, will be designed with farming organisations and co-operatives.",
-        "fr": "Le gouvernement régional prévoit de publier l’appel à la fin de l’année ou début 2027, afin de compenser les difficultés de collecte dans les zones rurales d’accès difficile. Le plan ovin-caprin, prévu pour 2027, sera élaboré avec les organisations agricoles et les coopératives.",
-        "pt": "O governo regional prevê publicar o aviso no final deste ano ou no início de 2027, para compensar as dificuldades de recolha em zonas rurais de difícil acesso. O plano específico para ovinos e caprinos, previsto para 2027, será desenhado com organizações agrícolas e cooperativas."
       }
     }
   ]
