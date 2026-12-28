@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-28-upa-balance-ganaderos-leche-mitad-diez-anos",
+  "recibido": "2026-12-28",
+  "fecha": {
+   "es": "25 dic 2026",
+   "en": "25 Dec 2026",
+   "fr": "25 déc. 2026",
+   "pt": "25 dez. 2026"
+  },
+  "fuente": "AgroCLM",
+  "url": "https://www.agroclm.com/2026/12/25/espana-tiene-la-mitad-de-ganaderos-de-leche-que-hace-diez-anos/",
+  "titulo": {
+   "es": "Balance de UPA: España tiene la mitad de ganaderías de leche que hace diez años",
+   "en": "UPA annual review: Spain has half as many dairy farms as ten years ago",
+   "fr": "Bilan de l’UPA : l’Espagne compte moitié moins d’élevages laitiers qu’il y a dix ans",
+   "pt": "Balanço da UPA: Espanha tem metade das explorações leiteiras de há dez anos"
+  },
+  "texto": {
+   "es": "Según el balance agroganadero 2026 de UPA, las explotaciones con entregas de leche de vaca han pasado de cerca de 16.800 a 8.365 en una década. El precio de la leche de vaca de octubre bajó un 9,5 % frente al mismo mes de 2025.",
+   "en": "According to UPA’s 2026 farm review, holdings delivering cow’s milk have fallen from nearly 16,800 to 8,365 in a decade. The October cow’s milk price was 9.5% lower than in the same month of 2025.",
+   "fr": "Selon le bilan agricole 2026 de l’UPA, les exploitations livrant du lait de vache sont passées de près de 16 800 à 8 365 en une décennie. Le prix du lait de vache d’octobre a baissé de 9,5 % par rapport au même mois de 2025.",
+   "pt": "Segundo o balanço agropecuário 2026 da UPA, as explorações com entregas de leite de vaca passaram de cerca de 16.800 para 8.365 numa década. O preço do leite de vaca de outubro desceu 9,5 % face ao mesmo mês de 2025."
+  }
+ },
+ {
   "id": "2026-12-25-entrepinares-750-millones-inversiones",
   "recibido": "2026-12-25",
   "fecha": {
