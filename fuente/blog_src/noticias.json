@@ -1004,6 +1004,54 @@
   },
   "aldia": [
     {
+      "id": "2026-12-29-frieslandcampina-enero-2027",
+      "recibido": "2026-12-29",
+      "fecha": {
+        "es": "28 dic 2026",
+        "en": "28 Dec 2026",
+        "fr": "28 déc. 2026",
+        "pt": "28 dez. 2026"
+      },
+      "fuente": "Vaca Pinta",
+      "url": "https://vacapinta.com/es/noticias/frieslandcampina-inicia-2027-con-un-precio-de-la-l.html",
+      "titulo": {
+        "es": "FrieslandCampina baja ligeramente su precio de la leche para enero de 2027, hasta 50,46 €/100 kg",
+        "en": "FrieslandCampina trims its January 2027 milk price slightly to €50.46/100 kg",
+        "fr": "FrieslandCampina baisse légèrement son prix du lait de janvier 2027, à 50,46 €/100 kg",
+        "pt": "FrieslandCampina baixa ligeiramente o preço do leite para janeiro de 2027, para 50,46 €/100 kg"
+      },
+      "texto": {
+        "es": "Tras cinco meses de subidas, el precio integral de la leche convencional pasa de 51,17 a 50,46 €/100 kg y el garantizado queda en 46,75 €/100 kg. La cooperativa lo atribuye a una corrección al alza aplicada en diciembre.",
+        "en": "After five months of increases, the integral price for conventional milk falls from €51.17 to €50.46/100 kg, with the guaranteed price at €46.75/100 kg. The cooperative attributes it to an upward correction applied in December.",
+        "fr": "Après cinq mois de hausse, le prix intégral du lait conventionnel passe de 51,17 à 50,46 €/100 kg et le prix garanti s’établit à 46,75 €/100 kg. La coopérative l’explique par une correction à la hausse appliquée en décembre.",
+        "pt": "Após cinco meses de subidas, o preço integral do leite convencional passa de 51,17 para 50,46 €/100 kg e o garantido fica em 46,75 €/100 kg. A cooperativa atribui-o a uma correção em alta aplicada em dezembro."
+      }
+    },
+    {
+      "id": "2026-12-29-grasa-pierde-valor-proteinas",
+      "recibido": "2026-12-29",
+      "fecha": {
+        "es": "28 dic 2026",
+        "en": "28 Dec 2026",
+        "fr": "28 déc. 2026",
+        "pt": "28 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/la-grasa-pierde-valor-mercado-lacteo-mundial/",
+      "titulo": {
+        "es": "Mercado mundial: la mantequilla europea cae un 6,4 % en dos meses y la desnatada en polvo sube un 6 %",
+        "en": "World market: European butter falls 6.4% in two months while SMP rises 6%",
+        "fr": "Marché mondial : le beurre européen recule de 6,4 % en deux mois et la poudre de lait écrémé gagne 6 %",
+        "pt": "Mercado mundial: a manteiga europeia cai 6,4 % em dois meses e o leite em pó desnatado sobe 6 %"
+      },
+      "texto": {
+        "es": "Entre el 25 oct y el 20 dic, la mantequilla en Europa baja a 4.186 $/t y la desnatada en polvo sube a 3.896 $/t. La relación mantequilla/desnatada cae de 1,22 a 1,07, mínimo de la serie (informe Dairy Pulse).",
+        "en": "Between 25 Oct and 20 Dec, European butter fell to $4,186/t and SMP rose to $3,896/t. The butter/SMP ratio dropped from 1.22 to 1.07, the lowest in the series (Dairy Pulse report).",
+        "fr": "Entre le 25 oct. et le 20 déc., le beurre européen recule à 4 186 $/t et la poudre écrémée monte à 3 896 $/t. Le ratio beurre/poudre passe de 1,22 à 1,07, plus bas de la série (rapport Dairy Pulse).",
+        "pt": "Entre 25 out. e 20 dez., a manteiga na Europa desce para 4.186 $/t e o leite em pó desnatado sobe para 3.896 $/t. A relação manteiga/pó cai de 1,22 para 1,07, mínimo da série (relatório Dairy Pulse)."
+      }
+    },
+    {
       "id": "2026-12-28-upa-balance-ganaderos-leche-mitad-diez-anos",
       "recibido": "2026-12-28",
       "fecha": {
@@ -1217,54 +1265,6 @@
         "en": "According to Eurostat’s preliminary estimate, milk prices fell in 23 member states and rose only in Cyprus, Malta, Greece and Romania. The steepest drops were in Hungary (−30%) and Germany (−23%). Energy costs rose 17% and fertilisers 12%.",
         "fr": "Selon l’estimation préliminaire d’Eurostat, le prix du lait a baissé dans 23 États membres et n’a augmenté qu’à Chypre, Malte, en Grèce et en Roumanie. Les plus fortes baisses concernent la Hongrie (−30 %) et l’Allemagne (−23 %). L’énergie a augmenté de 17 % et les engrais de 12 %.",
         "pt": "Segundo a estimativa preliminar do Eurostat, o preço do leite desceu em 23 Estados-Membros e só subiu em Chipre, Malta, Grécia e Roménia. As maiores quedas registaram-se na Hungria (−30 %) e na Alemanha (−23 %). A energia encareceu 17 % e os fertilizantes 12 %."
-      }
-    },
-    {
-      "id": "2026-12-21-union-de-uniones-lactogal-pascual",
-      "recibido": "2026-12-21",
-      "fecha": {
-        "es": "18 dic 2026",
-        "en": "18 Dec 2026",
-        "fr": "18 déc. 2026",
-        "pt": "18 dez. 2026"
-      },
-      "fuente": "Agroinformación",
-      "url": "https://agroinformacion.com/advierten-a-competencia-de-la-tendencia-de-concentracion-de-la-industria-lactea-ante-una-eventual-fusion-de-lactogal-y-pascual/",
-      "titulo": {
-        "es": "Unión de Uniones alerta a la CNMC: una fusión de Lactogal y Pascual concentraría el 15 % de la leche española",
-        "en": "Unión de Uniones warns Spain’s competition authority: a Lactogal–Pascual merger would concentrate 15% of Spanish milk",
-        "fr": "Unión de Uniones alerte la CNMC : une fusion Lactogal–Pascual concentrerait 15 % du lait espagnol",
-        "pt": "Unión de Uniones alerta a CNMC: uma fusão da Lactogal com a Pascual concentraria 15 % do leite espanhol"
-      },
-      "texto": {
-        "es": "La organización agraria recuerda que Lactogal procesa unos 1.200 millones de litros al año en la península y, con datos del INE, que solo 25 de las 1.651 industrias lácteas superan los 250 empleados y reúnen el 72 % de la facturación. Pide definir la posición de dominio en la Ley de la Cadena.",
-        "en": "The farm organisation notes that Lactogal processes around 1.2 billion litres a year in Iberia and, citing INE data, that only 25 of the 1,651 dairy processors employ more than 250 people, accounting for 72% of turnover. It wants dominant position defined in the Food Chain Law.",
-        "fr": "L’organisation agricole rappelle que Lactogal transforme environ 1,2 milliard de litres par an dans la péninsule et, selon l’INE, que seules 25 des 1 651 laiteries comptent plus de 250 salariés et réalisent 72 % du chiffre d’affaires. Elle demande de définir la position dominante dans la loi sur la chaîne alimentaire.",
-        "pt": "A organização agrícola lembra que a Lactogal transforma cerca de 1.200 milhões de litros por ano na península e, com dados do INE, que só 25 das 1.651 indústrias lácteas têm mais de 250 trabalhadores e concentram 72 % da faturação. Pede que a Lei da Cadeia defina a posição dominante."
-      }
-    },
-    {
-      "id": "2026-12-21-xunta-precios-contratos-insuficientes",
-      "recibido": "2026-12-21",
-      "fecha": {
-        "es": "19 dic 2026",
-        "en": "19 Dec 2026",
-        "fr": "19 déc. 2026",
-        "pt": "19 dez. 2026"
-      },
-      "fuente": "Agroinformación",
-      "url": "https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/",
-      "titulo": {
-        "es": "Galicia: la Xunta ve «insuficientes» las subidas de precio de la leche en los últimos contratos",
-        "en": "Galicia: regional government calls milk price rises in the latest contracts “insufficient”",
-        "fr": "Galice : la Xunta juge « insuffisantes » les hausses du prix du lait dans les derniers contrats",
-        "pt": "Galiza: a Xunta considera «insuficientes» as subidas do preço do leite nos últimos contratos"
-      },
-      "texto": {
-        "es": "En el pleno del Observatorio do Sector Lácteo (18 dic), la Consellería do Medio Rural anunció más controles de las relaciones comerciales y una nueva clasificación de las granjas por producción, que pasa de seis a nueve tramos y sustituye a la vigente desde 2009.",
-        "en": "At the plenary of the Galician Dairy Sector Observatory (18 Dec), the regional farm ministry announced tighter checks on commercial relations and a new classification of farms by output, moving from six to nine bands and replacing the one in force since 2009.",
-        "fr": "Lors de la plénière de l’Observatoire du secteur laitier de Galice (18 déc.), le ministère régional de l’Agriculture a annoncé davantage de contrôles des relations commerciales et une nouvelle classification des élevages par production, qui passe de six à neuf tranches et remplace celle en vigueur depuis 2009.",
-        "pt": "No plenário do Observatório do Setor Lácteo da Galiza (18 dez.), a Consellería do Medio Rural anunciou mais controlos das relações comerciais e uma nova classificação das explorações por produção, que passa de seis para nove escalões e substitui a vigente desde 2009."
       }
     }
   ]
