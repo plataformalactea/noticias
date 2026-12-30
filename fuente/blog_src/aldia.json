@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-30-corural-arranca-enero-2027",
+  "recibido": "2026-12-30",
+  "fecha": {
+   "es": "29 dic 2026",
+   "en": "29 Dec 2026",
+   "fr": "29 déc. 2026",
+   "pt": "29 dez. 2026"
+  },
+  "fuente": "Agronews Castilla y León",
+  "url": "https://www.agronewscastillayleon.com/corural-grupo-lacteo-galicia",
+  "titulo": {
+   "es": "Feiraco Lácteos y Acolact aprueban su integración: CoRural empieza a operar el 1 de enero con 1.400 ganaderos",
+   "en": "Feiraco Lácteos and Acolact approve their integration: CoRural starts operating on 1 January with 1,400 farmers",
+   "fr": "Feiraco Lácteos et Acolact approuvent leur intégration : CoRural démarre le 1er janvier avec 1 400 éleveurs",
+   "pt": "Feiraco Lácteos e Acolact aprovam a integração: a CoRural começa a operar a 1 de janeiro com 1.400 produtores"
+  },
+  "texto": {
+   "es": "Las juntas generales de ambas sociedades, participadas por CLUN, dieron el visto bueno el 28 dic. El nuevo grupo, con sede en Santiago, suma 600 millones de euros de facturación anual, 800 empleados y ocho plantas, y lo presidirá José Ángel Blanco.",
+   "en": "The general meetings of both companies, majority-owned by CLUN, approved it on 28 Dec. The new group, based in Santiago, has annual turnover of €600 million, 800 employees and eight plants, and will be chaired by José Ángel Blanco.",
+   "fr": "Les assemblées générales des deux sociétés, détenues majoritairement par CLUN, l’ont approuvée le 28 déc. Le nouveau groupe, basé à Saint-Jacques-de-Compostelle, réunit 600 millions d’euros de chiffre d’affaires annuel, 800 salariés et huit usines ; il sera présidé par José Ángel Blanco.",
+   "pt": "As assembleias gerais das duas sociedades, participadas maioritariamente pela CLUN, aprovaram-na a 28 dez. O novo grupo, com sede em Santiago, soma 600 milhões de euros de faturação anual, 800 trabalhadores e oito fábricas, e será presidido por José Ángel Blanco."
+  }
+ },
+ {
   "id": "2026-12-29-frieslandcampina-enero-2027",
   "recibido": "2026-12-29",
   "fecha": {

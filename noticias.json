@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-30-corural-arranca-enero-2027",
+      "recibido": "2026-12-30",
+      "fecha": {
+        "es": "29 dic 2026",
+        "en": "29 Dec 2026",
+        "fr": "29 déc. 2026",
+        "pt": "29 dez. 2026"
+      },
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/corural-grupo-lacteo-galicia",
+      "titulo": {
+        "es": "Feiraco Lácteos y Acolact aprueban su integración: CoRural empieza a operar el 1 de enero con 1.400 ganaderos",
+        "en": "Feiraco Lácteos and Acolact approve their integration: CoRural starts operating on 1 January with 1,400 farmers",
+        "fr": "Feiraco Lácteos et Acolact approuvent leur intégration : CoRural démarre le 1er janvier avec 1 400 éleveurs",
+        "pt": "Feiraco Lácteos e Acolact aprovam a integração: a CoRural começa a operar a 1 de janeiro com 1.400 produtores"
+      },
+      "texto": {
+        "es": "Las juntas generales de ambas sociedades, participadas por CLUN, dieron el visto bueno el 28 dic. El nuevo grupo, con sede en Santiago, suma 600 millones de euros de facturación anual, 800 empleados y ocho plantas, y lo presidirá José Ángel Blanco.",
+        "en": "The general meetings of both companies, majority-owned by CLUN, approved it on 28 Dec. The new group, based in Santiago, has annual turnover of €600 million, 800 employees and eight plants, and will be chaired by José Ángel Blanco.",
+        "fr": "Les assemblées générales des deux sociétés, détenues majoritairement par CLUN, l’ont approuvée le 28 déc. Le nouveau groupe, basé à Saint-Jacques-de-Compostelle, réunit 600 millions d’euros de chiffre d’affaires annuel, 800 salariés et huit usines ; il sera présidé par José Ángel Blanco.",
+        "pt": "As assembleias gerais das duas sociedades, participadas maioritariamente pela CLUN, aprovaram-na a 28 dez. O novo grupo, com sede em Santiago, soma 600 milhões de euros de faturação anual, 800 trabalhadores e oito fábricas, e será presidido por José Ángel Blanco."
+      }
+    },
+    {
       "id": "2026-12-29-frieslandcampina-enero-2027",
       "recibido": "2026-12-29",
       "fecha": {
@@ -1241,30 +1265,6 @@
         "en": "According to SADEI, the municipality went from 390 to 251 farmers and delivered 104.8 million kg in 2024 (20.8% of Asturias, −1.2%); the average per farm rose to 417,000 kg. In October milk was paid at 49.40 cents/l in Asturias, 9.1% less than a year earlier.",
         "fr": "Selon le SADEI, la commune est passée de 390 à 251 éleveurs et a livré 104,8 millions de kg en 2024 (20,8 % des Asturies, −1,2 %) ; la moyenne par exploitation atteint 417 000 kg. En octobre, le lait a été payé 49,40 centimes/l dans les Asturies, 9,1 % de moins qu’un an plus tôt.",
         "pt": "Segundo o SADEI, o concelho passou de 390 para 251 produtores e entregou 104,8 milhões de kg em 2024 (20,8 % das Astúrias, −1,2 %); a média por exploração sobe para 417.000 kg. Em outubro o leite foi pago nas Astúrias a 49,40 cêntimos/l, menos 9,1 % do que um ano antes."
-      }
-    },
-    {
-      "id": "2026-12-22-eurostat-leche-ue-baja-14-2026",
-      "recibido": "2026-12-22",
-      "fecha": {
-        "es": "20 dic 2026",
-        "en": "20 Dec 2026",
-        "fr": "20 déc. 2026",
-        "pt": "20 dez. 2026"
-      },
-      "fuente": "eDairy News",
-      "url": "https://en.edairynews.com/eu-milk-prices-drop-14-in-2026-as-input-costs-rise-5/",
-      "titulo": {
-        "es": "Eurostat: la leche al productor cae un 14 % en la UE en 2026 mientras los insumos suben un 5 %",
-        "en": "Eurostat: EU farm-gate milk prices fall 14% in 2026 while input costs rise 5%",
-        "fr": "Eurostat : le prix du lait à la production recule de 14 % dans l’UE en 2026, les intrants augmentent de 5 %",
-        "pt": "Eurostat: o leite ao produtor cai 14 % na UE em 2026 enquanto os fatores de produção sobem 5 %"
-      },
-      "texto": {
-        "es": "Según la estimación preliminar de Eurostat, el precio de la leche bajó en 23 Estados miembros; solo subió en Chipre, Malta, Grecia y Rumanía. Las mayores caídas, en Hungría (−30 %) y Alemania (−23 %). La energía encareció un 17 % y los fertilizantes un 12 %.",
-        "en": "According to Eurostat’s preliminary estimate, milk prices fell in 23 member states and rose only in Cyprus, Malta, Greece and Romania. The steepest drops were in Hungary (−30%) and Germany (−23%). Energy costs rose 17% and fertilisers 12%.",
-        "fr": "Selon l’estimation préliminaire d’Eurostat, le prix du lait a baissé dans 23 États membres et n’a augmenté qu’à Chypre, Malte, en Grèce et en Roumanie. Les plus fortes baisses concernent la Hongrie (−30 %) et l’Allemagne (−23 %). L’énergie a augmenté de 17 % et les engrais de 12 %.",
-        "pt": "Segundo a estimativa preliminar do Eurostat, o preço do leite desceu em 23 Estados-Membros e só subiu em Chipre, Malta, Grécia e Roménia. As maiores quedas registaram-se na Hungria (−30 %) e na Alemanha (−23 %). A energia encareceu 17 % e os fertilizantes 12 %."
       }
     }
   ]
