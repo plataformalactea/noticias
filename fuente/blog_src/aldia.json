@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-31-coag-leche-cabra-recortes-contratos",
+  "recibido": "2026-12-31",
+  "fecha": {
+   "es": "30 dic 2026",
+   "en": "30 Dec 2026",
+   "fr": "30 déc. 2026",
+   "pt": "30 dez. 2026"
+  },
+  "fuente": "Agronews Castilla y León",
+  "url": "https://agronewscastillayleon.com/sector-caprino-leche",
+  "titulo": {
+   "es": "COAG denuncia que la industria plantea bajar el precio de la leche de cabra en los contratos del primer trimestre de 2027",
+   "en": "COAG says processors are seeking to cut the price of goat’s milk in first-quarter 2027 contracts",
+   "fr": "La COAG dénonce la volonté de l’industrie de baisser le prix du lait de chèvre dans les contrats du premier trimestre 2027",
+   "pt": "A COAG denuncia que a indústria pretende baixar o preço do leite de cabra nos contratos do primeiro trimestre de 2027"
+  },
+  "texto": {
+   "es": "Con datos del Ministerio e INFOLAC, los ganaderos con entregas pasan de 5.093 de media en 2021 a 3.532 en ene–abr de 2026 (−30,6 %) y la leche entregada cae un 8,4 % (128,2 millones de litros). La ración para caprino lechero cuesta 248,51 €/t, un 9,5 % más.",
+   "en": "Using Ministry and INFOLAC data, farmers with deliveries fell from an average of 5,093 in 2021 to 3,532 in Jan–Apr 2026 (−30.6%) and milk delivered dropped 8.4% (128.2 million litres). Feed for dairy goats costs €248.51/t, up 9.5%.",
+   "fr": "Selon les données du ministère et d’INFOLAC, les éleveurs livreurs passent de 5 093 en moyenne en 2021 à 3 532 en janv.–avr. 2026 (−30,6 %) et le lait livré recule de 8,4 % (128,2 millions de litres). La ration pour chèvres laitières coûte 248,51 €/t, soit 9,5 % de plus.",
+   "pt": "Com dados do Ministério e do INFOLAC, os produtores com entregas passam de 5.093 em média em 2021 para 3.532 em jan.–abr. de 2026 (−30,6 %) e o leite entregue cai 8,4 % (128,2 milhões de litros). A ração para caprinos de leite custa 248,51 €/t, mais 9,5 %."
+  }
+ },
+ {
   "id": "2026-12-30-corural-arranca-enero-2027",
   "recibido": "2026-12-30",
   "fecha": {

@@ -1004,6 +1004,30 @@
   },
   "aldia": [
     {
+      "id": "2026-12-31-coag-leche-cabra-recortes-contratos",
+      "recibido": "2026-12-31",
+      "fecha": {
+        "es": "30 dic 2026",
+        "en": "30 Dec 2026",
+        "fr": "30 déc. 2026",
+        "pt": "30 dez. 2026"
+      },
+      "fuente": "Agronews Castilla y León",
+      "url": "https://agronewscastillayleon.com/sector-caprino-leche",
+      "titulo": {
+        "es": "COAG denuncia que la industria plantea bajar el precio de la leche de cabra en los contratos del primer trimestre de 2027",
+        "en": "COAG says processors are seeking to cut the price of goat’s milk in first-quarter 2027 contracts",
+        "fr": "La COAG dénonce la volonté de l’industrie de baisser le prix du lait de chèvre dans les contrats du premier trimestre 2027",
+        "pt": "A COAG denuncia que a indústria pretende baixar o preço do leite de cabra nos contratos do primeiro trimestre de 2027"
+      },
+      "texto": {
+        "es": "Con datos del Ministerio e INFOLAC, los ganaderos con entregas pasan de 5.093 de media en 2021 a 3.532 en ene–abr de 2026 (−30,6 %) y la leche entregada cae un 8,4 % (128,2 millones de litros). La ración para caprino lechero cuesta 248,51 €/t, un 9,5 % más.",
+        "en": "Using Ministry and INFOLAC data, farmers with deliveries fell from an average of 5,093 in 2021 to 3,532 in Jan–Apr 2026 (−30.6%) and milk delivered dropped 8.4% (128.2 million litres). Feed for dairy goats costs €248.51/t, up 9.5%.",
+        "fr": "Selon les données du ministère et d’INFOLAC, les éleveurs livreurs passent de 5 093 en moyenne en 2021 à 3 532 en janv.–avr. 2026 (−30,6 %) et le lait livré recule de 8,4 % (128,2 millions de litres). La ration pour chèvres laitières coûte 248,51 €/t, soit 9,5 % de plus.",
+        "pt": "Com dados do Ministério e do INFOLAC, os produtores com entregas passam de 5.093 em média em 2021 para 3.532 em jan.–abr. de 2026 (−30,6 %) e o leite entregue cai 8,4 % (128,2 milhões de litros). A ração para caprinos de leite custa 248,51 €/t, mais 9,5 %."
+      }
+    },
+    {
       "id": "2026-12-30-corural-arranca-enero-2027",
       "recibido": "2026-12-30",
       "fecha": {
@@ -1217,54 +1241,6 @@
         "en": "Based on Commission Observatory data, butter remains 82% above a year ago and whole milk powder (€392) 48%, while skimmed powder is down 15%, cheddar (€340) 18% and gouda (€405) 3%.",
         "fr": "Selon l’Observatoire de la Commission, le beurre reste 82 % au-dessus de son niveau d’il y a un an et la poudre grasse (392 €) 48 %, tandis que la poudre écrémée recule de 15 %, le cheddar (340 €) de 18 % et le gouda (405 €) de 3 %.",
         "pt": "Com dados do Observatório da Comissão, a manteiga continua 82 % acima de há um ano e o leite em pó gordo (392 €) 48 %, enquanto o desnatado cai 15 %, o cheddar (340 €) 18 % e o gouda (405 €) 3 %."
-      }
-    },
-    {
-      "id": "2026-12-23-ue-entregas-leche-octubre-caen",
-      "recibido": "2026-12-23",
-      "fecha": {
-        "es": "22 dic 2026",
-        "en": "22 Dec 2026",
-        "fr": "22 déc. 2026",
-        "pt": "22 dez. 2026"
-      },
-      "fuente": "UkrAgroConsult",
-      "url": "https://ukragroconsult.com/en/news/eu-milk-deliveries-decline-for-the-first-time-in-over-a-year/",
-      "titulo": {
-        "es": "UE: las entregas de leche caen un 1,1 % en octubre, primer descenso en más de un año",
-        "en": "EU: milk deliveries fall 1.1% in October, the first decline in over a year",
-        "fr": "UE : les livraisons de lait reculent de 1,1 % en octobre, première baisse depuis plus d’un an",
-        "pt": "UE: as entregas de leite caem 1,1 % em outubro, a primeira descida em mais de um ano"
-      },
-      "texto": {
-        "es": "Con datos de CLAL, Francia fue la que más tiró a la baja, tras los descensos previos de Países Bajos y Polonia; Alemania subió un 0,4 %. La recogida semanal sigue frenándose desde noviembre, lo que podría sostener los precios en origen a comienzos de 2027.",
-        "en": "According to CLAL data, France led the decline, following earlier drops in the Netherlands and Poland; Germany rose 0.4%. Weekly collections have kept slowing since November, which could support farm-gate prices in early 2027.",
-        "fr": "Selon les données de CLAL, la France a le plus pesé sur la baisse, après les reculs antérieurs des Pays-Bas et de la Pologne ; l’Allemagne a progressé de 0,4 %. La collecte hebdomadaire ralentit depuis novembre, ce qui pourrait soutenir les prix à la production début 2027.",
-        "pt": "Segundo dados do CLAL, a França foi a que mais contribuiu para a queda, após as descidas anteriores dos Países Baixos e da Polónia; a Alemanha subiu 0,4 %. A recolha semanal continua a abrandar desde novembro, o que poderá sustentar os preços ao produtor no início de 2027."
-      }
-    },
-    {
-      "id": "2026-12-23-tineo-asturias-menos-productores-misma-leche",
-      "recibido": "2026-12-23",
-      "fecha": {
-        "es": "22 dic 2026",
-        "en": "22 Dec 2026",
-        "fr": "22 déc. 2026",
-        "pt": "22 dez. 2026"
-      },
-      "fuente": "eDairy News",
-      "url": "https://es.edairynews.com/espana-menos-productores-misma-leche/",
-      "titulo": {
-        "es": "Asturias: Tineo pierde un 35,6 % de productores en diez años pero entrega casi la misma leche",
-        "en": "Asturias: Tineo loses 35.6% of its dairy farmers in ten years but delivers almost the same milk",
-        "fr": "Asturies : Tineo perd 35,6 % de ses producteurs en dix ans mais livre presque autant de lait",
-        "pt": "Astúrias: Tineo perde 35,6 % dos produtores em dez anos mas entrega quase o mesmo leite"
-      },
-      "texto": {
-        "es": "Según SADEI, el concejo pasó de 390 a 251 ganaderos y entregó 104,8 millones de kilos en 2024 (20,8 % de Asturias, −1,2 %); la media por explotación sube a 417.000 kg. En octubre la leche se pagó en Asturias a 49,40 céntimos/l, un 9,1 % menos que un año antes.",
-        "en": "According to SADEI, the municipality went from 390 to 251 farmers and delivered 104.8 million kg in 2024 (20.8% of Asturias, −1.2%); the average per farm rose to 417,000 kg. In October milk was paid at 49.40 cents/l in Asturias, 9.1% less than a year earlier.",
-        "fr": "Selon le SADEI, la commune est passée de 390 à 251 éleveurs et a livré 104,8 millions de kg en 2024 (20,8 % des Asturies, −1,2 %) ; la moyenne par exploitation atteint 417 000 kg. En octobre, le lait a été payé 49,40 centimes/l dans les Asturies, 9,1 % de moins qu’un an plus tôt.",
-        "pt": "Segundo o SADEI, o concelho passou de 390 para 251 produtores e entregou 104,8 milhões de kg em 2024 (20,8 % das Astúrias, −1,2 %); a média por exploração sobe para 417.000 kg. Em outubro o leite foi pago nas Astúrias a 49,40 cêntimos/l, menos 9,1 % do que um ano antes."
       }
     }
   ]
