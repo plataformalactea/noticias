@@ -1,5 +1,53 @@
 [
  {
+  "id": "2027-01-01-precio-leche-noviembre-infolac",
+  "recibido": "2027-01-01",
+  "fecha": {
+   "es": "31 dic 2026",
+   "en": "31 Dec 2026",
+   "fr": "31 déc. 2026",
+   "pt": "31 dez. 2026"
+  },
+  "fuente": "Campo Galego",
+  "url": "https://www.campogalego.es/precios-y-entregas-de-leche-en-las-comunidades-autonomas-durante-el-mes-de-noviembre/",
+  "titulo": {
+   "es": "España: la leche de vaca se paga a 49,4 céntimos/l en noviembre, un céntimo más que en octubre",
+   "en": "Spain: cow’s milk paid at 49.4 cents/l in November, one cent more than in October",
+   "fr": "Espagne : le lait de vache payé 49,4 centimes/l en novembre, un centime de plus qu’en octobre",
+   "pt": "Espanha: o leite de vaca é pago a 49,4 cêntimos/l em novembro, mais um cêntimo do que em outubro"
+  },
+  "texto": {
+   "es": "Según INFOLAC (Ministerio), Galicia sube 0,6 céntimos hasta 46,8. Las entregas en España alcanzan 597.300 t (+2,61 % frente a noviembre de 2025) y suman un +1,83 % en enero–noviembre; la leche ecológica se paga a 62,9 céntimos.",
+   "en": "According to INFOLAC (Ministry), Galicia rose 0.6 cents to 46.8. Deliveries in Spain reached 597,300 t (+2.61% on November 2025), up 1.83% in January–November; organic milk was paid 62.9 cents.",
+   "fr": "Selon INFOLAC (ministère), la Galice gagne 0,6 centime à 46,8. Les livraisons en Espagne atteignent 597 300 t (+2,61 % sur novembre 2025) et progressent de 1,83 % en janvier–novembre ; le lait bio est payé 62,9 centimes.",
+   "pt": "Segundo o INFOLAC (Ministério), a Galiza sobe 0,6 cêntimos, para 46,8. As entregas em Espanha atingem 597.300 t (+2,61 % face a novembro de 2025) e acumulam +1,83 % em janeiro–novembro; o leite biológico é pago a 62,9 cêntimos."
+  }
+ },
+ {
+  "id": "2027-01-01-ue-exportaciones-lacteas-china",
+  "recibido": "2027-01-01",
+  "fecha": {
+   "es": "31 dic 2026",
+   "en": "31 Dec 2026",
+   "fr": "31 déc. 2026",
+   "pt": "31 dez. 2026"
+  },
+  "fuente": "eDairy News",
+  "url": "https://es.edairynews.com/europa-pierde-terreno-en-el-mercado-lacteo-chino/",
+  "titulo": {
+   "es": "Las exportaciones lácteas de la UE a China caen un 26 % desde 2021 y Bruselas lleva los aranceles a la OMC",
+   "en": "EU dairy exports to China down 26% since 2021 as Brussels takes duties to the WTO",
+   "fr": "Les exportations laitières de l’UE vers la Chine reculent de 26 % depuis 2021 et Bruxelles saisit l’OMC",
+   "pt": "As exportações lácteas da UE para a China caem 26 % desde 2021 e Bruxelas leva as tarifas à OMC"
+  },
+  "texto": {
+   "es": "Pasan de 1.960 millones de euros en 2021 a 1.450 millones en 2025. China aplica desde febrero derechos compensatorios del 7,4 % al 11,7 % a quesos y lácteos con más del 10 % de grasa; la Comisión pidió consultas en la OMC el 21 de diciembre.",
+   "en": "They fell from €1,960 million in 2021 to €1,450 million in 2025. Since February China has applied countervailing duties of 7.4% to 11.7% on cheeses and dairy with over 10% fat; the Commission requested WTO consultations on 21 December.",
+   "fr": "Elles passent de 1 960 millions d’euros en 2021 à 1 450 millions en 2025. Depuis février, la Chine applique des droits compensateurs de 7,4 % à 11,7 % aux fromages et produits laitiers de plus de 10 % de matière grasse ; la Commission a demandé des consultations à l’OMC le 21 décembre.",
+   "pt": "Passam de 1.960 milhões de euros em 2021 para 1.450 milhões em 2025. Desde fevereiro, a China aplica direitos compensatórios de 7,4 % a 11,7 % a queijos e lácteos com mais de 10 % de gordura; a Comissão pediu consultas na OMC a 21 de dezembro."
+  }
+ },
+ {
   "id": "2026-12-31-coag-leche-cabra-recortes-contratos",
   "recibido": "2026-12-31",
   "fecha": {

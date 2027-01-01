@@ -187,12 +187,12 @@
     }
   ],
   "cotizaciones": {
-    "semana": 52,
+    "semana": 53,
     "actualizado": {
-      "es": "24 dic 2026",
-      "en": "24 Dec 2026",
-      "fr": "24 déc. 2026",
-      "pt": "24 dez. 2026"
+      "es": "1 ene 2027",
+      "en": "1 Jan 2027",
+      "fr": "1 janv. 2027",
+      "pt": "1 jan. 2027"
     },
     "filas": [
       {
@@ -221,15 +221,15 @@
           "fr": "Lait de vache Espagne",
           "pt": "Leite de vaca Espanha"
         },
-        "valor": 0.484,
+        "valor": 0.494,
         "dec": 3,
         "unidad": "€/l",
         "cambio": 0.01,
         "detalle": {
-          "es": "precio medio FEGA · octubre",
-          "en": "FEGA average price · October",
-          "fr": "prix moyen FEGA · octobre",
-          "pt": "preço médio FEGA · outubro"
+          "es": "precio medio FEGA · noviembre",
+          "en": "FEGA average price · November",
+          "fr": "prix moyen FEGA · novembre",
+          "pt": "preço médio FEGA · novembro"
         }
       },
       {
@@ -254,10 +254,10 @@
       }
     ],
     "nota": {
-      "es": "Fuentes: FEGA / Ministerio de Agricultura (informe de entregas de octubre, publicado por Vaca Pinta el 1 dic) y Lonja de León (sesión del 23 dic, publicada por Agronews Castilla y León). Leche spot Francia: valor estimado de la mantequilla y la leche en polvo que se obtienen de 1.000 litros, antes de costes de transformación. Precios orientativos, no constituyen oferta.",
-      "en": "Sources: FEGA / Ministry of Agriculture (October deliveries report, published by Vaca Pinta on 1 Dec) and León exchange (23 Dec session, published by Agronews Castilla y León). Spot milk France: estimated value of the butter and milk powder obtained from 1,000 litres, before processing costs. Indicative prices, not an offer.",
-      "fr": "Sources : FEGA / ministère de l’Agriculture (rapport de livraisons d’octobre, publié par Vaca Pinta le 1er déc.) et Bourse de León (séance du 23 déc., publiée par Agronews Castilla y León). Lait spot France : valeur estimée du beurre et de la poudre de lait obtenus à partir de 1 000 litres, avant coûts de transformation. Prix indicatifs, ne constituent pas une offre.",
-      "pt": "Fontes: FEGA / Ministério da Agricultura (relatório de entregas de outubro, publicado pela Vaca Pinta a 1 dez.) e Bolsa de León (sessão de 23 dez., publicada pela Agronews Castilla y León). Leite spot França: valor estimado da manteiga e do leite em pó obtidos a partir de 1.000 litros, antes dos custos de transformação. Preços indicativos, não constituem proposta."
+      "es": "Fuentes: FEGA / Ministerio de Agricultura (datos INFOLAC de noviembre, publicados por Campo Galego el 31 dic) y Lonja de León (sesión del 23 dic, publicada por Agronews Castilla y León). Leche spot Francia: valor estimado de la mantequilla y la leche en polvo que se obtienen de 1.000 litros, antes de costes de transformación. Precios orientativos, no constituyen oferta.",
+      "en": "Sources: FEGA / Ministry of Agriculture (November INFOLAC data, published by Campo Galego on 31 Dec) and León exchange (23 Dec session, published by Agronews Castilla y León). Spot milk France: estimated value of the butter and milk powder obtained from 1,000 litres, before processing costs. Indicative prices, not an offer.",
+      "fr": "Sources : FEGA / ministère de l’Agriculture (données INFOLAC de novembre, publiées par Campo Galego le 31 déc.) et Bourse de León (séance du 23 déc., publiée par Agronews Castilla y León). Lait spot France : valeur estimée du beurre et de la poudre de lait obtenus à partir de 1 000 litres, avant coûts de transformation. Prix indicatifs, ne constituent pas une offre.",
+      "pt": "Fontes: FEGA / Ministério da Agricultura (dados INFOLAC de novembro, publicados pela Campo Galego a 31 dez.) e Bolsa de León (sessão de 23 dez., publicada pela Agronews Castilla y León). Leite spot França: valor estimado da manteiga e do leite em pó obtidos a partir de 1.000 litros, antes dos custos de transformação. Preços indicativos, não constituem proposta."
     }
   },
   "temporada": {
@@ -1004,6 +1004,54 @@
   },
   "aldia": [
     {
+      "id": "2027-01-01-precio-leche-noviembre-infolac",
+      "recibido": "2027-01-01",
+      "fecha": {
+        "es": "31 dic 2026",
+        "en": "31 Dec 2026",
+        "fr": "31 déc. 2026",
+        "pt": "31 dez. 2026"
+      },
+      "fuente": "Campo Galego",
+      "url": "https://www.campogalego.es/precios-y-entregas-de-leche-en-las-comunidades-autonomas-durante-el-mes-de-noviembre/",
+      "titulo": {
+        "es": "España: la leche de vaca se paga a 49,4 céntimos/l en noviembre, un céntimo más que en octubre",
+        "en": "Spain: cow’s milk paid at 49.4 cents/l in November, one cent more than in October",
+        "fr": "Espagne : le lait de vache payé 49,4 centimes/l en novembre, un centime de plus qu’en octobre",
+        "pt": "Espanha: o leite de vaca é pago a 49,4 cêntimos/l em novembro, mais um cêntimo do que em outubro"
+      },
+      "texto": {
+        "es": "Según INFOLAC (Ministerio), Galicia sube 0,6 céntimos hasta 46,8. Las entregas en España alcanzan 597.300 t (+2,61 % frente a noviembre de 2025) y suman un +1,83 % en enero–noviembre; la leche ecológica se paga a 62,9 céntimos.",
+        "en": "According to INFOLAC (Ministry), Galicia rose 0.6 cents to 46.8. Deliveries in Spain reached 597,300 t (+2.61% on November 2025), up 1.83% in January–November; organic milk was paid 62.9 cents.",
+        "fr": "Selon INFOLAC (ministère), la Galice gagne 0,6 centime à 46,8. Les livraisons en Espagne atteignent 597 300 t (+2,61 % sur novembre 2025) et progressent de 1,83 % en janvier–novembre ; le lait bio est payé 62,9 centimes.",
+        "pt": "Segundo o INFOLAC (Ministério), a Galiza sobe 0,6 cêntimos, para 46,8. As entregas em Espanha atingem 597.300 t (+2,61 % face a novembro de 2025) e acumulam +1,83 % em janeiro–novembro; o leite biológico é pago a 62,9 cêntimos."
+      }
+    },
+    {
+      "id": "2027-01-01-ue-exportaciones-lacteas-china",
+      "recibido": "2027-01-01",
+      "fecha": {
+        "es": "31 dic 2026",
+        "en": "31 Dec 2026",
+        "fr": "31 déc. 2026",
+        "pt": "31 dez. 2026"
+      },
+      "fuente": "eDairy News",
+      "url": "https://es.edairynews.com/europa-pierde-terreno-en-el-mercado-lacteo-chino/",
+      "titulo": {
+        "es": "Las exportaciones lácteas de la UE a China caen un 26 % desde 2021 y Bruselas lleva los aranceles a la OMC",
+        "en": "EU dairy exports to China down 26% since 2021 as Brussels takes duties to the WTO",
+        "fr": "Les exportations laitières de l’UE vers la Chine reculent de 26 % depuis 2021 et Bruxelles saisit l’OMC",
+        "pt": "As exportações lácteas da UE para a China caem 26 % desde 2021 e Bruxelas leva as tarifas à OMC"
+      },
+      "texto": {
+        "es": "Pasan de 1.960 millones de euros en 2021 a 1.450 millones en 2025. China aplica desde febrero derechos compensatorios del 7,4 % al 11,7 % a quesos y lácteos con más del 10 % de grasa; la Comisión pidió consultas en la OMC el 21 de diciembre.",
+        "en": "They fell from €1,960 million in 2021 to €1,450 million in 2025. Since February China has applied countervailing duties of 7.4% to 11.7% on cheeses and dairy with over 10% fat; the Commission requested WTO consultations on 21 December.",
+        "fr": "Elles passent de 1 960 millions d’euros en 2021 à 1 450 millions en 2025. Depuis février, la Chine applique des droits compensateurs de 7,4 % à 11,7 % aux fromages et produits laitiers de plus de 10 % de matière grasse ; la Commission a demandé des consultations à l’OMC le 21 décembre.",
+        "pt": "Passam de 1.960 milhões de euros em 2021 para 1.450 milhões em 2025. Desde fevereiro, a China aplica direitos compensatórios de 7,4 % a 11,7 % a queijos e lácteos com mais de 10 % de gordura; a Comissão pediu consultas na OMC a 21 de dezembro."
+      }
+    },
+    {
       "id": "2026-12-31-coag-leche-cabra-recortes-contratos",
       "recibido": "2026-12-31",
       "fecha": {
@@ -1169,78 +1217,6 @@
         "en": "Down from +3.1% in 2026, according to the bank’s quarterly report. It expects +0.2% for the EU, close to 2% for the US and 1.5% for Brazil; China’s net dairy imports would rise by 5%.",
         "fr": "Contre +3,1 % en 2026, selon le rapport trimestriel de la banque. Elle prévoit +0,2 % pour l’UE, près de 2 % pour les États-Unis et 1,5 % pour le Brésil ; les importations nettes de produits laitiers de la Chine augmenteraient de 5 %.",
         "pt": "Face aos +3,1 % de 2026, segundo o relatório trimestral do banco. Para a UE prevê +0,2 %, para os EUA cerca de 2 % e para o Brasil 1,5 %; as importações líquidas de lácteos da China subiriam 5 %."
-      }
-    },
-    {
-      "id": "2026-12-24-espana-deficit-comercio-lacteo-959-millones",
-      "recibido": "2026-12-24",
-      "fecha": {
-        "es": "23 dic 2026",
-        "en": "23 Dec 2026",
-        "fr": "23 déc. 2026",
-        "pt": "23 dez. 2026"
-      },
-      "fuente": "ASAJA León",
-      "url": "https://www.asajacyl.com/leon/asaja-leon-informa/las-seis-noticias-agrarias-de-la-semana-23-12-2026",
-      "titulo": {
-        "es": "España: el comercio exterior lácteo deja un déficit de 959 millones de euros hasta septiembre",
-        "en": "Spain: dairy foreign trade shows a €959 million deficit up to September",
-        "fr": "Espagne : le commerce extérieur laitier affiche un déficit de 959 millions d’euros jusqu’en septembre",
-        "pt": "Espanha: o comércio externo de lácteos regista um défice de 959 milhões de euros até setembro"
-      },
-      "texto": {
-        "es": "Entre enero y septiembre España exportó 478.038 toneladas de lácteos por 1.356 millones de euros e importó 891.029 toneladas por 2.315 millones, según recoge ASAJA León.",
-        "en": "Between January and September Spain exported 478,038 tonnes of dairy products worth €1,356 million and imported 891,029 tonnes worth €2,315 million, according to ASAJA León.",
-        "fr": "De janvier à septembre, l’Espagne a exporté 478 038 tonnes de produits laitiers pour 1 356 millions d’euros et en a importé 891 029 tonnes pour 2 315 millions, selon ASAJA León.",
-        "pt": "Entre janeiro e setembro, a Espanha exportou 478.038 toneladas de lácteos no valor de 1.356 milhões de euros e importou 891.029 toneladas no valor de 2.315 milhões, segundo a ASAJA León."
-      }
-    },
-    {
-      "id": "2026-12-24-espana-menos-leche-liquida-mas-proteina-alimarket",
-      "recibido": "2026-12-24",
-      "fecha": {
-        "es": "23 dic 2026",
-        "en": "23 Dec 2026",
-        "fr": "23 déc. 2026",
-        "pt": "23 dez. 2026"
-      },
-      "fuente": "eDairy News",
-      "url": "https://es.edairynews.com/espana-menos-leche-liquida-mas-proteina-y-concentracion-industrial/",
-      "titulo": {
-        "es": "Informe Alimarket: cae la leche líquida, crecen los productos proteicos y se concentra la industria",
-        "en": "Alimarket report: liquid milk falls, high-protein products grow and the industry consolidates",
-        "fr": "Rapport Alimarket : le lait liquide recule, les produits protéinés progressent et l’industrie se concentre",
-        "pt": "Relatório Alimarket: o leite líquido cai, os produtos proteicos crescem e a indústria concentra-se"
-      },
-      "texto": {
-        "es": "Según FeNIL, España tuvo en 2025 un déficit de abastecimiento lácteo del 35 %, el mayor de la UE, con un saldo comercial negativo cercano a 1.500 millones de euros. El IFCN prevé para InLac que la producción de leche crezca un 0,3 % en 2027.",
-        "en": "According to FeNIL, Spain had a 35% dairy supply deficit in 2025, the highest in the EU, with a trade deficit of close to €1,500 million. IFCN forecasts for InLac that milk production will grow 0.3% in 2027.",
-        "fr": "Selon la FeNIL, l’Espagne a affiché en 2025 un déficit d’approvisionnement laitier de 35 %, le plus élevé de l’UE, avec un solde commercial négatif proche de 1 500 millions d’euros. L’IFCN prévoit pour InLac une hausse de 0,3 % de la production de lait en 2027.",
-        "pt": "Segundo a FeNIL, a Espanha teve em 2025 um défice de abastecimento de lácteos de 35 %, o maior da UE, com um saldo comercial negativo próximo de 1.500 milhões de euros. O IFCN prevê para a InLac que a produção de leite cresça 0,3 % em 2027."
-      }
-    },
-    {
-      "id": "2026-12-24-ue-precios-lacteos-20-diciembre-mantequilla-382",
-      "recibido": "2026-12-24",
-      "fecha": {
-        "es": "23 dic 2026",
-        "en": "23 Dec 2026",
-        "fr": "23 déc. 2026",
-        "pt": "23 dez. 2026"
-      },
-      "fuente": "IndexBox",
-      "url": "https://www.indexbox.io/es/blog/eu-dairy-prices-show-diverging-annual-trends-in-december-2026/",
-      "titulo": {
-        "es": "Precios lácteos de la UE al 20 de diciembre: mantequilla a 382 €/100 kg y desnatada en polvo a 365 €",
-        "en": "EU dairy prices as of 20 December: butter at €382/100 kg and skimmed milk powder at €365",
-        "fr": "Prix laitiers de l’UE au 20 décembre : beurre à 382 €/100 kg et poudre de lait écrémé à 365 €",
-        "pt": "Preços lácteos da UE a 20 de dezembro: manteiga a 382 €/100 kg e leite em pó desnatado a 365 €"
-      },
-      "texto": {
-        "es": "Con datos del Observatorio de la Comisión, la mantequilla sigue un 82 % por encima de hace un año y la entera en polvo (392 €) un 48 %, mientras la desnatada cae un 15 %, el cheddar (340 €) un 18 % y el gouda (405 €) un 3 %.",
-        "en": "Based on Commission Observatory data, butter remains 82% above a year ago and whole milk powder (€392) 48%, while skimmed powder is down 15%, cheddar (€340) 18% and gouda (€405) 3%.",
-        "fr": "Selon l’Observatoire de la Commission, le beurre reste 82 % au-dessus de son niveau d’il y a un an et la poudre grasse (392 €) 48 %, tandis que la poudre écrémée recule de 15 %, le cheddar (340 €) de 18 % et le gouda (405 €) de 3 %.",
-        "pt": "Com dados do Observatório da Comissão, a manteiga continua 82 % acima de há um ano e o leite em pó gordo (392 €) 48 %, enquanto o desnatado cai 15 %, o cheddar (340 €) 18 % e o gouda (405 €) 3 %."
       }
     }
   ]
