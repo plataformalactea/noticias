@@ -1,9 +1,15 @@
-Thu Dec 31 06:57:16 UTC 2026
+Fri Jan  1 06:58:28 UTC 2027
 codigo lftp: 0
-cambiados en este envio: 5
+cambiados en este envio: 8
 --- detalle ---
+Removing old file `apple-touch-icon.png'
+Transferring file `apple-touch-icon.png'
 Removing old file `blog.html'
 Transferring file `blog.html'
+Removing old file `favicon.ico'
+Transferring file `favicon.ico'
+Removing old file `icon-192.png'
+Transferring file `icon-192.png'
 Removing old file `en/blog.html'
 Transferring file `en/blog.html'
 Removing old file `fr/blog.html'
